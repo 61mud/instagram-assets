@@ -35,5 +35,6 @@ Når ejeren har svaret: ret det, der skal rettes, og planlæg de godkendte video
 - **TikTok + YouTube Shorts** via Metricool (brand-id 9198411), én om dagen kl. 19.00 (Europe/Copenhagen). YouTube: type `short`, category `EDUCATION`, madeForKids false. Gratisplanen tillader 20 opslag om måneden – tæl med getScheduledPosts og stop ved grænsen.
 - **Instagram (reel) + Facebook** via Buffer, ca. tre om ugen kl. 19.30. Højst 10 planlagte pr. kanal. Videoer over 90 sek. går til Facebook som type post.
 - **LinkedIn** via Buffer, højst én video om ugen.
+- Billed-chatten lægger karruseller og billeder i Buffer på morgenpladserne og må højst bruge 6 af 10 pladser pr. kanal. Videoer har førsteprioritet. Er køen alligevel fuld, så sig det til ejeren i stedet for at slette andres opslag.
 - **Pinterest** først når ejeren har oplyst en board.
 Sæt status `planlagt` i `queue.json` med datoer. Planlæg aldrig noget, ejeren ikke har godkendt.
