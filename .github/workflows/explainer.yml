@@ -55,7 +55,7 @@ jobs:
           ELEVENLABS_VOICE_ID: nDLoHBep5skpdztsueRQ
         run: |
           mkdir -p dist
-          while read -r script; do
+          while read -r script <&3; do
             [ -z "$script" ] && continue
             base=$(basename "$script" .json)
             [ -n "$ELEVENLABS_API_KEY" ] || { echo "::error::Fandt ingen ElevenLabs-nøgle i repo-secrets"; exit 1; }
@@ -68,7 +68,7 @@ jobs:
                 echo "::warning::$model fejlede for $base"
               fi
             done
-          done < scripts.txt
+          done 3< scripts.txt
           ls -la dist
 
       - uses: actions/upload-artifact@v4
