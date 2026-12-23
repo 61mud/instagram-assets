@@ -6,11 +6,23 @@
 @font-face{font-family:I;src:url(../fonts/Inter-SemiBold.otf);font-weight:600}
 @font-face{font-family:I;src:url(../fonts/Inter-Bold.otf);font-weight:700}
 @font-face{font-family:ID;src:url(../fonts/InterDisplay-ExtraBold.otf);font-weight:800}
-:root{--bg:#FAF6F1;--ink:#1C1917;--red:#C8321E;--green:#047857;--orange:#D97706;--muted:#78716C;--line:#E7DFD5;--blue:#1D4ED8;--soft:#EEE8E1}
+@font-face{font-family:PF;src:url(../fonts/PlayfairDisplay-700.woff2);font-weight:700}
+:root{--bg:#FAFAF8;--dark:#064E3B;--ink:#1C1917;--red:#C8321E;--green:#047857;--orange:#D97706;--muted:#78716C;--line:#E7DFD5;--blue:#1D4ED8;--soft:#EEE8E1}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:1920px;background:var(--bg);overflow:hidden;font-family:I,sans-serif;color:var(--ink)}
 .abs{position:absolute}
-.hdr{position:absolute;left:0;width:1080px;top:290px;display:flex;justify-content:center;align-items:center;gap:18px;font:800 50px/1 ID;letter-spacing:-.5px;white-space:nowrap}
+.hdr{position:absolute;left:0;width:1080px;top:285px;display:flex;justify-content:center;align-items:center;gap:18px;font:700 52px/1.1 PF;letter-spacing:-.3px;white-space:nowrap}
+.brand{position:absolute;left:60px;top:128px;font:700 42px/1 PF;color:var(--ink)}
+.handle{position:absolute;left:60px;top:1790px;font:600 30px/1 I;color:var(--muted)}
+#prog{position:absolute;left:0;bottom:0;height:14px;background:var(--green);z-index:9}
+#end{position:absolute;left:0;top:0;width:1080px;height:1920px;background:var(--dark);color:#fff;opacity:0;z-index:10}
+#end .e{position:absolute;left:80px;width:920px}
+#end .w{top:150px;font:700 46px/1 PF}
+#end .h{top:640px;font:700 104px/1.04 PF;letter-spacing:-1.5px}
+#end .h em{font-style:normal;color:#6EE7B7}
+#end .s{top:1010px;font:500 42px/1.35 I;color:#D1FAE5}
+#end .p{top:1200px;width:auto;display:inline-flex;align-items:center;gap:16px;background:#fff;color:var(--dark);font:700 44px/1 I;padding:30px 40px;border-radius:22px}
+#end .u{top:1790px;font:600 32px/1 I;color:#A7F3D0}
 .hdr.green{color:var(--green)}
 .badge{width:62px;height:62px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font:800 36px/1 ID;flex:none}
 .badge.red{background:var(--red)}.badge.green{background:var(--green)}
@@ -84,6 +96,8 @@ svg#wires{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-even
 #cap.g em{color:var(--green)}
 </style></head>
 <body>
+<div class="brand">Copenhagen Web Studio</div><div class="handle">@copenhagenwebstudio</div><div id="prog"></div>
+<div id="end"><div class="e w">Copenhagen Web Studio</div><div class="e h">Vil du have det <em>gjort</em> for dig?</div><div class="e s">Vi laver et gratis udkast af din nye forside.<br>Fast pris. Ingen forudbetaling.</div><div class="e p">Skriv »UDKAST« i en kommentar →</div><div class="e u">copenhagenwebstudio.dk</div></div>
 <div id="hdrA" class="hdr"></div><div id="hdrB" class="hdr"></div>
 <div id="panel" class="abs">
 
@@ -244,7 +258,7 @@ $('fParts').innerHTML=SITEPARTS.map((p,i)=>`<div class="abs" id="fP${i}" style="
 const gaugeColor=v=>v<50?'#C8321E':v<90?'#D97706':'#047857';
 const C=2*Math.PI*200; $('bArc').setAttribute('stroke-dasharray',C);
 
-window.DURATION=T.duration;
+window.DURATION=T.duration+2.2; const END_AT=T.duration-0.5;
 window.render=function(t){
   t_=t; WIRES=''; TAGS=''; Object.values(LBL).forEach(d=>d.style.opacity=0);
   header(t); caption(t);
@@ -341,6 +355,9 @@ window.render=function(t){
     showLabel('free',560,1015,W('cta','gratis'),1e9,()=>{const r=$('fP6').getBoundingClientRect();return{x:r.left+60,y:r.bottom-50}});
   }
   $('wires').innerHTML=WIRES; $('tags').innerHTML=TAGS;
+  $('prog').style.width=(1080*clamp(t/END_AT))+'px';
+  const en=eo(seg(t,END_AT,END_AT+.5)); $('end').style.opacity=en;
+  [...document.querySelectorAll('#end .e')].forEach((el,i)=>{const p=eo(seg(t,END_AT+.2+i*.15,END_AT+.6+i*.15));el.style.opacity=p;el.style.transform=`translateY(${(1-p)*30}px)`});
 };
 render(0);
 </script>

@@ -59,8 +59,8 @@ jobs:
             [ -z "$script" ] && continue
             base=$(basename "$script" .json)
             [ -n "$ELEVENLABS_API_KEY" ] || { echo "::error::Fandt ingen ElevenLabs-nøgle i repo-secrets"; exit 1; }
-            for model in eleven_v3 eleven_multilingual_v2; do
-              name="$base-$model"
+            for model in eleven_v3; do
+              name="$base"
               if ELEVENLABS_MODEL=$model python video/prepare.py "$script" "build/$name"; then
                 python video/render.py "build/$name" "dist/$name.mp4"
                 cp "build/$name/timing.json" "dist/$name.timing.json"
