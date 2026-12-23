@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="da"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;src:url(../fonts/Inter-Regular.otf);font-weight:400}
+@font-face{font-family:I;src:url(../fonts/Inter-Medium.otf);font-weight:500}
+@font-face{font-family:I;src:url(../fonts/Inter-SemiBold.otf);font-weight:600}
+@font-face{font-family:I;src:url(../fonts/Inter-Bold.otf);font-weight:700}
+@font-face{font-family:ID;src:url(../fonts/InterDisplay-ExtraBold.otf);font-weight:800}
+:root{--bg:#FAF6F1;--ink:#1C1917;--red:#C8321E;--green:#047857;--orange:#D97706;--muted:#78716C;--line:#E7DFD5;--blue:#1D4ED8;--soft:#EEE8E1}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;background:var(--bg);overflow:hidden;font-family:I,sans-serif;color:var(--ink)}
+.abs{position:absolute}
+.hdr{position:absolute;left:0;width:1080px;top:290px;display:flex;justify-content:center;align-items:center;gap:18px;font:800 50px/1 ID;letter-spacing:-.5px;white-space:nowrap}
+.hdr.green{color:var(--green)}
+.badge{width:62px;height:62px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font:800 36px/1 ID;flex:none}
+.badge.red{background:var(--red)}.badge.green{background:var(--green)}
+#panel{left:60px;top:395px;width:960px;height:960px;background:#fff;border-radius:36px;border:3px solid var(--line);box-shadow:0 30px 60px -30px rgba(60,40,20,.25);overflow:hidden}
+.scene{position:absolute;left:0;top:0;width:960px;height:960px;opacity:0}
+/* search */
+.search{position:absolute;left:50px;top:48px;width:854px;height:100px;border:3px solid #DDD5CB;border-radius:50px;display:flex;align-items:center;padding-left:34px;gap:22px;font:500 42px/1 I}
+.caret{display:inline-block;width:3px;height:46px;background:var(--ink);margin-left:3px}
+.sk{position:absolute;left:50px;width:860px}
+.sk i{display:block;border-radius:10px;background:var(--soft);margin-bottom:16px}
+.sk i.t{background:#D6DEF3;height:32px;width:560px}.sk i.u{height:16px;width:220px}.sk i.d{height:18px;width:780px}.sk i.d2{height:18px;width:620px}
+.pg3{position:absolute;left:0;width:960px;text-align:center;font:600 28px/1 I;color:#A8A29E;letter-spacing:2px}
+.res{position:absolute;left:50px;width:860px;transform-origin:0 0}
+.res .u{font:500 34px/1.2 I;color:var(--muted);display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.res .u b{width:42px;height:42px;border-radius:50%;background:var(--soft);display:inline-block}
+.res .t{display:inline-block;font:650 60px/1.2 I;color:var(--blue);white-space:nowrap;min-height:72px;letter-spacing:-.5px}
+.res .d{font:400 36px/1.4 I;color:#57534E;margin-top:12px;width:840px}
+/* labels */
+.lbl{position:absolute;display:flex;align-items:center;gap:10px;background:#fff;border:3px solid currentColor;border-radius:16px;padding:10px 18px 10px 12px;font:700 32px/1 I;white-space:nowrap;box-shadow:0 6px 16px -8px rgba(0,0,0,.25);opacity:0;z-index:5}
+.lbl .ic{width:36px;height:36px;border-radius:50%;background:currentColor;display:flex;align-items:center;justify-content:center;flex:none}
+.lbl .tx{color:var(--ink)}
+.lbl.red{color:var(--red)}.lbl.green{color:var(--green)}
+.tag{position:absolute;background:var(--green);color:#fff;font:700 30px/1 I;padding:9px 16px;border-radius:12px;white-space:nowrap;z-index:4}
+.hl{position:absolute;height:6px;border-radius:3px;background:var(--green);transform-origin:0 50%;z-index:4}
+svg#wires{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-events:none;overflow:visible;z-index:4}
+/* speed */
+.pill{position:absolute;left:50%;transform:translateX(-50%);top:56px;border:3px solid #DDD5CB;border-radius:40px;padding:16px 32px;font:600 36px/1 I;color:var(--muted);white-space:nowrap}
+.gnum{position:absolute;left:0;width:960px;top:330px;text-align:center;font:800 170px/1 ID;letter-spacing:-4px}
+.gsub{position:absolute;left:0;width:960px;top:520px;text-align:center;font:600 38px/1 I;color:var(--muted)}
+.legend{position:absolute;left:0;width:960px;top:720px;display:flex;justify-content:center;gap:22px}
+.legend span{display:flex;align-items:center;gap:10px;font:600 30px/1 I;color:#57534E;padding:12px 18px;border-radius:14px;background:#F7F3EE}
+.legend i{width:22px;height:22px;border-radius:50%}
+.chip{position:absolute;left:50%;top:820px;transform:translateX(-50%);display:flex;align-items:center;gap:18px;padding:14px 26px 14px 14px;border-radius:20px;border:3px solid var(--line);background:#fff;font:600 36px/1 I;white-space:nowrap}
+.thumb{width:64px;height:64px;border-radius:12px;background:linear-gradient(160deg,#BFD7EA 0 55%,#9DBF8A 55%);position:relative;overflow:hidden}
+/* profile */
+.pc{position:absolute;left:50px;top:50px;width:860px}
+.photos{display:flex;gap:14px;height:220px}
+.photos div{flex:1;border-radius:20px;background:var(--soft);position:relative;overflow:hidden}
+.pname{font:800 64px/1 ID;margin-top:36px;letter-spacing:-1px}
+.psub{font:500 36px/1 I;color:var(--muted);margin-top:16px}
+.row{display:flex;align-items:center;gap:22px;margin-top:56px;height:84px;font:600 42px/1 I}
+.row .ri{width:70px;height:70px;border-radius:50%;background:#F3EEE8;display:flex;align-items:center;justify-content:center;flex:none}
+.row .rv{position:relative;height:70px;display:flex;align-items:center}
+.row .bar{width:360px;height:26px;border-radius:13px;background:var(--soft)}
+.ok{width:44px;height:44px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center;margin-left:auto}
+/* pages */
+.page{position:absolute;background:#fff;border:3px solid var(--line);border-radius:24px;overflow:hidden}
+.page .pu{font:500 26px/1 I;color:var(--muted);padding:20px 24px 0}
+.page .pt{font:700 34px/1.15 I;color:var(--ink);padding:14px 24px 0}
+.page .pl{margin:16px 24px 0;height:14px;border-radius:7px;background:var(--soft)}
+.sect{position:absolute;left:24px;right:24px;height:118px;border-radius:18px;background:#F7F3EE;display:flex;align-items:center;gap:20px;padding:0 22px;font:700 38px/1 I}
+.sect i{width:72px;height:72px;border-radius:14px;flex:none}
+/* index */
+.empty{position:absolute;left:0;width:960px;top:300px;text-align:center}
+.empty .ei{width:150px;height:150px;border-radius:50%;margin:0 auto;border:6px solid var(--red);display:flex;align-items:center;justify-content:center}
+.empty p{font:700 44px/1 I;color:var(--red);margin-top:30px}
+.gsc{position:absolute;left:50px;top:600px;width:860px;border:3px solid var(--line);border-radius:26px;padding:28px 30px;background:#FCFAF7}
+.gsc h4{font:700 34px/1 I}
+.gsc .f{margin-top:20px;height:70px;border:3px solid #DDD5CB;border-radius:14px;display:flex;align-items:center;padding:0 20px;font:500 32px/1 I;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:12px;margin-top:22px;background:var(--blue);color:#fff;font:700 32px/1 I;padding:20px 28px;border-radius:16px}
+/* cta */
+.site{position:absolute;left:50px;top:44px;width:860px;height:640px;border:3px solid var(--line);border-radius:26px;overflow:hidden;background:#fff}
+.site .bar{height:58px;background:#F3EEE8;display:flex;align-items:center;gap:10px;padding:0 22px}
+.site .bar i{width:16px;height:16px;border-radius:50%;background:#D6CEC4}
+.site .bar span{margin-left:18px;font:500 24px/1 I;color:var(--muted)}
+.comment{position:absolute;left:50px;top:740px;width:860px;height:120px;border:3px solid #DDD5CB;border-radius:60px;display:flex;align-items:center;padding:0 16px 0 36px;font:700 48px/1 I;gap:4px;background:#fff}
+.send{margin-left:auto;width:84px;height:84px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+/* caption */
+#cap{position:absolute;left:30px;width:1020px;top:1500px;text-align:center;font:800 80px/1.12 ID;letter-spacing:-1px}
+#cap em{font-style:normal;color:var(--red)}
+#cap.g em{color:var(--green)}
+</style></head>
+<body>
+<div id="hdrA" class="hdr"></div><div id="hdrB" class="hdr"></div>
+<div id="panel" class="abs">
+
+ <!-- A: search (hook, f1) -->
+ <div class="scene" id="sA">
+  <div class="search" id="aSearch"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#78716C" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5 5"/></svg><span id="aQ"></span><span class="caret" id="aCaret"></span></div>
+  <div class="sk" id="aSk0" style="top:210px"><i class="u"></i><i class="t"></i><i class="d"></i><i class="d2"></i></div>
+  <div class="sk" id="aSk1" style="top:400px"><i class="u"></i><i class="t" style="width:500px"></i><i class="d"></i><i class="d2" style="width:540px"></i></div>
+  <div class="sk" id="aSk2" style="top:590px"><i class="u"></i><i class="t" style="width:600px"></i><i class="d"></i><i class="d2" style="width:660px"></i></div>
+  <div class="pg3" id="aPg3" style="top:770px">· · ·  SIDE 3  · · ·</div>
+  <div class="res" id="aCard" style="top:800px"><div class="u"><b></b>hansenbyg.dk</div><div class="t" id="aTitle"></div><div class="d" id="aDesc"></div></div>
+ </div>
+
+ <!-- B: speed -->
+ <div class="scene" id="sB">
+  <div class="pill">pagespeed.web.dev</div>
+  <svg class="abs" style="left:250px;top:200px" width="460" height="460" viewBox="0 0 460 460">
+   <circle cx="230" cy="230" r="200" fill="none" stroke="#F1ECE6" stroke-width="34"/>
+   <circle id="bArc" cx="230" cy="230" r="200" fill="none" stroke="#C8321E" stroke-width="34" stroke-linecap="round" transform="rotate(-90 230 230)"/>
+  </svg>
+  <div class="gnum" id="bNum">0</div><div class="gsub">Mobil</div>
+  <div class="legend" id="bLegend"><span><i style="background:var(--red)"></i>0–49</span><span><i style="background:var(--orange)"></i>50–89</span><span><i style="background:var(--green)"></i>90–100</span></div>
+  <div class="chip" id="bChip"><div class="thumb"><svg class="abs" style="left:8px;top:10px" width="48" height="30" viewBox="0 0 48 30"><path d="M4 28L18 10l10 12 6-7 10 13z" fill="#7FA36C"/><circle cx="38" cy="8" r="5" fill="#F4D27A"/></svg></div><span>forside-foto.jpg</span><span id="bSize" style="color:var(--red)">4,8 MB</span></div>
+ </div>
+
+ <!-- C: profile -->
+ <div class="scene" id="sC">
+  <div class="pc">
+   <div class="photos"><div id="cP0"></div><div id="cP1"></div><div id="cP2"></div></div>
+   <div class="pname">Hansen Byg</div><div class="psub">Tømrer i Valby</div>
+   <div class="row"><div class="ri"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#57534E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg></div><span style="width:270px">Telefon</span><div class="rv" id="cPhone"><div class="bar"></div></div><div class="ok" id="cOk0"></div></div>
+   <div class="row"><div class="ri"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#57534E" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><span style="width:270px">Åbningstider</span><div class="rv" id="cHours"><div class="bar"></div></div><div class="ok" id="cOk1"></div></div>
+  </div>
+ </div>
+
+ <!-- D: pages -->
+ <div class="scene" id="sD">
+  <div class="search" id="dSearch" style="opacity:0"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#78716C" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5 5"/></svg><span id="dQ"></span></div>
+  <div class="page" id="dBig" style="left:200px;top:60px;width:560px;height:840px"><div class="pu">hansenbyg.dk</div><div class="pt">Velkommen</div><div class="pl" style="width:300px"></div></div>
+  <div id="dSects"></div>
+ </div>
+
+ <!-- E: index -->
+ <div class="scene" id="sE">
+  <div class="search"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#78716C" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5 5"/></svg><span id="eQ"></span><span class="caret" id="eCaret"></span></div>
+  <div class="empty" id="eEmpty"><div class="ei"><svg width="70" height="70" viewBox="0 0 24 24" fill="none" stroke="#C8321E" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L20 20M8 8.5l5 4M13 8.5l-5 4"/></svg></div><p>Ingen resultater</p></div>
+  <div class="res" id="eFound" style="top:230px;opacity:0"><div class="u"><b></b>hansenbyg.dk</div><div class="t">Tømrer i Valby – Hansen Byg</div><div class="d">Tømrer i Valby og omegn. Tag, vinduer og køkkener.</div></div>
+  <div class="gsc" id="eGsc"><h4>Google Search Console</h4><div class="f">https://hansenbyg.dk</div><div class="btn" id="eBtn">Anmod om indeksering</div></div>
+ </div>
+
+ <!-- F: cta -->
+ <div class="scene" id="sF">
+  <div class="site" id="fSite"><div class="bar"><i></i><i></i><i></i><span>hansenbyg.dk</span></div><div id="fParts"></div></div>
+  <div class="comment" id="fComment"><span id="fTxt"></span><span class="caret" id="fCaret" style="height:52px"></span><div class="send" id="fSend"></div></div>
+ </div>
+</div>
+<svg id="wires"></svg>
+<div id="labels"></div><div id="tags"></div>
+<div id="cap"></div>
+
+<script>
+/* ================= engine ================= */
+const T = window.TIMING;
+const $ = id => document.getElementById(id);
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const seg=(t,a,b)=>clamp((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3);
+const eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const back=x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const lerp=(a,b,p)=>a+(b-a)*p;
+const norm=s=>s.toLowerCase().replace(/[.,?!:…»«"]/g,'').trim();
+const SEG={}; T.segments.forEach(s=>SEG[s.key]=s);
+const S=k=>SEG[k].s, E=k=>SEG[k].e;
+/* time of a spoken word: W('f1_fix','by') exact match, W('f2_bad','~page') substring; .e for word end */
+function Wd(k,w,nth=0){const sub=w.startsWith('~'),q=sub?w.slice(1):w;const m=T.words.filter(x=>x.seg===k&&(sub?norm(x.d).includes(q):norm(x.d)===q));if(!m[nth])throw new Error(`word ${w} not in ${k}`);return m[nth]}
+const W=(k,w,n)=>Wd(k,w,n).s, WE=(k,w,n)=>Wd(k,w,n).e;
+const typed=(s,p)=>s.slice(0,Math.round(s.length*clamp(p)));
+const ICON={x:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+ v:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+ V:'<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+ V26:'<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+ bubble:'<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>',
+ arrow:'<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>'};
+
+/* header: one per segment, plus extra timed headers */
+const HEADS=T.segments.map(s=>({t:s.s,h:s.header}));
+function addHeader(t,h){HEADS.push({t,h});HEADS.sort((a,b)=>a.t-b.t)}
+let hk=null;
+function header(t){
+  let i=0; for(let j=0;j<HEADS.length;j++) if(t>=HEADS[j].t-0.05) i=j;
+  const cur=HEADS[i], prev=HEADS[i-1];
+  const html=h=>`<span class="badge ${h[0]}">${h[1]==='✓'?ICON.V:(ICON[h[1]]||h[1])}</span><span>${h[2]}</span>`;
+  const A=$('hdrA'),B=$('hdrB');
+  if(hk!==i){A.innerHTML=html(cur.h);A.className='hdr '+cur.h[0];B.innerHTML=prev?html(prev.h):'';B.className='hdr '+(prev?prev.h[0]:'');hk=i}
+  const t0=i===0?0:cur.t-0.05, p=eo(seg(t,t0,t0+.35));
+  const same=prev&&prev.h.join()===cur.h.join();
+  A.style.opacity=same?1:p; A.style.transform=`translateY(${same?0:(1-p)*24}px)`;
+  B.style.opacity=prev&&!same?1-seg(t,t0,t0+.2):0; B.style.transform=`translateY(${-p*24}px)`;
+}
+/* captions: chunk words */
+const CH=[];(()=>{let cur=null;T.words.forEach((w,i)=>{const prev=T.words[i-1];
+  const brk=!cur||cur.w.length>=3||(prev&&/[.,?!:…]$/.test(prev.d))||prev.seg!==w.seg||(cur.w.map(x=>x.d).join(' ').length+w.d.length>16);
+  if(brk){cur={s:w.s,seg:w.seg,w:[]};CH.push(cur)} cur.w.push(w)});
+  CH.forEach((c,i)=>{const last=c.w[c.w.length-1];const nx=CH[i+1];c.e=nx?Math.min(nx.s,last.e+1.1):last.e+1.4;
+   c.html=c.w.map(w=>{let d=w.d.replace(/[.,…]+$/,'').replace(/ …$/,'').replace(/[.,]$/,'');return w.emph?`<em>${d}</em>`:d}).join(' ');
+   c.g=/_fix$|^cta$/.test(c.seg)})})();
+function caption(t){
+  const c=CH.find(c=>t>=c.s-0.04&&t<c.e), el=$('cap');
+  if(!c){el.style.opacity=0;return}
+  if(el.dataset.k!=c.s){el.innerHTML=c.html;el.dataset.k=c.s;el.className=c.g?'g':''}
+  const p=seg(t,c.s-0.04,c.s+.1); el.style.opacity=1; el.style.transform=`scale(${lerp(.9,1,back(p))})`;
+}
+/* scenes */
+function scene(id,a,b){const el=$(id),pin=eo(seg(t_,a-.05,a+.35)),pout=seg(t_,b-.05,b+.2);
+  el.style.opacity=pin*(1-pout); el.style.transform=`translateY(${(1-pin)*30-pout*20}px) scale(${lerp(.97,1,pin)})`; return pin>0&&pout<1}
+function pop(el,a,b=1e9,dy=0){const pin=seg(t_,a,a+.3),pout=seg(t_,b,b+.2);el.style.opacity=clamp(pin*2)*(1-pout);
+  el.style.transform=`translateY(${(1-eo(pin))*dy}px) scale(${lerp(.75,1,back(pin))})`;return pin}
+/* labels with wires */
+const LBL={};
+function label(id,kind,text){const d=document.createElement('div');d.className='lbl '+kind;d.innerHTML=`<span class="ic">${kind==='red'?ICON.x:ICON.v}</span><span class="tx">${text}</span>`;$('labels').appendChild(d);LBL[id]=d}
+let WIRES='';
+function showLabel(id,x,y,a,b,target){const d=LBL[id];d.style.left=x+'px';d.style.top=y+'px';pop(d,a,b,-10);const op=+d.style.opacity;
+  if(target&&op>0.01){const r=d.getBoundingClientRect(),p=target();const c=d.classList.contains('red')?'#C8321E':'#047857';
+   const fx=p.x<r.left?r.left:(p.x>r.right?r.right:r.left+r.width/2),fy=p.y<r.top?r.top:(p.y>r.bottom?r.bottom:r.top+r.height/2);
+   WIRES+=`<g opacity="${op}"><line x1="${fx}" y1="${fy}" x2="${p.x}" y2="${p.y}" stroke="${c}" stroke-width="3"/><circle cx="${p.x}" cy="${p.y}" r="8" fill="#fff" stroke="${c}" stroke-width="3"/></g>`}}
+const rightOf=(el,dx=16)=>()=>{const r=$(el).getBoundingClientRect();return{x:r.right+dx,y:r.top+r.height/2}};
+const below=(el,fx=.3,dy=10)=>()=>{const r=$(el).getBoundingClientRect();return{x:r.left+r.width*fx,y:r.bottom+dy}};
+const above=(el,fx=.5,dy=10)=>()=>{const r=$(el).getBoundingClientRect();return{x:r.left+r.width*fx,y:r.top-dy}};
+const leftOf=(el,dx=16)=>()=>{const r=$(el).getBoundingClientRect();return{x:r.left-dx,y:r.top+r.height/2}};
+let TAGS='';
+let t_=0;
+
+/* ================= scene content ================= */
+label('din','red','Din side'); label('bad1','red','Siger ingenting'); label('ok1','green','Under 60 tegn');
+label('red2','red','Rødt = langsomt'); label('tom','red','Tom profil'); label('hours','red','Forkerte åbningstider');
+label('one','red','Alt på én side'); label('right','green','Den rigtige side'); label('usyn','red','Usynlig'); label('found','green','Fundet af Google');
+label('free','green','Gratis udkast');
+addHeader(W('cta','skriv')-0.1,['red','bubble','Skriv »UDKAST« i en kommentar']);
+
+const GOOD=[['Tømrer','ydelse'],[' i ',null],['Valby','by'],[' – ',null],['Hansen Byg','navn']];
+const GOODTXT=GOOD.map(g=>g[0]).join('');
+const SECTS=[['Tag','#C9A27E','Tagrenovering i Valby','/tag'],['Vinduer','#9DBCD8','Nye vinduer i Valby','/vinduer'],['Køkken','#B9C9A3','Køkken i Valby','/koekken'],['Gulve','#D8BE97','Gulvlægning i Valby','/gulve']];
+$('dSects').innerHTML=SECTS.map((s,i)=>`<div class="page" id="dS${i}"><div class="pu">hansenbyg.dk${s[3]}</div><div class="pt">${s[2]}</div><div class="pl" style="width:70%"></div><div class="pl" style="width:50%"></div></div><div class="sect" id="dI${i}"><i style="background:${s[1]}"></i>${s[0]}</div>`).join('');
+const PHOTO=[
+ '<svg width="100%" height="100%" viewBox="0 0 100 80" preserveAspectRatio="xMidYMid slice"><rect width="100" height="80" fill="#CFE0EE"/><path d="M15 50L50 22l35 28z" fill="#A0522D"/><rect x="24" y="48" width="52" height="32" fill="#F1E3CF"/><rect x="44" y="58" width="12" height="22" fill="#8B5E3C"/></svg>',
+ '<svg width="100%" height="100%" viewBox="0 0 100 80" preserveAspectRatio="xMidYMid slice"><rect width="100" height="80" fill="#EFE6DA"/><rect x="28" y="14" width="44" height="52" fill="#fff" stroke="#8C7B6B" stroke-width="4"/><path d="M50 14v52M28 40h44" stroke="#8C7B6B" stroke-width="4"/><rect x="31" y="17" width="16" height="20" fill="#BFD7EA"/></svg>',
+ '<svg width="100%" height="100%" viewBox="0 0 100 80" preserveAspectRatio="xMidYMid slice"><rect width="100" height="80" fill="#E8EEE3"/><rect x="10" y="44" width="80" height="36" fill="#B08968"/><rect x="10" y="40" width="80" height="6" fill="#ECE4D8"/><rect x="18" y="12" width="26" height="20" rx="2" fill="#fff" stroke="#9AA98F" stroke-width="3"/><rect x="56" y="12" width="26" height="20" rx="2" fill="#fff" stroke="#9AA98F" stroke-width="3"/></svg>'];
+const SITEPARTS=[
+ {s:'left:30px;top:90px;width:200px;height:34px;border-radius:8px;background:#1C1917',html:''},
+ {s:'left:560px;top:96px;width:260px;height:22px;border-radius:11px;background:#E7DFD5',html:''},
+ {s:'left:30px;top:170px;width:440px',html:'<div style="font:800 62px/1.05 ID;letter-spacing:-1.5px">Tømrer i Valby</div>'},
+ {s:'left:30px;top:320px;width:400px;height:18px;border-radius:9px;background:#E7DFD5',html:''},
+ {s:'left:30px;top:354px;width:330px;height:18px;border-radius:9px;background:#E7DFD5',html:''},
+ {s:'left:30px;top:410px;padding:22px 34px;border-radius:16px;background:#047857;color:#fff;font:700 32px/1 I',html:'Få et fast tilbud'},
+ {s:'left:500px;top:160px;width:330px;height:420px;border-radius:22px;overflow:hidden',html:PHOTO[0]},
+ {s:'left:30px;top:520px;width:430px;height:60px;border-radius:14px;background:#F7F3EE;display:flex;align-items:center;gap:12px;padding:0 16px;font:600 26px/1 I;color:#57534E',html:'★★★★★ &nbsp;Østerbro, Valby, Vanløse'}];
+$('fParts').innerHTML=SITEPARTS.map((p,i)=>`<div class="abs" id="fP${i}" style="${p.s}">${p.html}</div>`).join('');
+const gaugeColor=v=>v<50?'#C8321E':v<90?'#D97706':'#047857';
+const C=2*Math.PI*200; $('bArc').setAttribute('stroke-dasharray',C);
+
+window.DURATION=T.duration;
+window.render=function(t){
+  t_=t; WIRES=''; TAGS=''; Object.values(LBL).forEach(d=>d.style.opacity=0);
+  header(t); caption(t);
+  const pp=eo(seg(t,0,.45)); $('panel').style.opacity=pp; $('panel').style.transform=`translateY(${(1-pp)*40}px)`;
+
+  /* ---- A: search ---- */
+  if(scene('sA',0,S('f2_bad'))){
+    const h=S('hook');
+    $('aQ').textContent=typed('tømrer valby',seg(t,h+.1,h+1.1));
+    $('aCaret').style.opacity=t<h+1.6&&Math.floor(t*3)%2===0?1:0;
+    const fadeSk=1-seg(t,S('f1_bad')-.1,S('f1_bad')+.3);
+    ['aSk0','aSk1','aSk2'].forEach((id,i)=>{const p=eo(seg(t,h+1.2+i*.18,h+1.6+i*.18));$(id).style.opacity=p*fadeSk;$(id).style.transform=`translateY(${(1-p)*30}px)`});
+    $('aPg3').style.opacity=eo(seg(t,h+1.9,h+2.3))*fadeSk;
+    const cin=eo(seg(t,h+2.2,h+2.6)), zoom=eio(seg(t,S('f1_bad'),S('f1_bad')+.8));
+    const card=$('aCard'); card.style.top=lerp(800,250,zoom)+'px'; card.style.opacity=cin*lerp(.6,1,zoom);
+    card.style.transform=`translateY(${(1-cin)*30}px) scale(${lerp(.72,1,zoom)})`;
+    $('aSearch').style.opacity=lerp(1,.4,zoom);
+    const tEl=$('aTitle'), tStart=W('f1_fix','tømrer')-.1, tEnd=WE('f1_fix','byg'), del=seg(t,tStart-.5,tStart-.1);
+    if(t<tStart-.5) tEl.textContent='Forside';
+    else if(t<tStart) tEl.textContent='Forside'.slice(0,Math.round(7*(1-del)));
+    else {let left=Math.round(GOODTXT.length*seg(t,tStart,tEnd)),html='';GOOD.forEach((g,i)=>{html+=`<span id="g${i}">${g[0].slice(0,Math.max(0,left))}</span>`;left-=g[0].length});tEl.innerHTML=html;
+      [[0,W('f1_fix','ydelse')],[2,W('f1_fix','by')],[4,W('f1_fix','navn')]].forEach(([i,a])=>{const s=$('g'+i);if(!s||!s.textContent)return;const r=s.getBoundingClientRect(),p=seg(t,a,a+.3)*(1-seg(t,S('f2_bad')-.2,S('f2_bad')));if(p<=0)return;
+        TAGS+=`<div class="hl" style="left:${r.left}px;top:${r.bottom+2}px;width:${r.width}px;transform:scaleX(${eo(p)})"></div><div class="tag" style="left:${r.left+r.width/2}px;top:${r.bottom+22}px;opacity:${clamp(p*2)};transform:translateX(-50%) scale(${lerp(.6,1,back(p))})">${GOOD[i][1]}</div>`})}
+    const dEl=$('aDesc'); dEl.style.marginTop=lerp(12,78,eo(seg(t,W('f1_fix','ydelse')-.1,W('f1_fix','ydelse')+.3)))+'px';
+    dEl.textContent=t<W('f1_fix','under')?'Velkommen til vores hjemmeside. Klik her for at læse mere.':(typed('Tømrer i Valby og omegn. Tag, vinduer og køkkener. Få et fast tilbud i dag.',seg(t,W('f1_fix','under'),W('f1_fix','under')+1.1))||' ');
+    showLabel('din',690,1100,W('hook','dig'),S('f1_bad'),rightOf('aTitle'));
+    showLabel('bad1',600,560,W('f1_bad','ikke'),S('f1_fix')-.1,rightOf('aTitle'));
+    showLabel('ok1',150,1080,W('f1_fix','~60'),S('f2_bad')-.1,below('aDesc',.25));
+  }
+  /* ---- B: speed ---- */
+  if(scene('sB',S('f2_bad'),S('f3_bad'))){
+    const a1=W('f2_bad','~pagespeed'), a2=W('f2_fix','markant')-.5;
+    let v=38*eio(seg(t,a1,a1+1.3)); v=lerp(v,92,eio(seg(t,a2,a2+1.4)));
+    $('bNum').textContent=Math.round(v); $('bNum').style.color=gaugeColor(v);
+    $('bArc').setAttribute('stroke-dashoffset',C*(1-v/100)); $('bArc').setAttribute('stroke',gaugeColor(v));
+    $('bArc').style.opacity=v>0.5?1:0;
+    pop($('bLegend'),W('f2_bad','~50')-.1,1e9,20);
+    const chip=$('bChip'), ci=seg(t,W('f2_fix','store')-.1,W('f2_fix','store')+.25);
+    chip.style.opacity=clamp(ci*2); const shrink=seg(t,W('f2_fix','~mindre')-.1,W('f2_fix','~mindre')+.4);
+    chip.style.transform=`translateX(-50%) translateY(${(1-eo(ci))*20}px) scale(${lerp(.8,1,back(ci))*lerp(1,.92,eo(shrink))})`;
+    $('bSize').textContent=shrink<.5?'4,8 MB':'0,2 MB'; $('bSize').style.color=shrink<.5?'var(--red)':'var(--green)';
+    $('bLegend').style.opacity=+$('bLegend').style.opacity*(1-seg(t,W('f2_fix','store')-.3,W('f2_fix','store')));
+    showLabel('red2',620,560,W('f2_bad','rødt'),S('f2_fix')-.1,()=>{const r=$('bNum').getBoundingClientRect();return{x:r.left+r.width/2+90,y:r.top+r.height/2}});
+  }
+  /* ---- C: profile ---- */
+  if(scene('sC',S('f3_bad'),S('f4_bad'))){
+    const ph=W('f3_fix','rigtige');
+    ['cP0','cP1','cP2'].forEach((id,i)=>{const p=seg(t,ph+i*.15,ph+i*.15+.35);const el=$(id);if(p>0&&!el.innerHTML)el.innerHTML=PHOTO[i];if(p<=0)el.innerHTML='';
+      const c=el.firstChild;if(c){c.style.opacity=p;c.style.transform=`scale(${lerp(1.15,1,eo(p))})`}});
+    const tel=W('f3_fix','telefon'), hrs=W('f3_fix','~åbningstider'), wrong=W('f3_bad','forkerte');
+    $('cPhone').innerHTML=t<tel?'<div class="bar"></div>':`<span style="color:var(--blue);opacity:${seg(t,tel,tel+.25)}">Ring op</span>`;
+    $('cHours').innerHTML=t<wrong?'<div class="bar"></div>':t<hrs?`<span style="color:var(--red);text-decoration:line-through;opacity:${seg(t,wrong,wrong+.25)}">Lukket hele ugen</span>`:`<span style="color:var(--green);opacity:${seg(t,hrs,hrs+.25)}">Åbent · lukker kl. 16</span>`;
+    [['cOk0',tel],['cOk1',hrs]].forEach(([id,a])=>{const el=$(id);el.innerHTML=ICON.V26;pop(el,a+.15)});
+    showLabel('tom',520,470,W('f3_bad','~google-profil'),wrong-.05,()=>{const r=$('cP2').getBoundingClientRect();return{x:r.left+r.width/2,y:r.bottom-30}});
+    showLabel('hours',380,1040,wrong,S('f3_fix'),below('cHours',.5,6));
+  }
+  /* ---- D: pages ---- */
+  if(scene('sD',S('f4_bad'),S('f5_bad'))){
+    const split=eio(seg(t,W('f4_fix','egen')-.1,W('f4_fix','egen')+.7)), q=W('f4_fix','tagrenovering');
+    $('dBig').style.opacity=1-split; $('dBig').style.transform=`scale(${lerp(1,.9,split)})`;
+    const qa=seg(t,q-.6,q-.3);$('dSearch').style.opacity=qa;$('dQ').textContent=typed('tagrenovering valby',seg(t,q-.3,q+.6));
+    SECTS.forEach((s,i)=>{const sect=$('dI'+i),pg=$('dS'+i);const pin=eo(seg(t,S('f4_bad')+.3+i*.15,S('f4_bad')+.6+i*.15));
+      const y0=230+i*150, col=i%2,row=Math.floor(i/2), x1=50+col*440, y1=190+row*370;
+      sect.style.left=lerp(224,x1+24,split)+'px'; sect.style.right='auto'; sect.style.width=lerp(512,380,split)+'px';
+      sect.style.top=lerp(y0,y1+230,split)+'px'; sect.style.opacity=pin*(1-seg(t,W('f4_fix','egen')+.5,W('f4_fix','egen')+.8))+(0);
+      pg.style.left=x1+'px';pg.style.top=y1+'px';pg.style.width='420px';pg.style.height='340px';
+      const pp2=seg(t,W('f4_fix','egen')+.2+i*.1,W('f4_fix','egen')+.6+i*.1);pg.style.opacity=pp2;pg.style.transform=`scale(${lerp(.85,1,back(pp2))})`;
+      pg.style.borderColor=i===0&&t>q+.5?'var(--green)':'var(--line)'; pg.style.boxShadow=i===0&&t>q+.5?'0 0 0 6px rgba(4,120,87,.15)':'none'});
+    showLabel('one',600,480,W('f4_bad','én'),W('f4_fix','egen')-.1,()=>{const r=$('dBig').getBoundingClientRect();return{x:r.right-6,y:r.top+260}});
+    showLabel('right',130,895,q+.6,S('f5_bad')-.1,null);
+  }
+  /* ---- E: index ---- */
+  if(scene('sE',S('f5_bad'),S('cta'))){
+    const q=W('f5_bad','site'), none=W('f5_bad','intet'), ask=W('f5_fix','~search')-.2, kig=W('f5_fix','kigge');
+    $('eQ').textContent=typed('site:hansenbyg.dk',seg(t,q-.2,q+.9)); $('eCaret').style.opacity=t<q+1.2&&Math.floor(t*3)%2===0?1:0;
+    const found=seg(t,kig+.5,kig+.9);
+    $('eEmpty').style.opacity=pop($('eEmpty'),none-.1)*(1-found);
+    const g=$('eGsc'),gp=eo(seg(t,ask,ask+.35)); g.style.opacity=gp; g.style.transform=`translateY(${(1-gp)*40}px)`;
+    const press=seg(t,kig,kig+.25); $('eBtn').style.transform=`scale(${1-Math.sin(press*Math.PI)*.08})`; $('eBtn').style.background=press>=1?'var(--green)':'var(--blue)';
+    $('eBtn').innerHTML=press>=1?ICON.V26+' Anmodet':'Anmod om indeksering';
+    const f=$('eFound'); f.style.opacity=found; f.style.transform=`translateY(${(1-eo(found))*20}px) scale(.82)`;
+    showLabel('usyn',600,720,none+.2,S('f5_fix'),()=>{const r=$('eEmpty').getBoundingClientRect();return{x:r.left+r.width/2+80,y:r.top+70}});
+    showLabel('found',470,560,kig+.8,1e9,()=>{const r=$('eFound').getBoundingClientRect();return{x:r.left+300,y:r.top+r.height*.45}});
+  }
+  /* ---- F: cta ---- */
+  if(scene('sF',S('cta'),1e9)){
+    const a=S('cta');
+    SITEPARTS.forEach((p,i)=>{const el=$('fP'+i);const pp3=seg(t,a+.2+i*.22,a+.55+i*.22);el.style.opacity=pp3;el.style.transform=`translateY(${(1-eo(pp3))*24}px)`});
+    const sk=W('cta','skriv'), ud=WE('cta','udkast',1);
+    const cm=$('fComment'),cp=eo(seg(t,sk-.3,sk)); cm.style.opacity=cp; cm.style.transform=`translateY(${(1-cp)*30}px)`;
+    $('fTxt').textContent=typed('UDKAST',seg(t,sk+.1,ud)); $('fCaret').style.opacity=t<ud+.3&&Math.floor(t*3)%2===0?1:0;
+    const sent=t>ud+.35; $('fSend').style.background=sent?'var(--green)':'var(--red)'; $('fSend').innerHTML=sent?ICON.V:ICON.arrow;
+    $('fSend').style.transform=`scale(${1+Math.sin(seg(t,ud+.2,ud+.5)*Math.PI)*.15})`;
+    showLabel('free',560,1015,W('cta','gratis'),1e9,()=>{const r=$('fP6').getBoundingClientRect();return{x:r.left+60,y:r.bottom-50}});
+  }
+  $('wires').innerHTML=WIRES; $('tags').innerHTML=TAGS;
+};
+render(0);
+</script>
+</body></html>

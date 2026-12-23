@@ -1,0 +1,82 @@
+name: Lav forklaringsvideo
+
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "Manuskript, fx video/scripts/google-5-fejl.json"
+        required: true
+      voice:
+        description: "Navn på stemmen (tom = første stemme under My voices)"
+        required: false
+  push:
+    branches: [video-maskine]
+    paths: ["video/scripts/**"]
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer værktøjer
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q playwright==1.49.1
+          python -m playwright install --with-deps chromium
+
+      - name: Find manuskripter
+        id: pick
+        env:
+          INPUT_SCRIPT: ${{ github.event.inputs.script }}
+        run: |
+          if [ -n "$INPUT_SCRIPT" ]; then
+            echo "$INPUT_SCRIPT" > scripts.txt
+          else
+            git diff --name-only HEAD~1 HEAD -- 'video/scripts/*.json' > scripts.txt || true
+          fi
+          cat scripts.txt
+
+      - name: Stemme og video
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_NAME: ${{ github.event.inputs.voice }}
+        run: |
+          mkdir -p dist
+          while read -r script; do
+            [ -z "$script" ] && continue
+            name=$(basename "$script" .json)
+            python video/prepare.py "$script" "build/$name"
+            python video/render.py "build/$name" "dist/$name.mp4"
+            cp "build/$name/timing.json" "dist/$name.timing.json"
+          done < scripts.txt
+          ls -la dist
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: videoer
+          path: dist/
+
+      - name: Læg videoerne på posts-grenen
+        run: |
+          [ -z "$(ls dist/*.mp4 2>/dev/null)" ] && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git fetch -q origin posts
+          git worktree add -q ../posts origin/posts
+          mkdir -p ../posts/videos/explainer
+          cp dist/* ../posts/videos/explainer/
+          cd ../posts
+          git add videos/explainer
+          git commit -q -m "Ny forklaringsvideo: $(ls ../$(basename $GITHUB_WORKSPACE)/dist/*.mp4 | xargs -n1 basename | tr '\n' ' ')"
+          git push -q origin HEAD:posts
