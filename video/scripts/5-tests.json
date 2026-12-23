@@ -1,0 +1,87 @@
+{
+  "title": "5 tests, der afslører, om din hjemmeside taber kunder",
+  "scene": "5-tests",
+  "_syntax": "*ord* = fremhævet i underteksten. [VIST|udtalt] = vises som VIST, læses op som udtalt. pause_after = sekunders pause efter segmentet.",
+  "_pitch": "Din hjemmeside kan tabe kunder, uden at du opdager det. 5 tests på 5 minutter – gem videoen. Stopur i hurtig gengivelse, scoreboard, Hansen Byg testet som eksempel (2/5).",
+  "segments": [
+    {
+      "key": "hook",
+      "header": [
+        "red",
+        "?",
+        "Taber din hjemmeside kunder?"
+      ],
+      "text": "Din hjemmeside kan tabe kunder, uden at du *opdager* det. Her er *fem* tests, der tager fem minutter i alt. *Gem* videoen.",
+      "pause_after": 0.9
+    },
+    {
+      "key": "s1",
+      "header": [
+        "red",
+        "1",
+        "Ring med ét tryk"
+      ],
+      "text": "Test ét. Kan man *ringe,* bare ved at trykke på dit nummer? Hos Hansen Byg: *nej.*",
+      "pause_after": 0.8
+    },
+    {
+      "key": "s2",
+      "header": [
+        "green",
+        "2",
+        "Hængelåsen"
+      ],
+      "text": "Test to. Er der en *hængelås* ved adressen? *Ja.* Bestået.",
+      "pause_after": 0.8
+    },
+    {
+      "key": "s3",
+      "header": [
+        "red",
+        "3",
+        "5-sekunders-testen"
+      ],
+      "text": "Test tre. Kan en fremmed se på fem sekunder, hvad du *laver,* og hvor? Her står der bare *velkommen.*",
+      "pause_after": 0.8
+    },
+    {
+      "key": "s4",
+      "header": [
+        "green",
+        "4",
+        "Google dig selv"
+      ],
+      "text": "Test fire. Søg på dit firmanavn og din *by.* Kommer profilen frem med de rigtige *åbningstider?* Bestået.",
+      "pause_after": 0.8
+    },
+    {
+      "key": "s5",
+      "header": [
+        "red",
+        "5",
+        "Hastigheden"
+      ],
+      "text": "Test fem. Test siden i Googles gratis *hastighedstest,* og se på tallet for mobil. Er tallet *rødt,* er siden for langsom.",
+      "pause_after": 0.9
+    },
+    {
+      "key": "s6",
+      "header": [
+        "red",
+        "!",
+        "Resultat: 2 ud af 5"
+      ],
+      "text": "To ud af fem. Der *smutter* kunder. Gem videoen, og lav testene på din *egen* side.",
+      "pause_after": 1.0
+    },
+    {
+      "key": "cta",
+      "header": [
+        "green",
+        "✓",
+        "Gratis test af din side"
+      ],
+      "text": "Eller lad os gøre det. Skriv [*TJEK*|tjek] i *kommentarfeltet,* så tester vi din side *gratis* og sender dig *tre* konkrete forbedringer."
+    }
+  ]
+}
