@@ -1,0 +1,86 @@
+{
+  "title": "SEO eller lokal SEO: hvad er forskellen?",
+  "scene": "seo-vs-lokal-seo",
+  "_syntax": "*ord* = fremhævet i underteksten. [VIST|udtalt] = vises som VIST, læses op som udtalt. pause_after = sekunders pause efter segmentet.",
+  "segments": [
+    {
+      "key": "hook",
+      "header": [
+        "red",
+        "?",
+        "SEO eller lokal SEO?"
+      ],
+      "text": "SEO og lokal SEO. Det lyder ens, men det er *to* forskellige ting. Og de fleste blander dem *sammen.*",
+      "pause_after": 0.9
+    },
+    {
+      "key": "s1",
+      "header": [
+        "green",
+        "1",
+        "Kortet = lokal SEO"
+      ],
+      "text": "Når nogen søger efter en tømrer i Valby, kommer der ofte først et *kort* med tre virksomheder. Det er *lokal* SEO. Her er det din *Google-profil,* der tæller.",
+      "pause_after": 0.9
+    },
+    {
+      "key": "s2",
+      "header": [
+        "green",
+        "2",
+        "Listen = klassisk SEO"
+      ],
+      "text": "Under kortet kommer de *almindelige* resultater. Det er *klassisk* SEO. Her er det din *hjemmeside,* der tæller.",
+      "pause_after": 1.1
+    },
+    {
+      "key": "s3",
+      "header": [
+        "green",
+        "✓",
+        "Det tæller på kortet"
+      ],
+      "text": "På kortet betyder tre ting mest: den rigtige *kategori* på profilen, hvor *tæt* du er på kunden, og dine *anmeldelser.*",
+      "pause_after": 1.1
+    },
+    {
+      "key": "s4",
+      "header": [
+        "green",
+        "✓",
+        "Det tæller i listen"
+      ],
+      "text": "I listen betyder det meget, at du har en *side* til hver ydelse, at du nævner *byen,* og at andre sider *linker* til dig.",
+      "pause_after": 1.1
+    },
+    {
+      "key": "s5",
+      "header": [
+        "red",
+        "!",
+        "Pladsen på kortet kan ikke købes"
+      ],
+      "text": "Og husk: Annoncer kan stå *over* kortet. Men selve pladsen på kortet kan du *ikke* købe. Det siger Google *selv.*",
+      "pause_after": 1.1
+    },
+    {
+      "key": "s6",
+      "header": [
+        "green",
+        "✓",
+        "Gør begge dele"
+      ],
+      "text": "De lokale virksomheder, der får flest kunder, gør *begge* dele. Profilen får dig op på *kortet.* Hjemmesiden får kunden til at *ringe.*",
+      "pause_after": 1.1
+    },
+    {
+      "key": "cta",
+      "header": [
+        "green",
+        "✓",
+        "Gratis tjek af din side"
+      ],
+      "text": "Er du i tvivl om, hvordan din egen side klarer sig? Skriv [*TJEK*|tjek] i *kommentarfeltet,* så kigger vi *gratis* på din hjemmeside og Google-profil og sender dig *tre* konkrete forbedringer."
+    }
+  ]
+}
