@@ -1,0 +1,1023 @@
+{
+ "title": "Google Ads eller SEO: hvad skal du vælge først?",
+ "scene": "ads-eller-seo",
+ "voice": "(fra ELEVENLABS_VOICE_ID)",
+ "model": "eleven_v3",
+ "duration": 53.45,
+ "segments": [
+  {
+   "key": "hook",
+   "header": [
+    "red",
+    "?",
+    "Google Ads eller SEO?"
+   ],
+   "s": 0.35,
+   "e": 8.69
+  },
+  {
+   "key": "s1",
+   "header": [
+    "green",
+    "A",
+    "Google Ads: betal pr. klik"
+   ],
+   "s": 8.69,
+   "e": 16.57
+  },
+  {
+   "key": "s2",
+   "header": [
+    "green",
+    "B",
+    "SEO: bygger op over tid"
+   ],
+   "s": 16.57,
+   "e": 22.61
+  },
+  {
+   "key": "s3",
+   "header": [
+    "red",
+    "!",
+    "Den dyreste fejl"
+   ],
+   "s": 22.61,
+   "e": 32.09
+  },
+  {
+   "key": "s4",
+   "header": [
+    "green",
+    "✓",
+    "Den rigtige rækkefølge"
+   ],
+   "s": 32.09,
+   "e": 43.57
+  },
+  {
+   "key": "cta",
+   "header": [
+    "green",
+    "✓",
+    "Gratis tjek af din side"
+   ],
+   "s": 43.57,
+   "e": 51.85000000000001
+  }
+ ],
+ "words": [
+  {
+   "d": "Google",
+   "s": 0.35,
+   "e": 0.67,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "Ads",
+   "s": 0.77,
+   "e": 1.07,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "eller",
+   "s": 1.123,
+   "e": 1.39,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "SEO?",
+   "s": 1.51,
+   "e": 2.27,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "Det",
+   "s": 2.31,
+   "e": 2.43,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "ene",
+   "s": 2.51,
+   "e": 2.75,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "virker",
+   "s": 2.81,
+   "e": 3.07,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "med",
+   "s": 3.11,
+   "e": 3.23,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "det",
+   "s": 3.25,
+   "e": 3.31,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "samme.",
+   "s": 3.37,
+   "e": 4.03,
+   "seg": "hook",
+   "emph": true
+  },
+  {
+   "d": "Det",
+   "s": 4.05,
+   "e": 4.11,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "andet",
+   "s": 4.15,
+   "e": 4.35,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "tager",
+   "s": 4.39,
+   "e": 4.67,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "tid,",
+   "s": 4.73,
+   "e": 5.07,
+   "seg": "hook",
+   "emph": true
+  },
+  {
+   "d": "men",
+   "s": 5.11,
+   "e": 5.23,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "bliver",
+   "s": 5.257,
+   "e": 5.47,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "ved.",
+   "s": 5.53,
+   "e": 6.27,
+   "seg": "hook",
+   "emph": true
+  },
+  {
+   "d": "Hvilket",
+   "s": 6.31,
+   "e": 6.59,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "skal",
+   "s": 6.638,
+   "e": 6.83,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "du",
+   "s": 6.883,
+   "e": 6.99,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "vælge",
+   "s": 7.017,
+   "e": 7.23,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "først?",
+   "s": 7.29,
+   "e": 7.79,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "Med",
+   "s": 8.69,
+   "e": 8.85,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "Google",
+   "s": 8.896,
+   "e": 9.17,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "Ads",
+   "s": 9.25,
+   "e": 9.49,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "betaler",
+   "s": 9.55,
+   "e": 9.97,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "du,",
+   "s": 10.023,
+   "e": 10.21,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "hver",
+   "s": 10.226,
+   "e": 10.29,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "gang",
+   "s": 10.338,
+   "e": 10.53,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "nogen",
+   "s": 10.61,
+   "e": 10.85,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "klikker.",
+   "s": 10.898,
+   "e": 11.41,
+   "seg": "s1",
+   "emph": true
+  },
+  {
+   "d": "Du",
+   "s": 11.463,
+   "e": 11.57,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "kan",
+   "s": 11.59,
+   "e": 11.65,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "stå",
+   "s": 11.703,
+   "e": 11.89,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "øverst",
+   "s": 11.93,
+   "e": 12.29,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "fra",
+   "s": 12.39,
+   "e": 12.69,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "i",
+   "s": 12.73,
+   "e": 12.77,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "morgen.",
+   "s": 12.81,
+   "e": 13.49,
+   "seg": "s1",
+   "emph": true
+  },
+  {
+   "d": "Men",
+   "s": 13.51,
+   "e": 13.57,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "stopper",
+   "s": 13.634,
+   "e": 13.97,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "du",
+   "s": 13.997,
+   "e": 14.05,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "med",
+   "s": 14.09,
+   "e": 14.21,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "at",
+   "s": 14.237,
+   "e": 14.29,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "betale,",
+   "s": 14.33,
+   "e": 14.77,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "er",
+   "s": 14.85,
+   "e": 15.01,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "du",
+   "s": 15.037,
+   "e": 15.09,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "væk.",
+   "s": 15.143,
+   "e": 15.57,
+   "seg": "s1",
+   "emph": true
+  },
+  {
+   "d": "SEO",
+   "s": 16.57,
+   "e": 16.89,
+   "seg": "s2",
+   "emph": false
+  },
+  {
+   "d": "koster",
+   "s": 16.93,
+   "e": 17.21,
+   "seg": "s2",
+   "emph": false
+  },
+  {
+   "d": "ikke",
+   "s": 17.242,
+   "e": 17.37,
+   "seg": "s2",
+   "emph": false
+  },
+  {
+   "d": "noget",
+   "s": 17.397,
+   "e": 17.53,
+   "seg": "s2",
+   "emph": false
+  },
+  {
+   "d": "pr.",
+   "s": 17.61,
+   "e": 17.93,
+   "seg": "s2",
+   "emph": false
+  },
+  {
+   "d": "klik.",
+   "s": 17.962,
+   "e": 18.81,
+   "seg": "s2",
+   "emph": false
+  },
+  {
+   "d": "Det",
+   "s": 18.85,
+   "e": 18.97,
+   "seg": "s2",
+   "emph": false
+  },
+  {
+   "d": "tager",
+   "s": 19.01,
+   "e": 19.13,
+   "seg": "s2",
+   "emph": false
+  },
+  {
+   "d": "tid,",
+   "s": 19.21,
+   "e": 19.85,
+   "seg": "s2",
+   "emph": true
+  },
+  {
+   "d": "men",
+   "s": 19.89,
+   "e": 20.01,
+   "seg": "s2",
+   "emph": false
+  },
+  {
+   "d": "det,",
+   "s": 20.05,
+   "e": 20.21,
+   "seg": "s2",
+   "emph": false
+  },
+  {
+   "d": "du",
+   "s": 20.223,
+   "e": 20.25,
+   "seg": "s2",
+   "emph": false
+  },
+  {
+   "d": "bygger,",
+   "s": 20.33,
+   "e": 20.81,
+   "seg": "s2",
+   "emph": false
+  },
+  {
+   "d": "bliver",
+   "s": 20.837,
+   "e": 21.05,
+   "seg": "s2",
+   "emph": false
+  },
+  {
+   "d": "stående.",
+   "s": 21.103,
+   "e": 21.61,
+   "seg": "s2",
+   "emph": true
+  },
+  {
+   "d": "Den",
+   "s": 22.61,
+   "e": 22.77,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "dyreste",
+   "s": 22.85,
+   "e": 23.25,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "fejl?",
+   "s": 23.33,
+   "e": 24.01,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "At",
+   "s": 24.103,
+   "e": 24.29,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "betale",
+   "s": 24.35,
+   "e": 24.77,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "for",
+   "s": 24.81,
+   "e": 24.93,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "annoncer,",
+   "s": 24.983,
+   "e": 25.57,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "der",
+   "s": 25.59,
+   "e": 25.65,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "sender",
+   "s": 25.684,
+   "e": 25.89,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "folk",
+   "s": 25.938,
+   "e": 26.13,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "til",
+   "s": 26.17,
+   "e": 26.29,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "en",
+   "s": 26.317,
+   "e": 26.37,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "hjemmeside,",
+   "s": 26.418,
+   "e": 27.09,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "der",
+   "s": 27.11,
+   "e": 27.17,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "ikke",
+   "s": 27.25,
+   "e": 27.57,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "sælger.",
+   "s": 27.623,
+   "e": 28.05,
+   "seg": "s3",
+   "emph": true
+  },
+  {
+   "d": "Så",
+   "s": 28.33,
+   "e": 28.69,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "betaler",
+   "s": 28.73,
+   "e": 29.01,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "du",
+   "s": 29.037,
+   "e": 29.09,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "for",
+   "s": 29.13,
+   "e": 29.25,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "klik,",
+   "s": 29.314,
+   "e": 29.81,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "der",
+   "s": 29.83,
+   "e": 29.89,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "aldrig",
+   "s": 30.023,
+   "e": 30.53,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "ringer.",
+   "s": 30.65,
+   "e": 31.09,
+   "seg": "s3",
+   "emph": true
+  },
+  {
+   "d": "Så",
+   "s": 32.09,
+   "e": 32.25,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "rækkefølgen",
+   "s": 32.29,
+   "e": 32.97,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "er:",
+   "s": 33.05,
+   "e": 33.29,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "Først",
+   "s": 33.53,
+   "e": 34.01,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "en",
+   "s": 34.063,
+   "e": 34.17,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "hjemmeside,",
+   "s": 34.218,
+   "e": 34.81,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "der",
+   "s": 34.83,
+   "e": 34.89,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "virker,",
+   "s": 34.95,
+   "e": 35.53,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "og",
+   "s": 35.557,
+   "e": 35.61,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "en",
+   "s": 35.663,
+   "e": 35.77,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "gratis",
+   "s": 35.816,
+   "e": 36.09,
+   "seg": "s4",
+   "emph": true
+  },
+  {
+   "d": "Google-profil.",
+   "s": 36.147,
+   "e": 37.05,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "Så",
+   "s": 37.33,
+   "e": 37.69,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "SEO,",
+   "s": 37.81,
+   "e": 38.33,
+   "seg": "s4",
+   "emph": true
+  },
+  {
+   "d": "der",
+   "s": 38.37,
+   "e": 38.49,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "bygger",
+   "s": 38.543,
+   "e": 38.81,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "op.",
+   "s": 38.917,
+   "e": 39.57,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "Og",
+   "s": 39.717,
+   "e": 40.01,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "annoncer,",
+   "s": 40.077,
+   "e": 40.81,
+   "seg": "s4",
+   "emph": true
+  },
+  {
+   "d": "hvis",
+   "s": 40.842,
+   "e": 40.97,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "du",
+   "s": 40.997,
+   "e": 41.05,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "har",
+   "s": 41.09,
+   "e": 41.21,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "brug",
+   "s": 41.237,
+   "e": 41.45,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "for",
+   "s": 41.49,
+   "e": 41.61,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "kunder",
+   "s": 41.65,
+   "e": 42.01,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "nu.",
+   "s": 42.143,
+   "e": 42.57,
+   "seg": "s4",
+   "emph": true
+  },
+  {
+   "d": "Er",
+   "s": 43.57,
+   "e": 43.65,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "din",
+   "s": 43.69,
+   "e": 43.81,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "hjemmeside",
+   "s": 43.858,
+   "e": 44.29,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "klar",
+   "s": 44.338,
+   "e": 44.53,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "til",
+   "s": 44.57,
+   "e": 44.69,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "at",
+   "s": 44.717,
+   "e": 44.77,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "få",
+   "s": 44.823,
+   "e": 44.93,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "besøg?",
+   "s": 44.99,
+   "e": 45.65,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "Skriv",
+   "s": 45.757,
+   "e": 46.13,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "TJEK",
+   "s": 46.183,
+   "e": 46.53,
+   "seg": "cta",
+   "emph": true
+  },
+  {
+   "d": "i",
+   "s": 46.61,
+   "e": 46.69,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "kommentarfeltet,",
+   "s": 46.73,
+   "e": 47.81,
+   "seg": "cta",
+   "emph": true
+  },
+  {
+   "d": "så",
+   "s": 47.837,
+   "e": 47.89,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "kigger",
+   "s": 47.93,
+   "e": 48.13,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "vi",
+   "s": 48.183,
+   "e": 48.29,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "gratis",
+   "s": 48.359,
+   "e": 48.77,
+   "seg": "cta",
+   "emph": true
+  },
+  {
+   "d": "på",
+   "s": 48.823,
+   "e": 48.93,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "den",
+   "s": 48.97,
+   "e": 49.09,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "og",
+   "s": 49.197,
+   "e": 49.41,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "sender",
+   "s": 49.444,
+   "e": 49.65,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "dig",
+   "s": 49.73,
+   "e": 49.97,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "tre",
+   "s": 50.07,
+   "e": 50.37,
+   "seg": "cta",
+   "emph": true
+  },
+  {
+   "d": "konkrete",
+   "s": 50.43,
+   "e": 50.93,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "forbedringer.",
+   "s": 50.99,
+   "e": 51.65,
+   "seg": "cta",
+   "emph": false
+  }
+ ]
+}
