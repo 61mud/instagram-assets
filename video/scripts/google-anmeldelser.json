@@ -1,0 +1,77 @@
+{
+  "title": "Sådan får du flere Google-anmeldelser – uden rabat",
+  "scene": "google-anmeldelser",
+  "_syntax": "*ord* = fremhævet i underteksten. [VIST|udtalt] = vises som VIST, læses op som udtalt. pause_after = sekunders pause efter segmentet.",
+  "_pitch": "Mange giver rabat for en anmeldelse. Det forbyder Google. Myte-åbning, derefter 4 regler vist i en telefon (SMS-tråd, anmeldelseslink, svar på dårlig anmeldelse).",
+  "segments": [
+    {
+      "key": "hook",
+      "header": [
+        "red",
+        "!",
+        "Rabat for en anmeldelse?"
+      ],
+      "text": "Giver du kunderne *rabat* for en anmeldelse? Det *forbyder* Google. Og så kan anmeldelserne blive *fjernet.*",
+      "pause_after": 0.8
+    },
+    {
+      "key": "s0",
+      "header": [
+        "red",
+        "!",
+        "Under 20 anmeldelser?"
+      ],
+      "text": "Og anmeldelser betyder *meget.* I en amerikansk undersøgelse fravælger næsten hver anden kunde en virksomhed med under [*20*|tyve] anmeldelser.",
+      "pause_after": 1.0
+    },
+    {
+      "key": "s1",
+      "header": [
+        "green",
+        "1",
+        "Spørg, mens kunden er glad"
+      ],
+      "text": "Så sådan gør du i stedet. Spørg, mens kunden er *glad.* Lige når opgaven er færdig. Ikke tre uger *efter.*",
+      "pause_after": 1.0
+    },
+    {
+      "key": "s2",
+      "header": [
+        "green",
+        "2",
+        "Send det direkte link"
+      ],
+      "text": "Send det *direkte* link. Det finder du under *anmeldelser* på din Google-profil. Så lander kunden lige i *stjernerne.*",
+      "pause_after": 1.0
+    },
+    {
+      "key": "s3",
+      "header": [
+        "green",
+        "3",
+        "Skriv personligt"
+      ],
+      "text": "Skriv *personligt.* Brug kundens *navn,* og nævn *opgaven.* Så føles det ikke som en robot.",
+      "pause_after": 1.0
+    },
+    {
+      "key": "s4",
+      "header": [
+        "green",
+        "4",
+        "Svar på dem alle"
+      ],
+      "text": "Og svar på *alle* anmeldelser. Også de *dårlige.* Kort, roligt og med en *løsning.*",
+      "pause_after": 1.0
+    },
+    {
+      "key": "cta",
+      "header": [
+        "green",
+        "✓",
+        "Gratis tjek af din profil"
+      ],
+      "text": "Vil du have et *gratis* tjek af din Google-profil? Skriv [*TJEK*|tjek] i *kommentarfeltet,* så sender vi dig *tre* konkrete forbedringer."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "title": "Hvorfor ligger din konkurrent over dig på Google Maps?",
+  "scene": "google-maps-placering",
+  "_syntax": "*ord* = fremhævet i underteksten. [VIST|udtalt] = vises som VIST, læses op som udtalt. pause_after = sekunders pause efter segmentet.",
+  "_pitch": "To af de tre ting, Google kigger på, kan du styre. Den tredje kan du glemme. Fuldskærms-kort med kamerakørsel; Hansen Byg rykker fra nr. 7 til nr. 3 (eksempel).",
+  "segments": [
+    {
+      "key": "hook",
+      "header": [
+        "red",
+        "?",
+        "Hvorfor ligger de over dig?"
+      ],
+      "text": "Din konkurrent ligger øverst på Google Maps. Du ligger nummer *syv.* Hvorfor?",
+      "pause_after": 0.8
+    },
+    {
+      "key": "s1",
+      "header": [
+        "green",
+        "3",
+        "Google kigger på tre ting"
+      ],
+      "text": "Google siger det selv. Det handler om *tre* ting. Hvor godt du *passer* til søgningen. Hvor *tæt* du er på. Og hvor *kendt* du er.",
+      "pause_after": 1.0
+    },
+    {
+      "key": "s2",
+      "header": [
+        "red",
+        "1",
+        "Afstand kan du ikke ændre"
+      ],
+      "text": "Den første kan du *glemme.* Søger kunden fra den anden ende af byen, ligger andre bare *tættere* på.",
+      "pause_after": 1.0
+    },
+    {
+      "key": "s3",
+      "header": [
+        "green",
+        "2",
+        "Relevans kan du styre"
+      ],
+      "text": "Men relevans kan du *styre.* Vælg den mest præcise *kategori.* Skriv alle dine *ydelser* på. Og hold åbningstiderne *opdateret.*",
+      "pause_after": 1.0
+    },
+    {
+      "key": "s4",
+      "header": [
+        "green",
+        "3",
+        "Kendthed bygger du op"
+      ],
+      "text": "Og kendthed bygger du *op.* Flere *anmeldelser.* Svar på *dem* alle. Og en hjemmeside, som andre sider *linker* til.",
+      "pause_after": 1.0
+    },
+    {
+      "key": "s5",
+      "header": [
+        "red",
+        "!",
+        "Pladsen kan ikke købes"
+      ],
+      "text": "Og nej. Du kan ikke *betale* Google for en bedre plads på kortet. Den skal *fortjenes.*",
+      "pause_after": 1.0
+    },
+    {
+      "key": "cta",
+      "header": [
+        "green",
+        "✓",
+        "Gratis tjek af din profil"
+      ],
+      "text": "Vil du vide, hvad der holder *din* profil nede? Skriv [*TJEK*|tjek] i *kommentarfeltet,* så kigger vi *gratis* på din Google-profil og hjemmeside og sender dig *tre* konkrete forbedringer."
+    }
+  ]
+}
