@@ -1,0 +1,77 @@
+{
+  "title": "Hvad er et søgeord, og hvordan finder du dine gratis?",
+  "scene": "soegeord",
+  "_syntax": "*ord* = fremhævet i underteksten. [VIST|udtalt] = vises som VIST, læses op som udtalt. pause_after = sekunders pause efter segmentet.",
+  "_pitch": "Du kalder det facaderenovering. Dine kunder skriver 'male hus'. Kæmpe søgefelt + notesblok, der samler søgeord fra fire gratis kilder.",
+  "segments": [
+    {
+      "key": "hook",
+      "header": [
+        "red",
+        "?",
+        "Hvad skriver dine kunder?"
+      ],
+      "text": "Du kalder det *facaderenovering.* Dine kunder skriver *male hus.* Og så finder de ikke *dig.*",
+      "pause_after": 0.9
+    },
+    {
+      "key": "s1",
+      "header": [
+        "green",
+        "=",
+        "Søgeord = kundens ord"
+      ],
+      "text": "Et søgeord er bare det, kunden *skriver* i Google. Ikke det, du *kalder* det.",
+      "pause_after": 1.0
+    },
+    {
+      "key": "s2",
+      "header": [
+        "green",
+        "1",
+        "Se Googles forslag"
+      ],
+      "text": "Sådan finder du dem gratis. Skriv din ydelse i Google, og se, hvad den *foreslår,* mens du skriver.",
+      "pause_after": 1.0
+    },
+    {
+      "key": "s3",
+      "header": [
+        "green",
+        "2",
+        "Kig i bunden af siden"
+      ],
+      "text": "Rul ned i *bunden* af siden. Der står flere *søgninger,* som folk laver.",
+      "pause_after": 1.0
+    },
+    {
+      "key": "s4",
+      "header": [
+        "green",
+        "3",
+        "Dine egne tal og kunder"
+      ],
+      "text": "Har du Search Console, kan du se de ord, folk *allerede* finder dig på. Og spørg dine kunder: Hvad skrev du, da du *fandt* os?",
+      "pause_after": 1.0
+    },
+    {
+      "key": "s5",
+      "header": [
+        "green",
+        "✓",
+        "Brug ordene de rigtige steder"
+      ],
+      "text": "Brug så ordene i din *sidetitel,* i *overskriften* og på en *side* til hver ydelse.",
+      "pause_after": 1.0
+    },
+    {
+      "key": "cta",
+      "header": [
+        "green",
+        "✓",
+        "Gratis tjek af dine ord"
+      ],
+      "text": "Vil du vide, om din hjemmeside bruger kundernes ord? Skriv [*TJEK*|tjek] i *kommentarfeltet,* så kigger vi *gratis* på den og sender dig *tre* konkrete forbedringer."
+    }
+  ]
+}
