@@ -173,15 +173,15 @@ const HEADS=T.segments.map(s=>({t:s.s,h:s.header}));
 function addHeader(t,h){HEADS.push({t,h});HEADS.sort((a,b)=>a.t-b.t)}
 let hk=null;
 function header(t){
-  let i=0; for(let j=0;j<HEADS.length;j++) if(t>=HEADS[j].t-0.05) i=j;
+  let i=0; for(let j=0;j<HEADS.length;j++) if(t>=HEADS[j].t-0.35) i=j;
   const cur=HEADS[i], prev=HEADS[i-1];
   const html=h=>`<span class="badge ${h[0]}">${h[1]==='✓'?ICON.V:(ICON[h[1]]||h[1])}</span><span>${h[2]}</span>`;
   const A=$('hdrA'),B=$('hdrB');
   if(hk!==i){A.innerHTML=html(cur.h);A.className='hdr '+cur.h[0];B.innerHTML=prev?html(prev.h):'';B.className='hdr '+(prev?prev.h[0]:'');hk=i}
-  const t0=i===0?0:cur.t-0.05, p=eo(seg(t,t0,t0+.35));
+  const t0=i===0?0:cur.t-0.35, p=eo(seg(t,t0,t0+.4));
   const same=prev&&prev.h.join()===cur.h.join();
   A.style.opacity=same?1:p; A.style.transform=`translateY(${same?0:(1-p)*24}px)`;
-  B.style.opacity=prev&&!same?1-seg(t,t0,t0+.2):0; B.style.transform=`translateY(${-p*24}px)`;
+  B.style.opacity=prev&&!same?1-seg(t,t0,t0+.25):0; B.style.transform=`translateY(${-p*24}px)`;
 }
 /* captions: chunk words */
 const CH=[];(()=>{let cur=null;T.words.forEach((w,i)=>{const prev=T.words[i-1];
@@ -197,7 +197,7 @@ function caption(t){
   const p=seg(t,c.s-0.04,c.s+.1); el.style.opacity=1; el.style.transform=`scale(${lerp(.9,1,back(p))})`;
 }
 /* scenes */
-function scene(id,a,b){const el=$(id),pin=eo(seg(t_,a-.05,a+.35)),pout=seg(t_,b-.05,b+.2);
+function scene(id,a,b){const el=$(id),pin=eo(seg(t_,a-.55,a-.05)),pout=eio(seg(t_,b-.6,b-.15));
   el.style.opacity=pin*(1-pout); el.style.transform=`translateY(${(1-pin)*30-pout*20}px) scale(${lerp(.97,1,pin)})`; return pin>0&&pout<1}
 function pop(el,a,b=1e9,dy=0){const pin=seg(t_,a,a+.3),pout=seg(t_,b,b+.2);el.style.opacity=clamp(pin*2)*(1-pout);
   el.style.transform=`translateY(${(1-eo(pin))*dy}px) scale(${lerp(.75,1,back(pin))})`;return pin}
@@ -276,7 +276,7 @@ window.render=function(t){
   }
   /* ---- B: speed ---- */
   if(scene('sB',S('f2_bad'),S('f3_bad'))){
-    const a1=W('f2_bad','~pagespeed'), a2=W('f2_fix','markant')-.5;
+    const a1=W('f2_bad','~hastighedstest'), a2=W('f2_fix','markant')-.5;
     let v=38*eio(seg(t,a1,a1+1.3)); v=lerp(v,92,eio(seg(t,a2,a2+1.4)));
     $('bNum').textContent=Math.round(v); $('bNum').style.color=gaugeColor(v);
     $('bArc').setAttribute('stroke-dashoffset',C*(1-v/100)); $('bArc').setAttribute('stroke',gaugeColor(v));
@@ -318,7 +318,7 @@ window.render=function(t){
   }
   /* ---- E: index ---- */
   if(scene('sE',S('f5_bad'),S('cta'))){
-    const q=W('f5_bad','site'), none=W('f5_bad','intet'), ask=W('f5_fix','~search')-.2, kig=W('f5_fix','kigge');
+    const q=W('f5_bad','~site'), none=W('f5_bad','intet'), ask=W('f5_fix','~værktøj')-.2, kig=W('f5_fix','kigge');
     $('eQ').textContent=typed('site:hansenbyg.dk',seg(t,q-.2,q+.9)); $('eCaret').style.opacity=t<q+1.2&&Math.floor(t*3)%2===0?1:0;
     const found=seg(t,kig+.5,kig+.9);
     $('eEmpty').style.opacity=pop($('eEmpty'),none-.1)*(1-found);

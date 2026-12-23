@@ -1,31 +1,126 @@
 {
   "title": "5 fejl, der gør din hjemmeside usynlig på Google",
   "scene": "google-5-fejl",
-  "_syntax": "*ord* = fremhævet i underteksten. [VIST|udtalt] = vises som VIST, læses op som udtalt.",
+  "_syntax": "*ord* = fremhævet i underteksten. [VIST|udtalt] = vises som VIST, læses op som udtalt. pause_after = sekunders pause efter segmentet.",
   "segments": [
-    {"key": "hook",   "header": ["red", "5", "fejl, der gør dig usynlig på Google"],
-     "text": "Hvorfor finder Google din *konkurrent* … og ikke *dig?* Her er *fem* fejl, der gør din hjemmeside *usynlig.*"},
-    {"key": "f1_bad", "header": ["red", "1", "Sidetitlen hedder »Forside«"],
-     "text": "Fejl nummer *ét.* Din sidetitel hedder *»Forside«.* Så ved Google *ikke,* hvad du laver, eller *hvor.*"},
-    {"key": "f1_fix", "header": ["green", "✓", "Ydelse + by + navn"],
-     "text": "Skriv i stedet, hvad du laver, og hvor. For eksempel: *Tømrer* i *Valby,* Hansen Byg. Altså ydelse, by og navn, under [*60*|tres] tegn."},
-    {"key": "f2_bad", "header": ["red", "2", "Siden er langsom på mobilen"],
-     "text": "Fejl nummer *to.* Siden er *langsom* på mobilen. Test den gratis på *PageSpeed* Insights. Under [*50*|halvtreds] er *rødt.*"},
-    {"key": "f2_fix", "header": ["green", "✓", "Gør billederne mindre"],
-     "text": "Den hyppigste synder er *store* billeder. Gør dem *mindre,* før du lægger dem op, så stiger tallet ofte *markant.*"},
-    {"key": "f3_bad", "header": ["red", "3", "Din Google-profil er tom"],
-     "text": "Fejl nummer *tre.* Din *Google-profil* er tom, eller der står *forkerte* åbningstider."},
-    {"key": "f3_fix", "header": ["green", "✓", "Udfyld profilen gratis"],
-     "text": "Profilen er *gratis.* Tjek *telefon* og *åbningstider,* og læg *rigtige* billeder op."},
-    {"key": "f4_bad", "header": ["red", "4", "Alle ydelser på én side"],
-     "text": "Fejl nummer *fire.* Alle dine ydelser står på *én* side."},
-    {"key": "f4_fix", "header": ["green", "✓", "Én side pr. ydelse"],
-     "text": "Giv hver ydelse sin *egen* side. Så kan Google vise siden om *tagrenovering* til dem, der søger på det."},
-    {"key": "f5_bad", "header": ["red", "5", "Google kender ikke siden"],
-     "text": "Fejl nummer *fem.* Google kender slet ikke din side. Søg på [*site:*|sajt kolon] og din adresse. Kommer der *intet* op, er du *usynlig.*"},
-    {"key": "f5_fix", "header": ["green", "✓", "Bed Google om at kigge"],
-     "text": "Tilføj siden i Google *Search Console,* og bed Google om at *kigge* forbi."},
-    {"key": "cta",    "header": ["green", "✓", "Gratis udkast af din forside"],
-     "text": "Vil du hellere have det *gjort* for dig? Vi laver et *gratis* udkast af din nye forside. Skriv [*UDKAST*|udkast] i *kommentarfeltet.*"}
+    {
+      "key": "hook",
+      "header": [
+        "red",
+        "5",
+        "fejl, der gør dig usynlig på Google"
+      ],
+      "text": "Hvorfor finder Google din *konkurrent* … og ikke *dig?* Her er *fem* fejl, der gør din hjemmeside *usynlig.*",
+      "pause_after": 0.9
+    },
+    {
+      "key": "f1_bad",
+      "header": [
+        "red",
+        "1",
+        "Sidetitlen hedder »Forside«"
+      ],
+      "text": "Første fejl. Din sidetitel hedder bare *»Forside«.* Så ved Google *ikke,* hvad du laver. Eller *hvor.*",
+      "pause_after": 0.6
+    },
+    {
+      "key": "f1_fix",
+      "header": [
+        "green",
+        "✓",
+        "Ydelse + by + navn"
+      ],
+      "text": "Skriv i stedet, hvad du laver, og hvor du holder til. For eksempel: *Tømrer* i *Valby,* Hansen Byg. Altså ydelse, by og navn. Gerne under [*60*|tres] tegn.",
+      "pause_after": 1.1
+    },
+    {
+      "key": "f2_bad",
+      "header": [
+        "red",
+        "2",
+        "Siden er langsom på mobilen"
+      ],
+      "text": "Anden fejl. Siden er *langsom* på mobilen. Test den gratis med Googles *hastighedstest.* Under [*50*|halvtreds] er *rødt.*",
+      "pause_after": 0.6
+    },
+    {
+      "key": "f2_fix",
+      "header": [
+        "green",
+        "✓",
+        "Gør billederne mindre"
+      ],
+      "text": "Den største synder er tit *store* billeder. Gør dem *mindre,* før du lægger dem op. Så stiger tallet ofte *markant.*",
+      "pause_after": 1.1
+    },
+    {
+      "key": "f3_bad",
+      "header": [
+        "red",
+        "3",
+        "Din Google-profil er tom"
+      ],
+      "text": "Tredje fejl. Din *Google-profil* er tom. Eller der står *forkerte* åbningstider.",
+      "pause_after": 0.6
+    },
+    {
+      "key": "f3_fix",
+      "header": [
+        "green",
+        "✓",
+        "Udfyld profilen gratis"
+      ],
+      "text": "Profilen er *gratis.* Tjek *telefon* og *åbningstider.* Og læg *rigtige* billeder op.",
+      "pause_after": 1.1
+    },
+    {
+      "key": "f4_bad",
+      "header": [
+        "red",
+        "4",
+        "Alle ydelser på én side"
+      ],
+      "text": "Fjerde fejl. Alle dine ydelser står på *én* side.",
+      "pause_after": 0.6
+    },
+    {
+      "key": "f4_fix",
+      "header": [
+        "green",
+        "✓",
+        "Én side pr. ydelse"
+      ],
+      "text": "Giv hver ydelse sin *egen* side. Så kan Google vise siden om *tagrenovering* til dem, der søger på det.",
+      "pause_after": 1.1
+    },
+    {
+      "key": "f5_bad",
+      "header": [
+        "red",
+        "5",
+        "Google kender ikke siden"
+      ],
+      "text": "Femte fejl. Google kender slet ikke din side. Lav en [*site-søgning*|sajt-søgning] på din adresse. Kommer der *intet* op, er du *usynlig.*",
+      "pause_after": 0.6
+    },
+    {
+      "key": "f5_fix",
+      "header": [
+        "green",
+        "✓",
+        "Bed Google om at kigge"
+      ],
+      "text": "Tilføj siden i Googles gratis *værktøj* til hjemmesider. Og bed Google om at *kigge* forbi.",
+      "pause_after": 1.1
+    },
+    {
+      "key": "cta",
+      "header": [
+        "green",
+        "✓",
+        "Gratis udkast af din forside"
+      ],
+      "text": "Vil du hellere have det *gjort* for dig? Så laver vi et *gratis* udkast af din nye forside. Skriv [*UDKAST*|udkast] i *kommentarfeltet.*"
+    }
   ]
 }

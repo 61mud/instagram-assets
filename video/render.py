@@ -42,10 +42,10 @@ with sync_playwright() as p:
     if errors:
         sys.exit("Scene error: " + "; ".join(errors))
 
-voice = build / "voice.mp3"
+voice = build / "voice.wav"
 if voice.exists():
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", silent, "-i", str(voice), "-filter_complex",
-                    "[1:a]adelay=0|0,apad[a]", "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac",
+                    "[1:a]apad[a]", "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac",
                     "-b:a", "160k", "-shortest", "-movflags", "+faststart", out], check=True)
     os.remove(silent)
 else:

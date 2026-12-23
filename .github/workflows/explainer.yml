@@ -57,11 +57,17 @@ jobs:
           mkdir -p dist
           while read -r script; do
             [ -z "$script" ] && continue
-            name=$(basename "$script" .json)
+            base=$(basename "$script" .json)
             [ -n "$ELEVENLABS_API_KEY" ] || { echo "::error::Fandt ingen ElevenLabs-nøgle i repo-secrets"; exit 1; }
-            python video/prepare.py "$script" "build/$name"
-            python video/render.py "build/$name" "dist/$name.mp4"
-            cp "build/$name/timing.json" "dist/$name.timing.json"
+            for model in eleven_v3 eleven_multilingual_v2; do
+              name="$base-$model"
+              if ELEVENLABS_MODEL=$model python video/prepare.py "$script" "build/$name"; then
+                python video/render.py "build/$name" "dist/$name.mp4"
+                cp "build/$name/timing.json" "dist/$name.timing.json"
+              else
+                echo "::warning::$model fejlede for $base"
+              fi
+            done
           done < scripts.txt
           ls -la dist
 
