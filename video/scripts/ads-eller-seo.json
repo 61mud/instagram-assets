@@ -1,0 +1,67 @@
+{
+  "title": "Google Ads eller SEO: hvad skal du vælge først?",
+  "scene": "ads-eller-seo",
+  "_syntax": "*ord* = fremhævet i underteksten. [VIST|udtalt] = vises som VIST, læses op som udtalt. pause_after = sekunders pause efter segmentet.",
+  "_pitch": "Det ene virker med det samme. Det andet tager tid, men bliver ved. Kapløb på delt skærm (Ads vs. SEO, illustrative kurver), utæt hjemmeside, tre klodser i den rigtige rækkefølge.",
+  "segments": [
+    {
+      "key": "hook",
+      "header": [
+        "red",
+        "?",
+        "Google Ads eller SEO?"
+      ],
+      "text": "Google Ads eller SEO? Det ene virker med det *samme.* Det andet tager *tid,* men bliver *ved.* Hvilket skal du vælge først?",
+      "pause_after": 0.9
+    },
+    {
+      "key": "s1",
+      "header": [
+        "green",
+        "A",
+        "Google Ads: betal pr. klik"
+      ],
+      "text": "Med Google Ads betaler du, hver gang nogen *klikker.* Du kan stå øverst fra i *morgen.* Men stopper du med at betale, er du *væk.*",
+      "pause_after": 1.0
+    },
+    {
+      "key": "s2",
+      "header": [
+        "green",
+        "B",
+        "SEO: bygger op over tid"
+      ],
+      "text": "SEO koster ikke noget pr. klik. Det tager *tid,* men det, du bygger, bliver *stående.*",
+      "pause_after": 1.0
+    },
+    {
+      "key": "s3",
+      "header": [
+        "red",
+        "!",
+        "Den dyreste fejl"
+      ],
+      "text": "Den dyreste fejl? At betale for annoncer, der sender folk til en hjemmeside, der ikke *sælger.* Så betaler du for klik, der aldrig *ringer.*",
+      "pause_after": 1.0
+    },
+    {
+      "key": "s4",
+      "header": [
+        "green",
+        "✓",
+        "Den rigtige rækkefølge"
+      ],
+      "text": "Så rækkefølgen er: Først en hjemmeside, der virker, og en *gratis* Google-profil. Så *SEO,* der bygger op. Og *annoncer,* hvis du har brug for kunder *nu.*",
+      "pause_after": 1.0
+    },
+    {
+      "key": "cta",
+      "header": [
+        "green",
+        "✓",
+        "Gratis tjek af din side"
+      ],
+      "text": "Er din hjemmeside klar til at få besøg? Skriv [*TJEK*|tjek] i *kommentarfeltet,* så kigger vi *gratis* på den og sender dig *tre* konkrete forbedringer."
+    }
+  ]
+}
