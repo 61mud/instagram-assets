@@ -29,7 +29,7 @@ with sync_playwright() as p:
             pg.evaluate(f"render({t})")
             pg.screenshot(path=f"{out}_{t:06.2f}.png")
         sys.exit(0)
-    n = int(timing["duration"] * FPS)
+    n = int(pg.evaluate("window.DURATION || TIMING.duration") * FPS)
     silent = out + ".silent.mp4"
     ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "image2pipe", "-framerate", str(FPS), "-i", "-",
                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", silent],
