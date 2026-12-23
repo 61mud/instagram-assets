@@ -1,0 +1,981 @@
+{
+ "title": "Hvad koster det, når du ikke tager telefonen?",
+ "scene": "ubesvarede-opkald",
+ "voice": "(fra ELEVENLABS_VOICE_ID)",
+ "model": "eleven_v3",
+ "duration": 52.45,
+ "segments": [
+  {
+   "key": "hook",
+   "header": [
+    "red",
+    "!",
+    "Telefonen ringer …"
+   ],
+   "s": 0.35,
+   "e": 7.09
+  },
+  {
+   "key": "s1",
+   "header": [
+    "green",
+    "=",
+    "Lad os regne"
+   ],
+   "s": 7.09,
+   "e": 15.89
+  },
+  {
+   "key": "s2",
+   "header": [
+    "red",
+    "kr",
+    "Det koster dig"
+   ],
+   "s": 15.89,
+   "e": 22.49
+  },
+  {
+   "key": "s3",
+   "header": [
+    "red",
+    "→",
+    "Kunden ringer videre"
+   ],
+   "s": 22.49,
+   "e": 26.77
+  },
+  {
+   "key": "s4",
+   "header": [
+    "green",
+    "✓",
+    "3 måder at stoppe det"
+   ],
+   "s": 26.77,
+   "e": 41.29
+  },
+  {
+   "key": "cta",
+   "header": [
+    "green",
+    "✓",
+    "Regn dit eget tal"
+   ],
+   "s": 41.29,
+   "e": 50.85000000000001
+  }
+ ],
+ "words": [
+  {
+   "d": "Din",
+   "s": 0.35,
+   "e": 0.51,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "telefon",
+   "s": 0.56,
+   "e": 0.91,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "ringer.",
+   "s": 0.95,
+   "e": 1.39,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "Du",
+   "s": 1.55,
+   "e": 1.87,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "står",
+   "s": 1.923,
+   "e": 2.11,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "på",
+   "s": 2.163,
+   "e": 2.27,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "en",
+   "s": 2.297,
+   "e": 2.35,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "stige.",
+   "s": 2.403,
+   "e": 2.91,
+   "seg": "hook",
+   "emph": true
+  },
+  {
+   "d": "Du",
+   "s": 3.15,
+   "e": 3.63,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "lader",
+   "s": 3.67,
+   "e": 3.79,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "den",
+   "s": 3.81,
+   "e": 3.87,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "ringe.",
+   "s": 3.918,
+   "e": 4.27,
+   "seg": "hook",
+   "emph": true
+  },
+  {
+   "d": "Hvad",
+   "s": 4.563,
+   "e": 5.23,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "kostede",
+   "s": 5.294,
+   "e": 5.63,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "det",
+   "s": 5.67,
+   "e": 5.79,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "lige?",
+   "s": 5.83,
+   "e": 6.19,
+   "seg": "hook",
+   "emph": false
+  },
+  {
+   "d": "Lad",
+   "s": 7.09,
+   "e": 7.25,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "os",
+   "s": 7.277,
+   "e": 7.33,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "regne.",
+   "s": 7.39,
+   "e": 8.09,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "5",
+   "s": 8.18,
+   "e": 8.45,
+   "seg": "s1",
+   "emph": true
+  },
+  {
+   "d": "missede",
+   "s": 8.507,
+   "e": 8.93,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "opkald",
+   "s": 8.983,
+   "e": 9.25,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "om",
+   "s": 9.303,
+   "e": 9.41,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "ugen.",
+   "s": 9.49,
+   "e": 10.01,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "2",
+   "s": 10.103,
+   "e": 10.29,
+   "seg": "s1",
+   "emph": true
+  },
+  {
+   "d": "ud",
+   "s": 10.37,
+   "e": 10.53,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "af",
+   "s": 10.583,
+   "e": 10.69,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "ti",
+   "s": 10.77,
+   "e": 10.93,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "ville",
+   "s": 10.983,
+   "e": 11.25,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "være",
+   "s": 11.282,
+   "e": 11.41,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "blevet",
+   "s": 11.442,
+   "e": 11.65,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "til",
+   "s": 11.67,
+   "e": 11.73,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "en",
+   "s": 11.757,
+   "e": 11.81,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "opgave.",
+   "s": 11.89,
+   "e": 12.69,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "Og",
+   "s": 12.717,
+   "e": 12.77,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "en",
+   "s": 12.823,
+   "e": 12.93,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "opgave",
+   "s": 13.01,
+   "e": 13.41,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "er",
+   "s": 13.49,
+   "e": 13.65,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "værd",
+   "s": 13.677,
+   "e": 13.89,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "8.000",
+   "s": 13.997,
+   "e": 14.612,
+   "seg": "s1",
+   "emph": true
+  },
+  {
+   "d": "kroner.",
+   "s": 14.675,
+   "e": 15.091,
+   "seg": "s1",
+   "emph": false
+  },
+  {
+   "d": "Det",
+   "s": 15.89,
+   "e": 15.97,
+   "seg": "s2",
+   "emph": false
+  },
+  {
+   "d": "er",
+   "s": 16.023,
+   "e": 16.13,
+   "seg": "s2",
+   "emph": false
+  },
+  {
+   "d": "8.000",
+   "s": 16.21,
+   "e": 16.85,
+   "seg": "s2",
+   "emph": true
+  },
+  {
+   "d": "kroner",
+   "s": 16.914,
+   "e": 17.25,
+   "seg": "s2",
+   "emph": false
+  },
+  {
+   "d": "om",
+   "s": 17.33,
+   "e": 17.49,
+   "seg": "s2",
+   "emph": false
+  },
+  {
+   "d": "ugen.",
+   "s": 17.57,
+   "e": 18.45,
+   "seg": "s2",
+   "emph": true
+  },
+  {
+   "d": "Eller",
+   "s": 18.47,
+   "e": 18.61,
+   "seg": "s2",
+   "emph": false
+  },
+  {
+   "d": "over",
+   "s": 18.69,
+   "e": 19.01,
+   "seg": "s2",
+   "emph": false
+  },
+  {
+   "d": "400.000",
+   "s": 19.106,
+   "e": 20.41,
+   "seg": "s2",
+   "emph": true
+  },
+  {
+   "d": "kroner",
+   "s": 20.45,
+   "e": 20.69,
+   "seg": "s2",
+   "emph": false
+  },
+  {
+   "d": "om",
+   "s": 20.797,
+   "e": 21.01,
+   "seg": "s2",
+   "emph": false
+  },
+  {
+   "d": "året.",
+   "s": 21.09,
+   "e": 21.49,
+   "seg": "s2",
+   "emph": true
+  },
+  {
+   "d": "For",
+   "s": 22.49,
+   "e": 22.57,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "den,",
+   "s": 22.61,
+   "e": 22.81,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "der",
+   "s": 22.83,
+   "e": 22.89,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "ikke",
+   "s": 22.922,
+   "e": 23.05,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "får",
+   "s": 23.09,
+   "e": 23.21,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "svar,",
+   "s": 23.25,
+   "e": 23.85,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "ringer",
+   "s": 23.89,
+   "e": 24.17,
+   "seg": "s3",
+   "emph": true
+  },
+  {
+   "d": "bare",
+   "s": 24.202,
+   "e": 24.33,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "til",
+   "s": 24.37,
+   "e": 24.49,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "den",
+   "s": 24.55,
+   "e": 24.73,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "næste",
+   "s": 24.757,
+   "e": 25.05,
+   "seg": "s3",
+   "emph": true
+  },
+  {
+   "d": "på",
+   "s": 25.103,
+   "e": 25.21,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "listen.",
+   "s": 25.279,
+   "e": 25.77,
+   "seg": "s3",
+   "emph": false
+  },
+  {
+   "d": "Tre",
+   "s": 26.77,
+   "e": 26.93,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "måder",
+   "s": 27.01,
+   "e": 27.33,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "at",
+   "s": 27.437,
+   "e": 27.65,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "stoppe",
+   "s": 27.682,
+   "e": 27.89,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "det",
+   "s": 27.93,
+   "e": 28.05,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "på.",
+   "s": 28.103,
+   "e": 28.29,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "En",
+   "s": 28.477,
+   "e": 28.85,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "telefonsvarer,",
+   "s": 28.898,
+   "e": 29.73,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "der",
+   "s": 29.77,
+   "e": 29.89,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "lover",
+   "s": 29.943,
+   "e": 30.21,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "at",
+   "s": 30.237,
+   "e": 30.29,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "ringe",
+   "s": 30.322,
+   "e": 30.53,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "tilbage",
+   "s": 30.57,
+   "e": 30.93,
+   "seg": "s4",
+   "emph": true
+  },
+  {
+   "d": "inden",
+   "s": 30.97,
+   "e": 31.17,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "for",
+   "s": 31.21,
+   "e": 31.33,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "en",
+   "s": 31.383,
+   "e": 31.49,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "time.",
+   "s": 31.554,
+   "e": 32.53,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "Faste",
+   "s": 32.57,
+   "e": 32.93,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "tidspunkter,",
+   "s": 32.97,
+   "e": 33.73,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "hvor",
+   "s": 33.762,
+   "e": 33.89,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "du",
+   "s": 33.943,
+   "e": 34.05,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "ringer",
+   "s": 34.051,
+   "e": 34.291,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "missede",
+   "s": 34.348,
+   "e": 34.811,
+   "seg": "s4",
+   "emph": true
+  },
+  {
+   "d": "opkald",
+   "s": 34.851,
+   "e": 35.091,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "op.",
+   "s": 35.171,
+   "e": 35.891,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "Eller",
+   "s": 35.911,
+   "e": 36.051,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "en",
+   "s": 36.104,
+   "e": 36.211,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "AI-receptionist,",
+   "s": 36.344,
+   "e": 37.571,
+   "seg": "s4",
+   "emph": true
+  },
+  {
+   "d": "der",
+   "s": 37.611,
+   "e": 37.731,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "svarer,",
+   "s": 37.771,
+   "e": 38.371,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "tager",
+   "s": 38.411,
+   "e": 38.611,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "imod",
+   "s": 38.638,
+   "e": 38.771,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "besked",
+   "s": 38.831,
+   "e": 39.251,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "og",
+   "s": 39.358,
+   "e": 39.571,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "booker",
+   "s": 39.603,
+   "e": 39.891,
+   "seg": "s4",
+   "emph": true
+  },
+  {
+   "d": "tider.",
+   "s": 39.931,
+   "e": 40.291,
+   "seg": "s4",
+   "emph": false
+  },
+  {
+   "d": "Regn",
+   "s": 41.29,
+   "e": 41.53,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "dit",
+   "s": 41.57,
+   "e": 41.69,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "eget",
+   "s": 41.738,
+   "e": 41.93,
+   "seg": "cta",
+   "emph": true
+  },
+  {
+   "d": "tal",
+   "s": 41.99,
+   "e": 42.17,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "ud.",
+   "s": 42.25,
+   "e": 42.73,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "Og",
+   "s": 42.757,
+   "e": 42.81,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "skriv",
+   "s": 42.863,
+   "e": 43.05,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "TJEK",
+   "s": 43.13,
+   "e": 43.45,
+   "seg": "cta",
+   "emph": true
+  },
+  {
+   "d": "i",
+   "s": 43.49,
+   "e": 43.53,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "kommentarfeltet,",
+   "s": 43.57,
+   "e": 44.73,
+   "seg": "cta",
+   "emph": true
+  },
+  {
+   "d": "så",
+   "s": 44.783,
+   "e": 44.89,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "kigger",
+   "s": 44.93,
+   "e": 45.13,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "vi",
+   "s": 45.183,
+   "e": 45.29,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "gratis",
+   "s": 45.347,
+   "e": 45.69,
+   "seg": "cta",
+   "emph": true
+  },
+  {
+   "d": "på,",
+   "s": 45.77,
+   "e": 46.09,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "hvordan",
+   "s": 46.12,
+   "e": 46.33,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "du",
+   "s": 46.41,
+   "e": 46.57,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "tager",
+   "s": 46.69,
+   "e": 46.97,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "imod",
+   "s": 46.997,
+   "e": 47.13,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "opkald",
+   "s": 47.21,
+   "e": 47.61,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "i",
+   "s": 47.65,
+   "e": 47.69,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "dag,",
+   "s": 47.75,
+   "e": 48.25,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "og",
+   "s": 48.303,
+   "e": 48.41,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "sender",
+   "s": 48.444,
+   "e": 48.65,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "dig",
+   "s": 48.73,
+   "e": 48.97,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "tre",
+   "s": 49.07,
+   "e": 49.37,
+   "seg": "cta",
+   "emph": true
+  },
+  {
+   "d": "konkrete",
+   "s": 49.43,
+   "e": 49.93,
+   "seg": "cta",
+   "emph": false
+  },
+  {
+   "d": "forbedringer.",
+   "s": 49.99,
+   "e": 50.65,
+   "seg": "cta",
+   "emph": false
+  }
+ ]
+}
