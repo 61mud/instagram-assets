@@ -122,6 +122,7 @@ svg#wires{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-even
 .blk{position:absolute;left:50%;height:170px;border-radius:26px;display:flex;align-items:center;gap:22px;padding:0 34px;color:#fff;opacity:0;box-shadow:0 26px 50px -30px rgba(0,0,0,.45)}
 .blk .n{width:72px;height:72px;border-radius:50%;background:rgba(255,255,255,.2);font:800 36px/1 ID;display:flex;align-items:center;justify-content:center;flex:none}
 .blk b{display:block;font:700 42px/1.1 I}.blk small{display:block;font:500 28px/1.25 I;opacity:.85;margin-top:6px}
+.ghostb{position:absolute;left:50%;height:170px;border-radius:26px;border:5px dashed #CFC6B8;opacity:0}
 .comment6{position:absolute;left:90px;top:1300px;width:900px;height:120px;border-radius:60px;background:#fff;border:3px solid #DDD5CB;display:flex;align-items:center;padding:0 16px 0 36px;font:700 48px/1 I;gap:4px;opacity:0;box-shadow:0 20px 40px -26px rgba(0,0,0,.3)}
 /* caption */
 #cap{position:absolute;left:30px;width:1020px;top:1500px;text-align:center;font:800 80px/1.12 ID;letter-spacing:-1px}
@@ -136,6 +137,7 @@ svg#wires{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-even
 <div class="hole" style="left:140px"></div><div class="hole" style="left:330px"></div><div class="hole" style="left:520px"></div></div>
 <div id="coins"></div>
 <div id="stat"><div><b id="clk">0</b>betalte klik</div><div><b style="color:var(--red)">0</b>opkald</div></div>
+<div class="ghostb" id="g0" style="top:1060px;width:940px;margin-left:-470px"></div><div class="ghostb" id="g1" style="top:870px;width:800px;margin-left:-400px"></div><div class="ghostb" id="g2" style="top:680px;width:660px;margin-left:-330px"></div>
 <div class="blk" id="b0" style="top:1060px;width:940px;margin-left:-470px;background:var(--dark)"><div class="n">1</div><div><b>Hjemmeside + Google-profil</b><small>Fundamentet. Profilen er gratis.</small></div></div>
 <div class="blk" id="b1" style="top:870px;width:800px;margin-left:-400px;background:var(--green)"><div class="n">2</div><div><b>SEO</b><small>Bygger op og bliver stående</small></div></div>
 <div class="blk" id="b2" style="top:680px;width:660px;margin-left:-330px;background:#10B981"><div class="n">3</div><div><b>Annoncer</b><small>Når du har brug for kunder nu</small></div></div>
@@ -238,7 +240,7 @@ window.render=function(t){
   $('drift').style.transform=`scale(${1+.01*Math.sin(t*.35)}) translateY(${Math.sin(t*.5)*4}px)`;
   const h=S('hook'),s1=S('s1'),s2=S('s2'),s3=S('s3'),s4=S('s4'),c=S('cta');
   /* lanes */
-  const lOut=eio(seg(t,s3-.6,s3-.1));
+  const lOut=eio(seg(t,s3-.35,s3+.1));
   [['lA',h+.3],['lB',h+.5]].forEach(([id,a])=>{const el=$(id),p=eo(seg(t,a,a+.5));el.style.opacity=p*(1-lOut);el.style.transform=`translateY(${(1-p)*60+lOut*-40}px)`});
   $('lA').style.boxShadow=t>s1-.3&&t<s2-.3?'0 0 0 6px rgba(16,185,129,.35),0 30px 60px -34px rgba(6,78,59,.4)':'';
   $('lB').style.boxShadow=t>s2-.3&&t<s3-.3?'0 0 0 6px rgba(16,185,129,.35),0 30px 60px -34px rgba(6,78,59,.4)':'';
@@ -247,8 +249,8 @@ window.render=function(t){
   const nC=Math.min(7,Math.ceil(Math.min(pmA,7))); $('stk').innerHTML=Array.from({length:nC},()=>`<svg width="44" height="44" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#F4D27A" stroke="#E2B850" stroke-width="2"/><text x="12" y="16" text-anchor="middle" font-family="ID" font-weight="800" font-size="10" fill="#8A6A12">kr</text></svg>`).join('');
   const stopped=pmA>7.2; $('mAl').textContent=stopped?'Ingen betaling = ingen besøg':'Du betaler for hvert klik'; $('mAl').style.color=stopped?'var(--red)':'var(--ink)'; $('stk').style.opacity=stopped?.35:1;
   $('mA').style.opacity=seg(t,W('s1','klikker')-.2,W('s1','klikker'));
-  const pmB=12*eio(seg(t,s2+.1,WE('s2','stående'))); draw('cB',seoV,pmB); $('qB').style.opacity=pmB>0?0:1; $('moB').textContent='Måned '+Math.max(1,Math.ceil(pmB));
-  const tr=$('tree'),tp=seg(t,s2+.1,WE('s2','stående')); tr.style.opacity=tp>0?1:0; tr.style.transform=`scale(${lerp(.15,1,eo(tp))})`; tr.style.transformOrigin='50% 100%';
+  const pmB=12*eio(seg(t,s2+.1,W('s2','stående')-.2)); draw('cB',seoV,pmB); $('qB').style.opacity=pmB>0?0:1; $('moB').textContent='Måned '+Math.max(1,Math.ceil(pmB));
+  const tr=$('tree'),tp=seg(t,s2+.1,W('s2','stående')-.2); tr.style.opacity=tp>0?1:0; tr.style.transform=`scale(${lerp(.15,1,eo(tp))})`; tr.style.transformOrigin='50% 100%';
   showLabel('day1',90,1270,W('s1','morgen'),v-.1,()=>{const r=$('cAD').getBoundingClientRect();return{x:r.left+r.width/2,y:r.bottom+4}});
   showLabel('stop',90,1270,v+.3,s2-.3,()=>{const r=$('cAD').getBoundingClientRect();return{x:r.left+r.width/2,y:r.bottom+4}});
   showLabel('stay',620,1270,W('s2','stående'),s3-.4,()=>{const r=$('cBD').getBoundingClientRect();return{x:r.left+r.width/2,y:r.bottom+4}});
@@ -261,6 +263,7 @@ window.render=function(t){
   /* s4 blocks */
   const fadeB=seg(t,c-.4,c)*.75;
   [['b0','gratis'],['b1','seo'],['b2','annoncer']].forEach(([id,w])=>{const a=W('s4',w),el=$(id),p=seg(t,a-.3,a+.15);el.style.opacity=clamp(p*2)*(1-fadeB);el.style.transform=`translateY(${-(1-back(p))*120}px)`});
+  ['g0','g1','g2'].forEach((id,i)=>{const p=eo(seg(t,s4-.2+i*.12,s4+.2+i*.12))*(1-seg(t,c-.4,c));$(id).style.opacity=p})
   /* cta */
   const sk=W('cta','skriv'),tj=WE('cta','tjek');
   const cm=$('fComment'),cp3=eo(seg(t,sk-.3,sk)); cm.style.opacity=cp3; cm.style.transform=`translateY(${(1-cp3)*30}px)`;
