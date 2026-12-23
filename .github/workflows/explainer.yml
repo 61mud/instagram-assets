@@ -52,6 +52,7 @@ jobs:
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS || secrets.ELEVENLABS_API_KEY || secrets.ELEVENLABSAPI }}
           ELEVENLABS_VOICE_NAME: ${{ github.event.inputs.voice }}
+          ELEVENLABS_VOICE_ID: nDLoHBep5skpdztsueRQ
         run: |
           mkdir -p dist
           while read -r script; do
