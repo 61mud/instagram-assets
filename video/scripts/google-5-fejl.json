@@ -40,7 +40,7 @@
         "2",
         "Siden er langsom på mobilen"
       ],
-      "text": "Anden fejl. Siden er *langsom* på mobilen. Test den gratis med Googles *hastighedstest.* Under [*50*|halvtreds] er *rødt.*",
+      "text": "Anden fejl. Siden er *langsom* på mobilen. Test den gratis med Googles *hastighedstest.* Er tallet *rødt,* er siden for langsom.",
       "pause_after": 0.6
     },
     {
@@ -90,7 +90,7 @@
         "✓",
         "Én side pr. ydelse"
       ],
-      "text": "Giv hver ydelse sin *egen* side. Så kan Google vise siden om *tagrenovering* til dem, der søger på det.",
+      "text": "Giv hver ydelse sin *egen* side. Så kan Google vise siden om *vinduer* til dem, der søger på vinduer.",
       "pause_after": 1.1
     },
     {
