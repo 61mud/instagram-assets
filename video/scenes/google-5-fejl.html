@@ -206,13 +206,14 @@ const CH=[];(()=>{let cur=null;T.words.forEach((w,i)=>{const prev=T.words[i-1];
   const brk=!cur||cur.w.length>=3||(prev&&/[.,?!:…]$/.test(prev.d))||prev.seg!==w.seg||(cur.w.map(x=>x.d).join(' ').length+w.d.length>16);
   if(brk){cur={s:w.s,seg:w.seg,w:[]};CH.push(cur)} cur.w.push(w)});
   CH.forEach((c,i)=>{const last=c.w[c.w.length-1];const nx=CH[i+1];c.e=nx?Math.min(nx.s,last.e+1.1):last.e+1.4;
-   c.html=c.w.map(w=>{let d=w.d.replace(/[.,…]+$/,'').replace(/ …$/,'').replace(/[.,]$/,'');return w.emph?`<em>${d}</em>`:d}).join(' ');
+   c.html=c.w.map(w=>{let d=w.d.replace(/[.,…]+$/,'').replace(/ …$/,'').replace(/[.,]$/,'');const x=w.emph?`<em>${d}</em>`:d;return `<span class="kw" data-s="${w.s}">${x}</span>`}).join(' ');
    c.g=SEG[c.seg].header[0]==='green'})})();
 function caption(t){
   const c=CH.find(c=>t>=c.s-0.04&&t<c.e), el=$('cap');
   if(!c){el.style.opacity=0;return}
   if(el.dataset.k!=c.s){el.innerHTML=c.html;el.dataset.k=c.s;el.className=c.g?'g':''}
   const p=seg(t,c.s-0.04,c.s+.1); el.style.opacity=1; el.style.transform=`scale(${lerp(.9,1,back(p))})`;
+  el.querySelectorAll('.kw').forEach(k=>{const ks=+k.dataset.s;k.style.opacity=t>=ks-0.06?1:0.32});
 }
 /* scenes */
 function scene(id,a,b){const el=$(id),pin=eo(seg(t_,a-.55,a-.05)),pout=eio(seg(t_,b-.6,b-.15));

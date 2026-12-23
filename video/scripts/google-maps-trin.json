@@ -1,0 +1,97 @@
+{
+  "title": "Sådan kommer du på Google Maps – trin for trin",
+  "scene": "google-maps-trin",
+  "_syntax": "*ord* = fremhævet i underteksten. [VIST|udtalt] = vises som VIST, læses op som udtalt. pause_after = sekunders pause efter segmentet.",
+  "_pitch": "Står du ikke på Google Maps, findes du ikke for dem lige i nærheden. Profilkort, der bygges felt for felt med statuslinje, og som til sidst bliver til en nål på kortet.",
+  "segments": [
+    {
+      "key": "hook",
+      "header": [
+        "red",
+        "?",
+        "Står du på Google Maps?"
+      ],
+      "text": "Står du *ikke* på Google Maps, findes du ikke for dem, der søger lige i *nærheden.* Sådan kommer du på. Trin for *trin.*",
+      "pause_after": 0.9
+    },
+    {
+      "key": "s1",
+      "header": [
+        "green",
+        "1",
+        "Opret profilen"
+      ],
+      "text": "Opret en Google-virksomhedsprofil. Det er *gratis.*",
+      "pause_after": 0.8
+    },
+    {
+      "key": "s2",
+      "header": [
+        "green",
+        "2",
+        "Navnet – som på skiltet"
+      ],
+      "text": "Skriv navnet *præcis* som på dit skilt. Ingen *søgeord.* Ellers kan Google *spærre* profilen.",
+      "pause_after": 0.9
+    },
+    {
+      "key": "s3",
+      "header": [
+        "green",
+        "3",
+        "Den mest præcise kategori"
+      ],
+      "text": "Vælg den mest *præcise* kategori. Test den: Denne virksomhed *er* en tømrer.",
+      "pause_after": 0.9
+    },
+    {
+      "key": "s4",
+      "header": [
+        "green",
+        "4",
+        "Adresse eller område"
+      ],
+      "text": "Kører du ud til kunderne, så skjul adressen, og vælg de *områder,* du dækker.",
+      "pause_after": 0.9
+    },
+    {
+      "key": "s5",
+      "header": [
+        "green",
+        "5",
+        "Telefon og hjemmeside"
+      ],
+      "text": "Skriv dit *telefonnummer,* og link til din *hjemmeside.*",
+      "pause_after": 0.9
+    },
+    {
+      "key": "s6",
+      "header": [
+        "green",
+        "6",
+        "Bekræft, at det er dig"
+      ],
+      "text": "Bekræft så, at virksomheden er din. Først *derefter* kan kunderne finde dig.",
+      "pause_after": 0.9
+    },
+    {
+      "key": "s7",
+      "header": [
+        "green",
+        "✓",
+        "Gør profilen færdig"
+      ],
+      "text": "Til sidst: åbningstider, dine *ydelser* og *rigtige* billeder. En komplet profil har *større* chance for at blive vist.",
+      "pause_after": 1.2
+    },
+    {
+      "key": "cta",
+      "header": [
+        "green",
+        "✓",
+        "Gratis tjek af din profil"
+      ],
+      "text": "Har du allerede en profil? Skriv [*TJEK*|tjek] i *kommentarfeltet,* så kigger vi *gratis* på den og sender dig *tre* konkrete forbedringer."
+    }
+  ]
+}
