@@ -11,7 +11,7 @@ on:
         required: false
   push:
     branches: [video-maskine]
-    paths: ["video/scripts/**"]
+    paths: ["video/scripts/**", ".github/workflows/explainer.yml"]
 
 permissions:
   contents: write
@@ -44,18 +44,20 @@ jobs:
             echo "$INPUT_SCRIPT" > scripts.txt
           else
             git diff --name-only HEAD~1 HEAD -- 'video/scripts/*.json' > scripts.txt || true
+            [ -s scripts.txt ] || ls video/scripts/*.json > scripts.txt
           fi
           cat scripts.txt
 
       - name: Stemme og video
         env:
-          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY || secrets.ELEVENLABSAPI || secrets.ELEVENLABS_API }}
           ELEVENLABS_VOICE_NAME: ${{ github.event.inputs.voice }}
         run: |
           mkdir -p dist
           while read -r script; do
             [ -z "$script" ] && continue
             name=$(basename "$script" .json)
+            [ -n "$ELEVENLABS_API_KEY" ] || { echo "::error::Fandt ingen ElevenLabs-nøgle i repo-secrets"; exit 1; }
             python video/prepare.py "$script" "build/$name"
             python video/render.py "build/$name" "dist/$name.mp4"
             cp "build/$name/timing.json" "dist/$name.timing.json"
