@@ -1,0 +1,67 @@
+{
+  "title": "Myte: Skriv søgeord i dit firmanavn på Google",
+  "scene": "myte-firmanavn",
+  "_syntax": "*ord* = fremhævet i underteksten. [VIST|udtalt] = vises som VIST, læses op som udtalt. pause_after = sekunders pause efter segmentet.",
+  "_pitch": "Det irriterende svar: Det virker faktisk. Men det kan koste dig hele profilen. Quizshow: MYTE/SANDHED-banner der vender, top-4 hvor Hansen Byg rykker op, bliver spærret og forsvinder; lovlige alternativer.",
+  "segments": [
+    {
+      "key": "hook",
+      "header": [
+        "red",
+        "?",
+        "Myte eller sandhed?"
+      ],
+      "text": "Skriv »billig tømrer Valby« i dit firmanavn på Google, så ryger du til *tops.* Myte eller *sandhed?*",
+      "pause_after": 0.9
+    },
+    {
+      "key": "s1",
+      "header": [
+        "green",
+        "!",
+        "Det kan faktisk virke"
+      ],
+      "text": "Det irriterende svar: Det *kan* faktisk virke. Eksperter vurderer, at søgeord i navnet påvirker placeringen på *kortet.*",
+      "pause_after": 1.0
+    },
+    {
+      "key": "s2",
+      "header": [
+        "red",
+        "✕",
+        "Men det er imod reglerne"
+      ],
+      "text": "Men det er *imod* Googles regler. Navnet skal være det, der står på dit *skilt.* Ellers kan Google *spærre* profilen.",
+      "pause_after": 1.0
+    },
+    {
+      "key": "s3",
+      "header": [
+        "red",
+        "!",
+        "Risikoen"
+      ],
+      "text": "Så er du ikke bare længere *nede.* Så kan du forsvinde *helt* fra kortet.",
+      "pause_after": 1.0
+    },
+    {
+      "key": "s4",
+      "header": [
+        "green",
+        "✓",
+        "Gør det lovligt i stedet"
+      ],
+      "text": "Gør det i stedet lovligt. Vælg den rigtige *kategori.* Skriv dine *ydelser* på profilen. Og brug søgeordet i *sidetitlen* på din hjemmeside.",
+      "pause_after": 1.0
+    },
+    {
+      "key": "cta",
+      "header": [
+        "green",
+        "✓",
+        "Gratis tjek af din profil"
+      ],
+      "text": "Er din profil sat rigtigt op? Skriv [*TJEK*|tjek] i *kommentarfeltet,* så kigger vi *gratis* på den og sender dig *tre* konkrete forbedringer."
+    }
+  ]
+}
