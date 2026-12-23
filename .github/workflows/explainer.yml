@@ -50,7 +50,7 @@ jobs:
 
       - name: Stemme og video
         env:
-          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY || secrets.ELEVENLABSAPI || secrets.ELEVENLABS_API }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS || secrets.ELEVENLABS_API_KEY || secrets.ELEVENLABSAPI }}
           ELEVENLABS_VOICE_NAME: ${{ github.event.inputs.voice }}
         run: |
           mkdir -p dist
