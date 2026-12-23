@@ -1,0 +1,87 @@
+{
+  "title": "5 ting, du bør tjekke på din hjemmeside",
+  "scene": "5-tjek",
+  "_syntax": "*ord* = fremhævet i underteksten. [VIST|udtalt] = vises som VIST, læses op som udtalt. pause_after = sekunders pause efter segmentet.",
+  "_pitch": "Hvad du skal tjekke, hvordan, og forkert vs. rigtigt med konsekvensen nu og fremover. Erstatter den hakkede stopur-version.",
+  "segments": [
+    {
+      "key": "hook",
+      "header": [
+        "red",
+        "?",
+        "5 ting, du bør tjekke"
+      ],
+      "text": "Fem ting, du bør tjekke på din hjemmeside. Det tager fem minutter, og du kan gøre det helt *selv.*",
+      "pause_after": 0.8
+    },
+    {
+      "key": "t1",
+      "header": [
+        "green",
+        "1",
+        "Telefonnummeret"
+      ],
+      "text": "Først telefonnummeret. Åbn siden på din mobil, og *tryk* på det. Det skal ringe op med det samme. Er det bare tekst, giver mange op og ringer til en, der er *nemmere* at få fat i.",
+      "pause_after": 0.8
+    },
+    {
+      "key": "t2",
+      "header": [
+        "green",
+        "2",
+        "Hængelåsen"
+      ],
+      "text": "Kig så i adresselinjen. Der skal stå https, og der skal være en lille *hængelås.* Mangler den, kan browseren skrive, at siden ikke er sikker, og så *tør* folk ikke skrive til dig.",
+      "pause_after": 0.8
+    },
+    {
+      "key": "t3",
+      "header": [
+        "green",
+        "3",
+        "Overskriften"
+      ],
+      "text": "Læs din overskrift. En fremmed skal kunne se, hvad du *laver,* og hvor du holder til. Står der bare velkommen, *klikker* de videre, før de har læst noget.",
+      "pause_after": 0.8
+    },
+    {
+      "key": "t4",
+      "header": [
+        "green",
+        "4",
+        "Google-profilen"
+      ],
+      "text": "Søg på dit firmanavn og din by. Din profil skal komme frem med dit nummer og de rigtige *åbningstider.* Står der forkerte tider, kører kunden måske *forgæves,* eller ringer slet ikke.",
+      "pause_after": 0.8
+    },
+    {
+      "key": "t5",
+      "header": [
+        "green",
+        "5",
+        "Hastigheden"
+      ],
+      "text": "Til sidst hastigheden. Test siden i Googles gratis *hastighedstest,* og se på tallet for mobil. Grønt er godt. Rødt betyder, at siden er for langsom, og *mange* når at gå, før den overhovedet er åben.",
+      "pause_after": 0.9
+    },
+    {
+      "key": "s6",
+      "header": [
+        "red",
+        "!",
+        "Lad dem ikke stå"
+      ],
+      "text": "Hver af de fem ting er hurtig at tjekke. Men lader du dem stå, koster de dig kunder *hver* eneste dag.",
+      "pause_after": 1.0
+    },
+    {
+      "key": "cta",
+      "header": [
+        "green",
+        "✓",
+        "Gratis tjek af din side"
+      ],
+      "text": "Vil du hellere have os til at tjekke det for dig? Skriv [*TJEK*|tjek] i *kommentarfeltet,* så kigger vi *gratis* på din side og sender dig *tre* konkrete forbedringer."
+    }
+  ]
+}
