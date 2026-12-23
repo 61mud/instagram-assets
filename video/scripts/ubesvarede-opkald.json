@@ -1,0 +1,67 @@
+{
+  "title": "Hvad koster det, når du ikke tager telefonen?",
+  "scene": "ubesvarede-opkald",
+  "_syntax": "*ord* = fremhævet i underteksten. [VIST|udtalt] = vises som VIST, læses op som udtalt. pause_after = sekunders pause efter segmentet.",
+  "_pitch": "Et misset opkald føles som ingenting. Men regn efter. Tal-drama på mørkegrøn baggrund; regneeksempel 5 × 2/10 × 8.000 kr. = 416.000 kr./år (markeret eksempel).",
+  "segments": [
+    {
+      "key": "hook",
+      "header": [
+        "red",
+        "!",
+        "Telefonen ringer …"
+      ],
+      "text": "Din telefon ringer. Du står på en *stige.* Du lader den *ringe.* Hvad kostede det lige?",
+      "pause_after": 0.9
+    },
+    {
+      "key": "s1",
+      "header": [
+        "green",
+        "=",
+        "Lad os regne"
+      ],
+      "text": "Lad os regne. [*5*|Fem] missede opkald om ugen. [*2*|To] ud af ti ville være blevet til en opgave. Og en opgave er værd [*8.000*|otte tusind] kroner.",
+      "pause_after": 0.8
+    },
+    {
+      "key": "s2",
+      "header": [
+        "red",
+        "kr",
+        "Det koster dig"
+      ],
+      "text": "Det er [*8.000*|otte tusind] kroner om *ugen.* Eller over [*400.000*|fire hundrede tusind] kroner om *året.*",
+      "pause_after": 1.0
+    },
+    {
+      "key": "s3",
+      "header": [
+        "red",
+        "→",
+        "Kunden ringer videre"
+      ],
+      "text": "For den, der ikke får svar, *ringer* bare til den *næste* på listen.",
+      "pause_after": 1.0
+    },
+    {
+      "key": "s4",
+      "header": [
+        "green",
+        "✓",
+        "3 måder at stoppe det"
+      ],
+      "text": "Tre måder at stoppe det på. En telefonsvarer, der lover at ringe *tilbage* inden for en time. Faste tidspunkter, hvor du ringer *missede* opkald op. Eller en *AI-receptionist,* der svarer, tager imod besked og *booker* tider.",
+      "pause_after": 1.0
+    },
+    {
+      "key": "cta",
+      "header": [
+        "green",
+        "✓",
+        "Regn dit eget tal"
+      ],
+      "text": "Regn dit *eget* tal ud. Og skriv [*TJEK*|tjek] i *kommentarfeltet,* så kigger vi *gratis* på, hvordan du tager imod opkald i dag, og sender dig *tre* konkrete forbedringer."
+    }
+  ]
+}
