@@ -61,5 +61,26 @@
   "mp4": "https://raw.githubusercontent.com/61mud/instagram-assets/posts/videos/explainer/google-5-fejl.mp4",
   "tiktok_youtube": "2027-01-01",
   "instagram_facebook": "se Buffer"
+ },
+ {
+  "navn": "seo-doed-ai",
+  "status": "klar",
+  "titel": "Er SEO død, nu hvor Google svarer med AI?",
+  "mp4": "https://raw.githubusercontent.com/61mud/instagram-assets/posts/videos/explainer/seo-doed-ai.mp4",
+  "laengde_sek": 69,
+  "caption": "Er SEO død, nu hvor Google svarer med AI? 🤖\n\nNej. Google skriver selv i sin vejledning, at de gode SEO-råd stadig gælder, fordi AI-svarene bygger på den almindelige søgning. Og AI-svaret viser links til de hjemmesider, det er hentet fra.\n\nMen din side skal først være fundet af Google. Gør så tre ting:\n✅ Svar klart på det, dine kunder spørger om\n✅ Hold priser, ydelser og åbningstider opdaterede\n✅ Sæt din Google-profil rigtigt op\n\nSkriv TJEK i kommentarfeltet, så kigger vi gratis på din hjemmeside og Google-profil og sender dig tre konkrete forbedringer.\n\n(Hansen Byg er et fiktivt eksempel.)",
+  "caption_linkedin": "\"SEO er død, fordi Google nu svarer med AI.\" Det hører vi tit fra små virksomheder.\n\nGoogles egen vejledning siger noget andet: De gode SEO-råd er stadig relevante, fordi AI-funktionerne i søgningen bygger på Googles almindelige rangering og kvalitetssystemer. AI-svarene viser links til de sider, svaret bygger på, og en side skal være indekseret for overhovedet at komme med.\n\nTre ting, der virker både i den klassiske liste og i AI-svaret:\n1. Svar klart på det, kunderne spørger om\n2. Hold priser, ydelser og åbningstider opdaterede\n3. Sæt Google-profilen rigtigt op\n\nSkriv TJEK i kommentarfeltet, så kigger vi gratis på din hjemmeside og Google-profil og sender dig tre konkrete forbedringer.",
+  "youtube_titel": "Er SEO død på grund af AI? Det siger Google selv #shorts",
+  "tiktok_titel": "Er SEO død, nu hvor Google svarer med AI? 🤖",
+  "hashtags": [
+   "#seo",
+   "#aisøgning",
+   "#googleseo",
+   "#hjemmeside",
+   "#småvirksomheder",
+   "#lokalseo"
+  ],
+  "lavet": "2026-12-24",
+  "noter": "Kilde: Google Search Central, 'Optimizing your website for generative AI features on Google Search' (developers.google.com/search/docs/fundamentals/ai-optimization-guide): 'The best practices for SEO continue to be relevant because our generative AI features on Google Search are rooted in our core Search ranking and quality systems'; AI-svar viser 'prominent, clickable links'; 'a page must be indexed and eligible to be shown in Google Search with a snippet'; 'Keep important information accurate and up to date'; Google Business Profiles 'can help ... be visible in both AI responses and other Google Search results'. Citatet i videoen er oversat/forkortet og markeret som oversat. Pew-tal om færre klik blev bevidst udeladt (kunne ikke verificeres i dag). Hansen Byg og kilde 2/3 er markeret som eksempel."
  }
 ]

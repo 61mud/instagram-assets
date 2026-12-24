@@ -5,7 +5,7 @@ Univers må aldrig ligne de seneste tre videoer. (tjek) = fakta skal findes i en
 
 | # | Idé (hook) | Vinkel | Univers-forslag | Fører til | Status |
 |---|---|---|---|---|---|
-| 1 | Er SEO død på grund af AI? | Myte | Søgeside, der forvandles til et AI-svar | SEO | i gang |
+| 1 | Er SEO død på grund af AI? | Myte | Søgeside, der forvandles til et AI-svar | SEO | lavet |
 | 2 | Folk besøger din side, men ingen ringer. Her er hvorfor | Fejl | Besøgstæller vs. telefon, der ikke ringer | Hjemmeside | ny |
 | 3 | Hvorfor 4,7 stjerner kan slå 5,0 (tjek) | Myte | Store stjerner og tal | Lokal SEO | ny |
 | 4 | Før/efter: Vi redesigner Hansen Bygs forside (fiktivt eksempel) | Historie | Før/efter | Hjemmeside | ny |
@@ -44,7 +44,7 @@ Univers må aldrig ligne de seneste tre videoer. (tjek) = fakta skal findes i en
 | 37 | Fra første opkald til live på 14 hverdage | Historie | Kalender | Hjemmeside | ny |
 
 ## Allerede lavet (planlagt eller udgivet)
-google-5-fejl, google-maps-placering, google-anmeldelser, ubesvarede-opkald, soegeord, google-maps-trin, ads-eller-seo, myte-firmanavn, 5-tjek.
+google-5-fejl, google-maps-placering, google-anmeldelser, ubesvarede-opkald, soegeord, google-maps-trin, ads-eller-seo, myte-firmanavn, 5-tjek, seo-doed-ai.
 
 ## Afvist af ejeren
 - seo-vs-lokal-seo (første version): "bare kopiering af testen med et andet hook".
