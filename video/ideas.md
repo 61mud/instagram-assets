@@ -5,7 +5,7 @@ Univers må aldrig ligne de seneste tre videoer. (tjek) = fakta skal findes i en
 
 | # | Idé (hook) | Vinkel | Univers-forslag | Fører til | Status |
 |---|---|---|---|---|---|
-| 1 | Er SEO død på grund af AI? | Myte | Søgeside, der forvandles til et AI-svar | SEO | ny |
+| 1 | Er SEO død på grund af AI? | Myte | Søgeside, der forvandles til et AI-svar | SEO | i gang |
 | 2 | Folk besøger din side, men ingen ringer. Her er hvorfor | Fejl | Besøgstæller vs. telefon, der ikke ringer | Hjemmeside | ny |
 | 3 | Hvorfor 4,7 stjerner kan slå 5,0 (tjek) | Myte | Store stjerner og tal | Lokal SEO | ny |
 | 4 | Før/efter: Vi redesigner Hansen Bygs forside (fiktivt eksempel) | Historie | Før/efter | Hjemmeside | ny |

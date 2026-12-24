@@ -1,0 +1,49 @@
+{
+  "title": "Er SEO død, nu hvor Google svarer med AI?",
+  "scene": "seo-doed-ai",
+  "_syntax": "*ord* = fremhævet i underteksten. [VIST|udtalt] = vises som VIST, læses op som udtalt. pause_after = sekunders pause efter segmentet.",
+  "_pitch": "Myten 'SEO er død pga. AI' – svaret fra Googles egen vejledning: AI-svaret bygger på hjemmesider og viser links; samme SEO-råd gælder; siden skal være fundet (indekseret); 3 ting at gøre. Univers: søgeside, hvor de blå links foldes sammen til et AI-svar; sider sendes gennem en 'fundet af Google'-port ind i svaret; zoom ind på eksempelsiden, der bygges op. Kilde: developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+  "segments": [
+    {
+      "key": "hook",
+      "header": ["red", "?", "Er SEO død?"],
+      "text": "Google svarer nu selv med AI, øverst på siden. Er SEO så *død?*",
+      "pause_after": 0.8
+    },
+    {
+      "key": "s1",
+      "header": ["green", "1", "Svaret kommer fra hjemmesider"],
+      "text": "Nej. Kig på, hvor svaret kommer fra. Det bygger på *hjemmesider,* og Google viser links til de sider, svaret er *hentet* fra.",
+      "pause_after": 0.8
+    },
+    {
+      "key": "s2",
+      "header": ["green", "2", "Google siger det selv"],
+      "text": "Google skriver det selv i sin vejledning: De gode SEO-råd gælder *stadig,* fordi AI-svarene bygger på den almindelige *søgning.*",
+      "pause_after": 0.8
+    },
+    {
+      "key": "s3",
+      "header": ["red", "!", "Først skal Google finde dig"],
+      "text": "Men din side skal først være *fundet* af Google. Er den ikke det, kan den slet ikke komme med i *svaret.*",
+      "pause_after": 0.8
+    },
+    {
+      "key": "s4",
+      "header": ["green", "✓", "Tre ting, du kan gøre"],
+      "text": "Så gør tre ting. Skriv til dine *kunder,* og svar klart på det, de spørger om. Hold priser, ydelser og åbningstider *opdaterede.* Og sæt din *Google-profil* rigtigt op. Ifølge Google kan den hjælpe dig med at blive vist i AI-svarene.",
+      "pause_after": 0.8
+    },
+    {
+      "key": "s5",
+      "header": ["green", "✓", "SEO er ikke død"],
+      "text": "SEO er altså ikke død. Gør du det rigtigt nu, står du *stærkt,* uanset om kunden får en liste med links eller et *AI-svar.*",
+      "pause_after": 0.9
+    },
+    {
+      "key": "cta",
+      "header": ["green", "✓", "Gratis tjek af din side"],
+      "text": "Er du i tvivl om, hvordan din egen side klarer sig? Skriv [*TJEK*|tjek] i *kommentarfeltet,* så kigger vi *gratis* på din hjemmeside og Google-profil og sender dig *tre* konkrete forbedringer."
+    }
+  ]
+}
