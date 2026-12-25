@@ -1,0 +1,61 @@
+{
+  "title": "Folk besøger din side, men ingen ringer",
+  "scene": "ingen-ringer",
+  "_syntax": "*ord* = fremhævet i underteksten. [VIST|udtalt] = vises som VIST, læses op som udtalt. pause_after = sekunders pause efter segmentet.",
+  "_pitch": "Besøg, men ingen opkald: siden svarer ikke på kundens tre spørgsmål (pris, person, bevis). Hvert spørgsmål: forkert (tomt felt, standardbillede, anonym udtalelse) → rigtigt (prisniveau, rigtigt billede + navn, Google-anmeldelser med link). Univers: et dashboard med besøgstæller og en tavs telefon over en eksempelside, hvor en besøgende (markør + tankeboble) leder efter svar og klikker væk; felterne fyldes, og til sidst ringer telefonen. Kilde: Nielsen Norman Group, 'Trustworthiness in Web Design: 4 Credibility Factors' (Aurora Harley, 2016), nngroup.com/articles/trustworthy-design/",
+  "segments": [
+    {
+      "key": "hook",
+      "header": ["red", "?", "Besøg, men ingen opkald"],
+      "text": "Folk besøger din hjemmeside, men telefonen ringer ikke. Så er problemet måske ikke, at der kommer for få. Måske svarer siden ikke på *tre* spørgsmål, som kunden stiller sig selv.",
+      "pause_after": 0.7
+    },
+    {
+      "key": "b1",
+      "header": ["red", "1", "Prisen"],
+      "text": "Første spørgsmål: Hvad koster det? I en brugerundersøgelse fra analysefirmaet [Nielsen Norman Group|Nielsen Norman] blev sider, der manglede den slags basale oplysninger, *fravalgt* næsten med det samme. Folk valgte en side, der var mere *åben.*",
+      "pause_after": 0.6
+    },
+    {
+      "key": "f1",
+      "header": ["green", "✓", "Vis et prisniveau"],
+      "text": "Du behøver ikke en fast pris på alt. Skriv et *prisniveau,* for eksempel din timepris, eller hvad en typisk opgave koster. Så ved kunden, at det er værd at *ringe.*",
+      "pause_after": 0.8
+    },
+    {
+      "key": "b2",
+      "header": ["red", "2", "Personen"],
+      "text": "Andet spørgsmål: Hvem er det, der kommer ud til mig? Folk vil gerne vide, hvem de skal handle med. Pæne standardbilleder af færdige rum bliver ofte set som *fyld.*",
+      "pause_after": 0.6
+    },
+    {
+      "key": "f2",
+      "header": ["green", "✓", "Vis dig selv og dit arbejde"],
+      "text": "Vis et rigtigt billede af dig selv og af opgaver, du har lavet, og skriv dit *navn.* Det er jo dig, kunden skal lukke ind i sit *hjem.*",
+      "pause_after": 0.8
+    },
+    {
+      "key": "b3",
+      "header": ["red", "3", "Beviset"],
+      "text": "Tredje spørgsmål: Siger andre, at de er gode? Ifølge samme undersøgelse stoler folk mere på anmeldelser andre steder end på de udtalelser, firmaet selv har sat på sin *side.*",
+      "pause_after": 0.6
+    },
+    {
+      "key": "f3",
+      "header": ["green", "✓", "Vis dine Google-anmeldelser"],
+      "text": "Vis derfor dine *Google-anmeldelser* på siden, og link til dem. Så kan kunden selv se, at de er *ægte.*",
+      "pause_after": 0.8
+    },
+    {
+      "key": "sum",
+      "header": ["green", "!", "Pris, person og bevis"],
+      "text": "Pris, person og bevis. Svarer din side på dem, før kunden spørger, er der meget mindre, der holder kunden fra at *ringe.*",
+      "pause_after": 0.9
+    },
+    {
+      "key": "cta",
+      "header": ["green", "✓", "Gratis tjek af din side"],
+      "text": "Er du i tvivl om, hvordan din egen side klarer sig? Skriv [*TJEK*|tjek] i *kommentarfeltet,* så kigger vi *gratis* på din hjemmeside og Google-profil og sender dig *tre* konkrete forbedringer."
+    }
+  ]
+}
