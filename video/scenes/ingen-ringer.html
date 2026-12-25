@@ -268,7 +268,7 @@ window.render=function(t){
   const v=Math.round(38*eo(seg(t,h+.3,h+3.2)))+Math.floor(Math.max(0,t-(h+3.2))/2.6);
   $('vN').textContent=v; $('spk').style.strokeDashoffset=200*(1-eo(seg(t,h+.3,h+3.2)));
   /* phone: silent, rings at the end */
-  const rg=W('sum','~ringe'), ringing=t>rg-.1;
+  const rg=W('sum','~svarer'), ringing=t>rg-.1;
   const silentPulse=t<rg&&t>W('hook','ikke')&&t<S('b1') ? Math.sin(seg(t,W('hook','ikke'),W('hook','ikke')+.6)*Math.PI) : 0;
   $('tC').style.transform+=` translateX(${silentPulse*-6*Math.sin(t*40)}px)`;
   $('cPh').style.background=ringing?'var(--green)':'#E7E2DA'; $('cPh').innerHTML=ringing?`<svg width="40" height="40" viewBox="0 0 24 24" fill="#fff"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>`:`<svg width="40" height="40" viewBox="0 0 24 24" fill="#A8A29E"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>`;

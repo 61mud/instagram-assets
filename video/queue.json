@@ -82,5 +82,26 @@
   ],
   "lavet": "2026-12-24",
   "noter": "Kilde: Google Search Central, 'Optimizing your website for generative AI features on Google Search' (developers.google.com/search/docs/fundamentals/ai-optimization-guide): 'The best practices for SEO continue to be relevant because our generative AI features on Google Search are rooted in our core Search ranking and quality systems'; AI-svar viser 'prominent, clickable links'; 'a page must be indexed and eligible to be shown in Google Search with a snippet'; 'Keep important information accurate and up to date'; Google Business Profiles 'can help ... be visible in both AI responses and other Google Search results'. Citatet i videoen er oversat/forkortet og markeret som oversat. Pew-tal om færre klik blev bevidst udeladt (kunne ikke verificeres i dag). Hansen Byg og kilde 2/3 er markeret som eksempel."
+ },
+ {
+  "navn": "ingen-ringer",
+  "status": "klar",
+  "titel": "Folk besøger din side, men ingen ringer",
+  "mp4": "https://raw.githubusercontent.com/61mud/instagram-assets/posts/videos/explainer/ingen-ringer.mp4",
+  "laengde_sek": 92,
+  "caption": "Folk besøger din hjemmeside, men telefonen ringer ikke? 📞\n\nMåske svarer siden ikke på de tre spørgsmål, kunden stiller sig selv:\n1️⃣ Hvad koster det? Vis et prisniveau, fx din timepris eller hvad en typisk opgave koster.\n2️⃣ Hvem kommer ud til mig? Vis et rigtigt billede af dig selv og dit arbejde, og skriv dit navn.\n3️⃣ Siger andre, de er gode? Vis dine Google-anmeldelser, og link til dem.\n\nI en brugerundersøgelse fra Nielsen Norman Group blev sider, der manglede basale oplysninger, fravalgt næsten med det samme, og folk stolede mere på anmeldelser andre steder end på udtalelser på firmaets egen side.\n\nSkriv TJEK i kommentarfeltet, så kigger vi gratis på din hjemmeside og Google-profil og sender dig tre konkrete forbedringer.\n\n(Hansen Byg og priserne i videoen er et fiktivt eksempel.)",
+  "caption_linkedin": "Mange små virksomheder har besøgende på hjemmesiden, men telefonen ringer ikke.\n\nOfte mangler siden svar på tre spørgsmål, som kunden stiller sig selv:\n1. Hvad koster det? Et prisniveau er nok, fx en timepris eller hvad en typisk opgave koster.\n2. Hvem er det? Et rigtigt billede af dig og dit arbejde slår pæne standardbilleder.\n3. Siger andre, de er gode? Vis Google-anmeldelser og link til dem.\n\nNielsen Norman Group fandt i en brugerundersøgelse, at sider uden basale oplysninger blev fravalgt næsten med det samme til fordel for mere åbne sider, og at folk stoler mere på anmeldelser fra eksterne sider end på udtalelser på firmaets egen side.\n\nSkriv TJEK i kommentarfeltet, så kigger vi gratis på din hjemmeside og Google-profil og sender dig tre konkrete forbedringer.",
+  "youtube_titel": "Besøg på hjemmesiden, men ingen ringer? 3 spørgsmål din side skal svare på #shorts",
+  "tiktok_titel": "Folk besøger din side, men ingen ringer 📞 Her er hvorfor",
+  "hashtags": [
+   "#hjemmeside",
+   "#småvirksomheder",
+   "#håndværker",
+   "#webdesign",
+   "#googleanmeldelser",
+   "#lokalseo"
+  ],
+  "lavet": "2026-12-25",
+  "noter": "Kilde: Nielsen Norman Group, Aurora Harley: 'Trustworthiness in Web Design: 4 Credibility Factors' (8. maj 2016), nngroup.com/articles/trustworthy-design/. Citater: 'When sites omitted basic information, they were almost immediately ruled out of consideration in favor of more upfront sites'; prisintervaller er ok ('it is okay to ... only provide ranges of costs'); 'Generic photos of already clean rooms or other end results are more likely to be considered filler images'; 'users want to get a better understanding of whom they will do business with'; 'people trust testimonials from external sites more than those listed on the website itself'; 'Linking to these outside sources shows you are transparent'. Undersøgelsen er kvalitativ (lavet i Singapore, antal deltagere ikke oplyst) – derfor ingen procenttal i videoen. Hansen Byg, 450 kr./time, 4,9 stjerner og besøgstallene er fiktive og markeret 'FIKTIVT EKSEMPEL'. Scenen er rettet efter første render, så telefonen ringer fra 'Svarer din side …' (før ringede den først under overgangen til CTA). Længde 92 sek. (over 90 → Facebook som type post)."
  }
 ]

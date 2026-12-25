@@ -105,7 +105,7 @@ window.render=function(t){
   const v=Math.round(38*eo(seg(t,h+.3,h+3.2)))+Math.floor(Math.max(0,t-(h+3.2))/2.6);
   $('vN').textContent=v; $('spk').style.strokeDashoffset=200*(1-eo(seg(t,h+.3,h+3.2)));
   /* phone: silent, rings at the end */
-  const rg=W('sum','~ringe'), ringing=t>rg-.1;
+  const rg=W('sum','~svarer'), ringing=t>rg-.1;
   const silentPulse=t<rg&&t>W('hook','ikke')&&t<S('b1') ? Math.sin(seg(t,W('hook','ikke'),W('hook','ikke')+.6)*Math.PI) : 0;
   $('tC').style.transform+=` translateX(${silentPulse*-6*Math.sin(t*40)}px)`;
   $('cPh').style.background=ringing?'var(--green)':'#E7E2DA'; $('cPh').innerHTML=ringing?`''' + PH('#fff') + '''`:`''' + PH('#A8A29E') + '''`;
