@@ -1,0 +1,97 @@
+{
+  "title": "Hvorfor 4,7 stjerner kan slå 5,0",
+  "scene": "stjerner-4-7",
+  "_syntax": "*ord* = fremhævet i underteksten. [VIST|udtalt] = vises som VIST, læses op som udtalt. pause_after = sekunders pause efter segmentet.",
+  "_pitch": "Myte: 5,0 stjerner er bedst. Amerikansk forskning (Spiegel Research Center, Northwestern University, varer i webshops) viser, at lysten til at købe topper ved 4,0–4,7 og falder mod 5,0, fordi det virker for godt til at være sandt; negative anmeldelser giver troværdighed; fem anmeldelser giver 270 % større købssandsynlighed end ingen. Råd: spørg alle kunder (Googles regler forbyder at udvælge de positive), få de første anmeldelser i hus, frygt ikke en enkelt dårlig. Univers: en stor guld-stjerneskala med en bakke-kurve, som en stor stjerne kører hen ad; derefter en stak anmeldelseskort, en række kunder og et filter, søjler der vokser. Kilder: spiegel.medill.northwestern.edu/How-Online-Reviews-Influence-Sales og support.google.com/contributionpolicy/answer/7400114",
+  "segments": [
+    {
+      "key": "hook",
+      "header": [
+        "red",
+        "?",
+        "Er 5,0 stjerner bedst?"
+      ],
+      "text": "Har du fem stjerner ud af fem på Google? Det lyder perfekt. Men i en amerikansk undersøgelse var det *ikke* de perfekte, folk helst ville købe.",
+      "pause_after": 0.6
+    },
+    {
+      "key": "s1",
+      "header": [
+        "green",
+        "!",
+        "Toppen ligger under 5,0"
+      ],
+      "text": "Forskere fra et universitet i USA kiggede på anmeldelser af varer i webshops. Lysten til at købe steg med stjernerne, men toppede typisk mellem fire og [*4,7*|fire komma syv]. Tæt på fem begyndte den at *falde.*",
+      "pause_after": 0.6
+    },
+    {
+      "key": "s2",
+      "header": [
+        "green",
+        "!",
+        "Ægte slår perfekt"
+      ],
+      "text": "Forskerne forklarer det med, at fem komma nul kan virke *for godt* til at være sandt. Og en dårlig anmeldelse kan faktisk hjælpe, fordi den viser, at anmeldelserne er *ægte.*",
+      "pause_after": 0.8
+    },
+    {
+      "key": "b1",
+      "header": [
+        "red",
+        "1",
+        "Kun de glade kunder"
+      ],
+      "text": "Mange spørger kun de kunder, de ved er glade. Men ifølge Googles regler må man ikke *kun* bede om de positive anmeldelser.",
+      "pause_after": 0.6
+    },
+    {
+      "key": "f1",
+      "header": [
+        "green",
+        "✓",
+        "Spørg alle kunder"
+      ],
+      "text": "Spørg i stedet *alle* dine kunder. Så viser dine stjerner det, kunderne faktisk har oplevet. Og det er dét, der gør dem *troværdige.*",
+      "pause_after": 0.8
+    },
+    {
+      "key": "b2",
+      "header": [
+        "red",
+        "2",
+        "For få anmeldelser"
+      ],
+      "text": "Og antallet betyder *meget.* Ifølge de samme forskere var lysten til at købe en vare med fem anmeldelser [*270 %*|to hundrede og halvfjerds procent] større end for en vare helt *uden.*",
+      "pause_after": 0.6
+    },
+    {
+      "key": "f2",
+      "header": [
+        "green",
+        "✓",
+        "Få de første fem i hus"
+      ],
+      "text": "Og det er de første fem, der flytter *mest.* Har du ingen eller få, så er det dér, du skal *starte.*",
+      "pause_after": 0.8
+    },
+    {
+      "key": "sum",
+      "header": [
+        "green",
+        "★",
+        "Mange ægte anmeldelser"
+      ],
+      "text": "Så gå ikke efter de perfekte fem stjerner. Få mange ægte anmeldelser fra alle dine kunder, og vær ikke bange for en enkelt *dårlig.*",
+      "pause_after": 0.9
+    },
+    {
+      "key": "cta",
+      "header": [
+        "green",
+        "✓",
+        "Gratis tjek af din profil"
+      ],
+      "text": "Er du i tvivl om, hvordan din egen profil klarer sig? Skriv [*TJEK*|tjek] i *kommentarfeltet,* så kigger vi *gratis* på din hjemmeside og Google-profil og sender dig *tre* konkrete forbedringer."
+    }
+  ]
+}
