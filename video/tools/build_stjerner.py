@@ -86,7 +86,7 @@ BODY = '''<div id="world"><div id="sky">''' + SKY + '''</div><div id="drift">
 <div id="gp"><div class="t">Din Google-profil</div><div class="v"><span id="gpv">5,0</span>''' + STAR(96) + '''</div><div class="fk" id="gpfk">FIKTIVT EKSEMPEL</div><div id="mini">''' + ''.join(f'<span id="mi{i}">{(FACE_H if k=="h" else FACE_N).format(c=c).replace(chr(34)+"120"+chr(34),chr(34)+"58"+chr(34))}</span>' for i,(k,c) in enumerate(CUST)) + '''</div></div>
 <div class="pbar" id="bar0" style="left:160px;background:#D6CEC4"></div><div class="pbar" id="bar1" style="left:620px;background:var(--green)"></div>
 <div class="barl" id="bl0" style="left:160px">0 anmeldelser</div><div class="barl" id="bl1" style="left:620px">5 anmeldelser</div>
-<div id="pct">+270 %</div>
+<div id="ghost1" style="position:absolute;left:620px;width:300px;border:6px dashed #CFC6B8;border-radius:26px 26px 10px 10px;opacity:0;display:flex;align-items:center;justify-content:center;font:800 150px/1 ID;color:#D6CEC4">?</div><div id="bt" style="position:absolute;left:0;width:1080px;top:440px;text-align:center;font:700 44px/1.2 I;opacity:0">Lyst til at købe en vare<br><span style="font:500 30px/1.4 I;color:var(--muted)">Spiegel Research Center, USA</span></div><div id="pct">+270 %</div>
 <div id="steps"><div class="yl">Hvor meget hver ny anmeldelse flytter</div><div class="tg">Illustration</div>
 ''' + ''.join(f'<div class="sb" id="sb{i}" style="left:{70+i*86}px"></div><div class="sn" style="left:{70+i*86}px">{i+1}</div>' for i in range(10)) + '''<div class="xl">Anmeldelse nr.</div></div>
 <div class="cmp" id="cm0" style="top:520px"><div class="r">5,0''' + STAR(80) + '''</div><div><b>2 anmeldelser</b><small>Perfekt, men tyndt</small></div></div>
@@ -156,7 +156,9 @@ window.render=function(t){
   const bOut=eio(seg(t,f2-.5,f2-.05));
   const h0=150,h1=150*3.7; const g0=eo(seg(t,b2+.2,b2+.7)),g1=eo(seg(t,W('b2','~270')-.4,W('b2','~270')+.6));
   [[ 'bar0',g0*h0,g0],['bar1',g1*h1,seg(t,W('b2','~270')-.4,W('b2','~270')-.2)]].forEach(([id,hh,o])=>{const el=$(id);el.style.height=hh+'px';el.style.top=(1360-hh)+'px';el.style.bottom='auto';el.style.opacity=o*(1-bOut)});
-  $('bl0').style.opacity=g0*(1-bOut); $('bl1').style.opacity=seg(t,W('b2','~270')-.4,W('b2','~270'))*(1-bOut);
+  const gh=$('ghost1'),ghp=eo(seg(t,b2+.5,b2+1))*(1-seg(t,W('b2','~270')-.3,W('b2','~270')+.1))*(1-bOut); gh.style.opacity=ghp; gh.style.height=h1+'px'; gh.style.top=(1360-h1)+'px';
+  $('bt').style.opacity=g0*(1-bOut);
+  $('bl0').style.opacity=g0*(1-bOut); $('bl1').style.opacity=Math.max(ghp,seg(t,W('b2','~270')-.4,W('b2','~270')))*(1-bOut);
   const pq=seg(t,W('b2','~270')+.2,W('b2','~270')+.5); const pc2=$('pct'); pc2.style.top=(1360-h1-150)+'px'; pc2.style.opacity=pq*(1-bOut); pc2.style.transform=`scale(${lerp(.6,1,back(pq))})`;
   /* f2 diminishing steps */
   const stp=eo(seg(t,f2-.2,f2+.3))*(1-eio(seg(t,sm-.5,sm-.05))); $('steps').style.opacity=stp;
