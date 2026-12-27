@@ -188,7 +188,7 @@ window.render=function(t){
   showLabel('near',150,1240,W('f1','findes')-.1,W('f1','amerikansk')-.4,()=>{const r=$('band').getBoundingClientRect();return{x:r.left+200,y:r.bottom}});
   /* study bars */
   const st=fade(t,W('f1','amerikansk')-.2,b2-.1,.5); $('study').style.opacity=st; $('study').style.transform=`translateY(${(1-st)*40}px)`;
-  const g0=eo(seg(t,W('f1','ti')-1.2,W('f1','ti')-.2)), g1=eo(seg(t,W('f1','ti')-.9,W('f1','ti')+.1));
+  const g0=eo(seg(t,W('f1','præcis')-.2,W('f1','præcis')+.8)), g1=eo(seg(t,W('f1','oftere')-.3,W('f1','oftere')+.7));
   [[0,12.5,g0],[1,9.2,g1]].forEach(([i,v,g])=>{const w=868*v/17*g;$('bf'+i).style.width=w+'px';const bv=$('bv'+i);bv.style.left=(w+18)+'px';bv.style.opacity=seg(g,.6,1)});
   /* b2: chips pile */
   const chipsOn=t>b2-.2&&t<r3;
