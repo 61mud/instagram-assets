@@ -8,8 +8,8 @@ Univers må aldrig ligne de seneste tre videoer. (tjek) = fakta skal findes i en
 | 1 | Er SEO død på grund af AI? | Myte | Søgeside, der forvandles til et AI-svar | SEO | lavet |
 | 2 | Folk besøger din side, men ingen ringer. Her er hvorfor | Fejl | Besøgstæller vs. telefon, der ikke ringer | Hjemmeside | lavet |
 | 3 | Hvorfor 4,7 stjerner kan slå 5,0 (tjek) | Myte | Store stjerner og tal | Lokal SEO |lavet |
-| 4 | Før/efter: Vi redesigner Hansen Bygs forside (fiktivt eksempel) | Historie | Før/efter | Hjemmeside | ny |
-| 5 | Den indstilling, de fleste vælger forkert: kategorien | Fejl | Dropdown-menu, der rulles | Lokal SEO | ny |
+| 4 | Før/efter: Vi redesigner Hansen Bygs forside (fiktivt eksempel) | Historie | Før/efter | Hjemmeside | afvist (27/12): for tæt på ingen-ringer (samme univers med eksempelside og samme råd om pris, billede og anmeldelser). Kan tages op igen, når ingen-ringer ikke længere er blandt de seneste tre |
+| 5 | Den indstilling, de fleste vælger forkert: kategorien | Fejl | Dropdown-menu, der rulles | Lokal SEO | i gang |
 | 6 | Én side pr. ydelse: den vigtigste regel for lokale virksomheder | Fejl | Én stor side, der deler sig i fire | SEO | ny |
 | 7 | Den perfekte SMS, når opgaven er færdig | Sådan gør du | Chat/SMS | Anmeldelser | ny |
 | 8 | Hvad koster en hjemmeside, og hvad betaler du egentlig for? | Regnestykke | Kvittering, der printes | Hjemmeside | ny |

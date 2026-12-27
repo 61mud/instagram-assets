@@ -1,0 +1,97 @@
+{
+  "title": "Kategorien på din Google-profil: 4 regler",
+  "scene": "kategori",
+  "_syntax": "*ord* = fremhævet i underteksten. [VIST|udtalt] = vises som VIST, læses op som udtalt. pause_after = sekunders pause efter segmentet.",
+  "_pitch": "Ét felt på Google-profilen, som Google selv siger påvirker den lokale placering: kategorien. Fire regler fra Googles egen hjælpeside: (1) vælg den mest præcise hovedkategori (Googles eksempel: neglesalon frem for salon; findes den ikke, så den nærmeste bredere), med Whitespark-undersøgelsen (2026, amerikanske profiler) som sammenhæng: præcis hovedkategori 12,5 % i top 10 mod 9,2 % for bred; (2) ikke en kategori for hver ydelse, men få ekstra kategorier – resten under tjenester; (3) kategorien afgør, hvilke funktioner du får (booking for skønhed, menu for restauranter); (4) ændrer du kategori, kan Google bede dig bekræfte virksomheden igen. Univers: et stort indstillingspanel med en rullemenu, der ruller som et hjul, kategorichips, der hober sig op og flyver over i en tjeneste-boks, to små profilkort med knapper, og en bekræftelsesdialog. Kilder: support.google.com/business/answer/7249669 og whitespark.ca (2026-undersøgelse af 1,8 mio. profiler).",
+  "segments": [
+    {
+      "key": "hook",
+      "header": [
+        "red",
+        "?",
+        "Ét felt, der flytter placeringen"
+      ],
+      "text": "Der er ét felt på din Google-profil, som Google selv siger påvirker, hvor du bliver vist i lokale søgninger. Det er feltet *kategori.* Her er fire regler for at vælge *rigtigt.*",
+      "pause_after": 0.6
+    },
+    {
+      "key": "b1",
+      "header": [
+        "red",
+        "1",
+        "For bred hovedkategori"
+      ],
+      "text": "Første regel: Vælg den mest præcise hovedkategori. Googles eget eksempel: Er du en neglesalon, så vælg ikke bare *salon.*",
+      "pause_after": 0.5
+    },
+    {
+      "key": "f1",
+      "header": [
+        "green",
+        "✓",
+        "Vælg den mest præcise"
+      ],
+      "text": "Vælg *neglesalon.* Findes den præcise ikke, så tag den nærmeste, lidt bredere. I en amerikansk undersøgelse af næsten to millioner profiler kom virksomheder med en præcis hovedkategori oftere med blandt de *ti* første. Det er en sammenhæng, ikke et *bevis.*",
+      "pause_after": 0.8
+    },
+    {
+      "key": "b2",
+      "header": [
+        "red",
+        "2",
+        "En kategori for hver ydelse"
+      ],
+      "text": "Anden regel: Lav ikke en kategori for hver eneste *ydelse.* Det skriver Google direkte.",
+      "pause_after": 0.5
+    },
+    {
+      "key": "f2",
+      "header": [
+        "green",
+        "✓",
+        "Få ekstra kategorier"
+      ],
+      "text": "Vælg i stedet nogle *få* ekstra kategorier til det, der er en særskilt del af din forretning. Resten af dine ydelser skriver du under *tjenester.*",
+      "pause_after": 0.8
+    },
+    {
+      "key": "r3",
+      "header": [
+        "green",
+        "3",
+        "Kategorien giver funktioner"
+      ],
+      "text": "Tredje regel: Se, hvad kategorien *giver* dig. Ifølge Google afhænger nogle funktioner af kategorien. En skønhedssalon kan for eksempel få en knap til *booking,* og en restaurant kan vise sin *menu.*",
+      "pause_after": 0.8
+    },
+    {
+      "key": "r4",
+      "header": [
+        "red",
+        "4",
+        "Skift ikke frem og tilbage"
+      ],
+      "text": "Fjerde regel: Ændrer du kategorien, kan Google bede dig om at *bekræfte* din virksomhed igen. Så vælg med omtanke, og skift ikke frem og tilbage for at *teste.*",
+      "pause_after": 0.8
+    },
+    {
+      "key": "sum",
+      "header": [
+        "green",
+        "!",
+        "Fire regler"
+      ],
+      "text": "Præcis hovedkategori. Få ekstra kategorier. Tjek funktionerne. Og skift med *omtanke.*",
+      "pause_after": 0.9
+    },
+    {
+      "key": "cta",
+      "header": [
+        "green",
+        "✓",
+        "Gratis tjek af din profil"
+      ],
+      "text": "Er du i tvivl om, hvordan din egen profil klarer sig? Skriv [*TJEK*|tjek] i *kommentarfeltet,* så kigger vi *gratis* på din hjemmeside og Google-profil og sender dig *tre* konkrete forbedringer."
+    }
+  ]
+}
