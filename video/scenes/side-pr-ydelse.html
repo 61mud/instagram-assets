@@ -363,7 +363,7 @@ window.render=function(t){
   for(let i=0;i<4;i++){const el=$('d'+i),p=t>=tf-.15?1:eo(seg(t,dw[i]-.3,dw[i]+.1));el.style.opacity=p;el.style.transform=`translateY(${(1-p)*20}px)`;pop($('dk'+i),dw[i]+.25);if(t>=tf-.15)$('dk'+i).style.opacity=1}
   const ctT=t>W('trapfix','byer')-.1?'Roskilde, Køge, Greve og Solrød':'Roskilde og omegn'; $('cityT').textContent=ctT;
   const hiC=t>W('trapfix','byer')-.1&&t<lg; $('d1').style.boxShadow=hiC?'inset 0 0 0 4px var(--green)':'none'; $('d1').style.background=hiC?'#ECFDF5':'#F7F4EF';
-  showLabel('city',470,1250,W('trapfix','byer')+.1,lg-.2,()=>{const r=$('d1').getBoundingClientRect();return{x:r.left+r.width*.62,y:r.bottom}});
+  showLabel('city',540,1336,W('trapfix','byer')+.1,lg-.2,()=>{const r=$('d1').getBoundingClientRect();return{x:r.left+r.width*.62,y:r.bottom}});
   /* ---- copies ---- */
   const k0=W('trap','kopierer'), k1=W('trap','bynavnet'), kOut=tf;
   for(let i=0;i<6;i++){const el=$('k'+i),a=k0+(k1-k0)*i/6,p=eo(seg(t,a,a+.35)),o=eio(seg(t,kOut-.2+i*.04,kOut+.35+i*.04));
