@@ -1,0 +1,117 @@
+{
+  "title": "Én side pr. ydelse: eksperternes nummer ét",
+  "scene": "side-pr-ydelse",
+  "_syntax": "*ord* = fremhævet i underteksten. [VIST|udtalt] = vises som VIST, læses op som udtalt. pause_after = sekunders pause efter segmentet.",
+  "_pitch": "Hook: Whitespark spurgte 47 eksperter i lokal SEO om 187 faktorer (2026-rapporten). Nummer ét for de almindelige lokale søgeresultater: 'Dedicated Page for Each Service'. Siges som eksperternes vurdering, ikke Googles regel, og at det gælder de almindelige resultater, ikke kortet. Forkert: Hansen Byg (fiktiv) med alt på én side 'Ydelser'. Hvorfor: Googles SEO-startguide: 'Think about the words that a user might search for'. Rigtigt: del siden op i én side pr. ydelse med egen overskrift, adresse og billeder; på hver side: hvad, hvor, rigtige billeder, kontakt. Fælde: samme side kopieret til 20 byer – Googles spam-regler nævner sider til bestemte byer og næsten ens sider som eksempler på doorway-misbrug. Løsning: skriv byerne på ydelsessiden. På sigt: hver side kan findes og bygges videre på. Univers: et mørkegrønt skærebræt med papirark, en saks, der klipper siden i fire, en kopimaskine, der spytter næsten ens kopier ud, og et rødt stempel. Kilder: whitespark.ca/local-search-ranking-factors, developers.google.com/search/docs/fundamentals/seo-starter-guide, developers.google.com/search/docs/essentials/spam-policies.",
+  "segments": [
+    {
+      "key": "hook",
+      "header": [
+        "red",
+        "?",
+        "Hvad virker bedst lokalt?"
+      ],
+      "text": "Hvad hjælper mest, når en lokal virksomhed vil findes på Google? [*47*|Syvogfyrre] eksperter gav point til næsten to hundrede ting. Nummer ét er *overraskende* enkelt.",
+      "pause_after": 0.5
+    },
+    {
+      "key": "top",
+      "header": [
+        "green",
+        "1",
+        "Én side for hver ydelse"
+      ],
+      "text": "Én side for hver *ydelse.* Det gælder de almindelige søgeresultater, ikke kortet. Og det er eksperternes vurdering, ikke en regel fra *Google.*",
+      "pause_after": 0.7
+    },
+    {
+      "key": "bad",
+      "header": [
+        "red",
+        "!",
+        "Én side om det hele"
+      ],
+      "text": "Den fiktive Hansen Byg har badeværelser, tag, vinduer og tilbygninger i små afsnit på én side, der hedder *ydelser.*",
+      "pause_after": 0.5
+    },
+    {
+      "key": "why",
+      "header": [
+        "red",
+        "?",
+        "Hvorfor er det et problem?"
+      ],
+      "text": "Men Google skriver selv, at du skal tænke over de ord, kunderne *søger* på. Søger man på nyt badeværelse, vil man lande på en side om *badeværelser.* Ikke på en liste over *alt.*",
+      "pause_after": 0.7
+    },
+    {
+      "key": "fix",
+      "header": [
+        "green",
+        "✓",
+        "Del siden op"
+      ],
+      "text": "Så del siden op. Én side for hver ydelse, med sin egen *overskrift,* sin egen *adresse* og sine egne *billeder.*",
+      "pause_after": 0.7
+    },
+    {
+      "key": "inside",
+      "header": [
+        "green",
+        "✓",
+        "Det skal stå på hver side"
+      ],
+      "text": "På hver side skal kunden se: Hvad du laver. Hvor du kører ud. Billeder fra rigtige *opgaver.* Og hvordan man *kontakter* dig.",
+      "pause_after": 0.7
+    },
+    {
+      "key": "trap",
+      "header": [
+        "red",
+        "!",
+        "Kopier ikke siden til hver by"
+      ],
+      "text": "Men pas på. Kopierer du siden tyve gange og skifter kun bynavnet, kan Google se det som *spam.* Det står som eksempel i Googles egne *regler.*",
+      "pause_after": 0.5
+    },
+    {
+      "key": "trapfix",
+      "header": [
+        "green",
+        "✓",
+        "Skriv byerne på siden"
+      ],
+      "text": "Skriv i stedet på siden, hvilke byer du kører *ud* til.",
+      "pause_after": 0.7
+    },
+    {
+      "key": "long",
+      "header": [
+        "green",
+        "!",
+        "Det betyder det på sigt"
+      ],
+      "text": "Så har hver ydelse en side, der kan findes, og som du kan bygge videre på med billeder fra hver ny *opgave.* Ellers skal én side kæmpe om det *hele.*",
+      "pause_after": 0.8
+    },
+    {
+      "key": "sum",
+      "header": [
+        "green",
+        "!",
+        "Fire ting at huske"
+      ],
+      "text": "Én side [pr.|per] ydelse. Hvad og hvor. Rigtige billeder. Og ingen kopier med nye *bynavne.*",
+      "pause_after": 0.9
+    },
+    {
+      "key": "cta",
+      "header": [
+        "green",
+        "✓",
+        "Gratis tjek af din side"
+      ],
+      "text": "Skriv [*TJEK*|tjek] i *kommentarfeltet,* så kigger vi *gratis* på din hjemmeside og Google-profil og sender dig *tre* konkrete forbedringer."
+    }
+  ]
+}
