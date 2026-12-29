@@ -11,10 +11,10 @@ Univers må aldrig ligne de seneste tre videoer. (tjek) = fakta skal findes i en
 | 4 | Før/efter: Vi redesigner Hansen Bygs forside (fiktivt eksempel) | Historie | Før/efter | Hjemmeside | afvist (27/12): for tæt på ingen-ringer (samme univers med eksempelside og samme råd om pris, billede og anmeldelser). Kan tages op igen, når ingen-ringer ikke længere er blandt de seneste tre |
 | 5 | Den indstilling, de fleste vælger forkert: kategorien | Fejl | Dropdown-menu, der rulles | Lokal SEO | lavet |
 | 6 | Én side pr. ydelse: den vigtigste regel for lokale virksomheder | Fejl | Én stor side, der deler sig i fire | SEO || lavet |
-| 7 | Den perfekte SMS, når opgaven er færdig | Sådan gør du | Chat/SMS | Anmeldelser | ny |
-| 8 | Hvad koster en hjemmeside, og hvad betaler du egentlig for? | Regnestykke | Kvittering, der printes | Hjemmeside | ny |
-| 9 | SEO eller lokal SEO? (helt nyt univers, ikke en kopi af test 1) | Sammenligning | To baner, der kører om kap | SEO | ny |
-| 10 | Sådan svarer du på en dårlig anmeldelse – på 3 linjer | Sådan gør du | Anmeldelse med svar, der skrives | Anmeldelser | ny |
+| 7 | Den perfekte SMS, når opgaven er færdig | Sådan gør du | Chat/SMS | Anmeldelser | afvist (29/12): for tæt på google-anmeldelser (samme SMS-tråd og samme råd: spørg, mens kunden er glad, send det direkte link, skriv personligt) |
+| 8 | Hvad koster en hjemmeside, og hvad betaler du egentlig for? | Regnestykke | Kvittering, der printes | Hjemmeside | venter (29/12): priserne i prisstigen er ikke endeligt besluttet, og markedspriser i Danmark kan ikke dokumenteres. Tages op, når ejeren har låst priserne |
+| 9 | SEO eller lokal SEO? (helt nyt univers, ikke en kopi af test 1) | Sammenligning | To baner, der kører om kap | SEO | venter (29/12): indholdet er allerede dækket af google-maps-placering, kategori og side-pr-ydelse (de to sidste er blandt de seneste tre), og første version blev afvist som en kopi. Tages op, når de er ude af de seneste tre |
+| 10 | Sådan svarer du på en dårlig anmeldelse – på 3 linjer | Sådan gør du | Anmeldelse med svar, der skrives | Anmeldelser | lavet |
 | 11 | Adresse eller serviceområde? Hvis du kører ud til kunderne | Sammenligning | Kort med to versioner | Lokal SEO | ny |
 | 12 | Du tror, kunderne kommer fra Facebook. De søger på Google (amerikansk undersøgelse, mærk det) (tjek) | Regnestykke | Delt skærm med to tællere | SEO | ny |
 | 13 | Den største synder på langsomme sider: billederne | Fejl | Billede, der krymper | Hjemmeside | ny |
@@ -44,7 +44,7 @@ Univers må aldrig ligne de seneste tre videoer. (tjek) = fakta skal findes i en
 | 37 | Fra første opkald til live på 14 hverdage | Historie | Kalender | Hjemmeside | ny |
 
 ## Allerede lavet (planlagt eller udgivet)
-google-5-fejl, google-maps-placering, google-anmeldelser, ubesvarede-opkald, soegeord, google-maps-trin, ads-eller-seo, myte-firmanavn, 5-tjek, seo-doed-ai, ingen-ringer, stjerner-4-7, kategori, side-pr-ydelse.
+google-5-fejl, google-maps-placering, google-anmeldelser, ubesvarede-opkald, soegeord, google-maps-trin, ads-eller-seo, myte-firmanavn, 5-tjek, seo-doed-ai, ingen-ringer, stjerner-4-7, kategori, side-pr-ydelse, daarlig-anmeldelse.
 
 ## Afvist af ejeren
 - seo-vs-lokal-seo (første version): "bare kopiering af testen med et andet hook".
