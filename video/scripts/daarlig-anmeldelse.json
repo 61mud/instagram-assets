@@ -1,0 +1,127 @@
+{
+  "title": "Sådan svarer du på en dårlig anmeldelse – på 3 linjer",
+  "scene": "daarlig-anmeldelse",
+  "_syntax": "*ord* = fremhævet i underteksten. [VIST|udtalt] = vises som VIST, læses op som udtalt. pause_after = sekunders pause efter segmentet.",
+  "_pitch": "Hook: én stjerne, og lysten til at svare igen. Svaret står offentligt under anmeldelsen, og kunden får besked (Google). Forkert: et vredt svar (fiktiv kunde Mette) streges ud og krølles sammen, mens en række kommende kunder kigger med. Google: del aldrig anmelderens private oplysninger, ingen personlige angreb. Rigtigt: et svar på tre linjer, skrevet på en gul notesblok: 1) navn + undskyld (Googles tips: brug navnet, undskyld når det er på sin plads), 2) ærligt om hvad der skete og hvad du gør nu (Google: indrøm fejl, forklar det, du ikke var herre over), 3) flyt snakken til telefonen og skriv dit navn under (Google: bed kunden kontakte dig, skriv under med navn). På sigt: kunden kan ændre anmeldelsen efter dit svar (Google). Amerikansk undersøgelse (BrightLocal 2026, 1.002 forbrugere): 80 % vil sandsynligvis bruge en virksomhed, der svarer på alle anmeldelser; skabelonsvar skræmmer 50 % væk. Kilder: support.google.com/business/answer/3474050, support.google.com/business/answer/3474122, brightlocal.com/research/local-consumer-review-survey/",
+  "segments": [
+    {
+      "key": "hook",
+      "header": [
+        "red",
+        "!",
+        "Én stjerne på Google"
+      ],
+      "text": "Du har fået én stjerne på Google og lyst til at svare *igen* med det samme. Men dit svar står *offentligt* under anmeldelsen. Og det er dine *næste* kunder, der læser det.",
+      "pause_after": 0.6
+    },
+    {
+      "key": "bad",
+      "header": [
+        "red",
+        "!",
+        "Det første, du har lyst til"
+      ],
+      "text": "Den fiktive kunde Mette skriver, at du kom en time for sent. Du har lyst til at svare: Det passer ikke. Du var selv *umulig.*",
+      "pause_after": 0.6
+    },
+    {
+      "key": "why",
+      "header": [
+        "red",
+        "!",
+        "Det ser dine næste kunder"
+      ],
+      "text": "Men så ser de næste kunder en, der *skændes.* Og Google skriver selv: Del aldrig kundens *private* oplysninger, og gå aldrig efter *personen.*",
+      "pause_after": 0.8
+    },
+    {
+      "key": "intro",
+      "header": [
+        "green",
+        "✓",
+        "Svar på tre linjer"
+      ],
+      "text": "Skriv i stedet et kort og roligt svar på *tre* linjer.",
+      "pause_after": 0.5
+    },
+    {
+      "key": "l1",
+      "header": [
+        "green",
+        "1",
+        "Navn og en undskyldning"
+      ],
+      "text": "Linje ét: Brug kundens *navn,* og sig undskyld for oplevelsen. Hej Mette, det er jeg virkelig ked af.",
+      "pause_after": 0.6
+    },
+    {
+      "key": "l2",
+      "header": [
+        "green",
+        "2",
+        "Ærligt om, hvad der skete"
+      ],
+      "text": "Linje to: Sig *ærligt,* hvad der skete, og hvad du gør nu. Vi blev forsinket på en anden opgave. Fremover *ringer* vi, hvis vi bliver forsinket.",
+      "pause_after": 0.6
+    },
+    {
+      "key": "l3",
+      "header": [
+        "green",
+        "3",
+        "Tag snakken i telefonen"
+      ],
+      "text": "Linje tre: Flyt snakken *væk* fra anmeldelsen. Ring til mig, så finder vi en *løsning.* Og skriv dit navn under.",
+      "pause_after": 0.8
+    },
+    {
+      "key": "later",
+      "header": [
+        "green",
+        "!",
+        "Kunden kan ændre anmeldelsen"
+      ],
+      "text": "Kunden får besked, når du svarer. Og ifølge Google kan kunden *ændre* sin anmeldelse, når hun har læst dit svar.",
+      "pause_after": 0.6
+    },
+    {
+      "key": "stat",
+      "header": [
+        "green",
+        "!",
+        "Svar på alle anmeldelser"
+      ],
+      "text": "I en amerikansk undersøgelse sagde [*4 ud af 5*|fire ud af fem], at de sandsynligvis vil bruge en virksomhed, der svarer på *alle* sine anmeldelser.",
+      "pause_after": 0.6
+    },
+    {
+      "key": "tpl",
+      "header": [
+        "red",
+        "!",
+        "Men ikke en skabelon"
+      ],
+      "text": "Men i samme undersøgelse skræmmer svar, der ligner en skabelon, *halvdelen* væk. Så brug de tre linjer som en *opskrift,* med dine egne ord.",
+      "pause_after": 0.8
+    },
+    {
+      "key": "sum",
+      "header": [
+        "green",
+        "✓",
+        "Tre linjer"
+      ],
+      "text": "Navn og undskyld. Ærligt om, hvad der skete. Og en invitation til en *snak.*",
+      "pause_after": 0.8
+    },
+    {
+      "key": "cta",
+      "header": [
+        "green",
+        "✓",
+        "Gratis tjek af din profil"
+      ],
+      "text": "Skriv [*TJEK*|tjek] i *kommentarfeltet,* så kigger vi *gratis* på din hjemmeside og Google-profil og sender dig *tre* konkrete forbedringer."
+    }
+  ]
+}
