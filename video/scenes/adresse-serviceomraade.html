@@ -125,7 +125,7 @@ svg#wires{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-even
 #addrRow{color:#9F1239}#areaRow{color:#065F46;opacity:0}
 #addrRow .st{position:absolute;left:44px;right:-8px;top:18px;height:6px;border-radius:3px;background:var(--red);transform-origin:0 50%;transform:scaleX(0)}
 .pill2{display:inline-block;margin-left:12px;font:700 22px/1 I;color:#fff;background:#78716C;border-radius:8px;padding:6px 10px}
-#susp{position:absolute;left:560px;top:84px;padding:10px 22px;border:6px solid var(--red);border-radius:12px;color:var(--red);font:800 40px/1 ID;letter-spacing:2px;background:rgba(255,255,255,.88);opacity:0;white-space:nowrap}
+#susp{position:absolute;left:400px;top:30px;padding:8px 18px;border:6px solid var(--red);border-radius:12px;color:var(--red);font:800 34px/1 ID;letter-spacing:2px;background:rgba(255,255,255,.88);opacity:0;white-space:nowrap}
 .gc{position:absolute;top:392px;width:300px;height:198px;border-radius:24px;background:#fff;border:4px solid #E7E2DA;box-shadow:0 20px 36px -24px rgba(0,0,0,.4);opacity:0;z-index:6;transform-origin:50% 0}
 .gc .n{position:absolute;left:18px;top:18px;width:52px;height:52px;border-radius:50%;background:#064E3B;color:#fff;font:800 30px/52px ID;text-align:center}
 .gc .ic{position:absolute;right:16px;top:14px;width:66px;height:60px}
@@ -384,7 +384,7 @@ window.render=function(t){
   const vs=seg(t,W('virt','virtuelt')-.1,W('virt','virtuelt')+.25); $('vst').style.opacity=clamp(vs*3); $('vst').style.transform=`rotate(-8deg) scale(${lerp(1.8,1,eo(vs))})`;
   /* sum */
   const so2=fade(t,sm-.1,c-.05,.4); $('sumc').style.opacity=so2; $('sumc').style.transform=`translateY(${(1-so2)*40}px)`;
-  const SW=[W('sum','kommer'),W('sum','kører'),WE('sum','serviceområde')+.3];
+  const SW=[W('sum','kommer'),W('sum','kører'),W('sum','serviceområde')];
   [0,1,2].forEach(i=>{const el=$('sr'+i),p=eo(seg(t,SW[i]-.25,SW[i]+.1));el.style.opacity=p*so2;el.style.transform=`translateY(${(1-p)*24}px)`;pop($('sk'+i),SW[i]+.5);$('sk'+i).style.opacity=+$('sk'+i).style.opacity*so2});
   /* cta */
   const cc=eo(seg(t,c-.2,c+.3)); $('ctaCard').style.opacity=cc; $('ctaCard').style.transform=`translateY(${(1-cc)*40}px)`;
