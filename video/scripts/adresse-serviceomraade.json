@@ -1,0 +1,157 @@
+{
+  "title": "Adresse eller serviceområde? Hvis du kører ud til kunderne",
+  "scene": "adresse-serviceomraade",
+  "_syntax": "*ord* = fremhævet i underteksten. [VIST|udtalt] = vises som VIST, læses op som udtalt. pause_after = sekunders pause efter segmentet.",
+  "_pitch": "Hook: kører du ud til kunderne, viser din Google-profil måske din private adresse til alle. Fejl: den fiktive tømrer Hansen Byg har hjemmeadressen på profilen; Google: adressen på profilen er offentlig, og tager du ikke imod kunder på adressen, skal den fjernes. Rigtigt: ét spørgsmål – hvor møder du kunden? 1) kunden kommer til dig (butik/værksted med skilt) → adresse; 2) du kører ud (Googles eksempler: rengøring, blikkenslager) → skjul adressen, vælg serviceområde; 3) begge dele (hybrid) → begge, men kun hvis adressen er bemandet i åbningstiden. Sådan: byer eller postnumre, ikke en radius; op til 20 områder; højst ca. 2 timers kørsel; vælg ærligt. Ikke et virtuelt kontor. På sigt: brud på retningslinjerne kan give ændrede oplysninger eller suspendering; rigtigt sat op hjælper serviceområdet folk med at finde dig. Univers: et brætspil – en spilleplade med ni by-felter og veje, en legetøjs-varevogn som spillebrik, en stor nål-brik og tre spillekort (1, 2, 3). Kilder: support.google.com/business/answer/9157481, /3038177, /2853879.",
+  "segments": [
+    {
+      "key": "hook",
+      "header": [
+        "red",
+        "!",
+        "Din private adresse?"
+      ],
+      "text": "Kører du ud til dine kunder? Så viser din Google-profil måske din *private* adresse. Til *alle.*",
+      "pause_after": 0.6
+    },
+    {
+      "key": "problem",
+      "header": [
+        "red",
+        "!",
+        "Adressen er offentlig"
+      ],
+      "text": "Den fiktive tømrer Hansen Byg har sin hjemmeadresse på profilen. Google skriver selv, at adressen er *offentlig.* Men ingen kunder kommer *hjem* til ham.",
+      "pause_after": 0.6
+    },
+    {
+      "key": "rule",
+      "header": [
+        "red",
+        "!",
+        "Googles egen regel"
+      ],
+      "text": "Og Googles regel er klar: Tager du ikke imod kunder på adressen, så skal adressen *fjernes* fra profilen.",
+      "pause_after": 0.8
+    },
+    {
+      "key": "q",
+      "header": [
+        "green",
+        "✓",
+        "Hvor møder du kunden?"
+      ],
+      "text": "Stil dig selv ét spørgsmål: Hvor *møder* du kunden?",
+      "pause_after": 0.5
+    },
+    {
+      "key": "a1",
+      "header": [
+        "green",
+        "1",
+        "Kunden kommer til dig"
+      ],
+      "text": "Kommer kunden til dig, i en butik eller et værksted med skilt? Så vis *adressen.*",
+      "pause_after": 0.6
+    },
+    {
+      "key": "a2",
+      "header": [
+        "green",
+        "2",
+        "Du kører ud til kunden"
+      ],
+      "text": "Kører du ud, som en tømrer eller et rengøringsfirma? Så skjul adressen, og vælg et *serviceområde.*",
+      "pause_after": 0.6
+    },
+    {
+      "key": "a3",
+      "header": [
+        "green",
+        "3",
+        "Begge dele"
+      ],
+      "text": "Gør du begge dele? Så må du have *begge.* Men kun hvis der er nogen på adressen i åbningstiden.",
+      "pause_after": 0.8
+    },
+    {
+      "key": "how",
+      "header": [
+        "green",
+        "✓",
+        "Byer eller postnumre"
+      ],
+      "text": "Vælg området som *byer* eller *postnumre.* Ikke som en *cirkel* om dig selv.",
+      "pause_after": 0.6
+    },
+    {
+      "key": "limit",
+      "header": [
+        "green",
+        "!",
+        "Op til 20 områder"
+      ],
+      "text": "Du kan vælge op til [*20*|tyve]. Og ifølge Google bør det hele ligge inden for cirka *to timer* i bil fra, hvor du holder til.",
+      "pause_after": 0.6
+    },
+    {
+      "key": "honest",
+      "header": [
+        "red",
+        "!",
+        "Ikke hele landet"
+      ],
+      "text": "Vælg kun de byer, du *faktisk* kører ud til.",
+      "pause_after": 0.6
+    },
+    {
+      "key": "virt",
+      "header": [
+        "red",
+        "!",
+        "Ingen lånt adresse"
+      ],
+      "text": "Lej heller ikke en postadresse, du ikke arbejder fra. Ifølge Google kan et *virtuelt* kontor ikke få en profil.",
+      "pause_after": 0.8
+    },
+    {
+      "key": "risk",
+      "header": [
+        "red",
+        "!",
+        "Hvis du lader være"
+      ],
+      "text": "Bryder profilen reglerne, kan Google ændre dine oplysninger eller *suspendere* profilen.",
+      "pause_after": 0.5
+    },
+    {
+      "key": "gain",
+      "header": [
+        "green",
+        "✓",
+        "Når det er sat rigtigt op"
+      ],
+      "text": "Gør du det rigtigt, hjælper serviceområdet folk med at *finde* dig. Og din private adresse er *skjult.*",
+      "pause_after": 0.8
+    },
+    {
+      "key": "sum",
+      "header": [
+        "green",
+        "✓",
+        "Hvor møder du kunden?"
+      ],
+      "text": "Så husk: Kommer kunden til dig, så adresse. Kører du ud, så *serviceområde.*",
+      "pause_after": 0.8
+    },
+    {
+      "key": "cta",
+      "header": [
+        "green",
+        "✓",
+        "Gratis tjek af din profil"
+      ],
+      "text": "Skriv [*TJEK*|tjek] i *kommentarfeltet,* så kigger vi *gratis* på din hjemmeside og Google-profil og sender dig *tre* konkrete forbedringer."
+    }
+  ]
+}
