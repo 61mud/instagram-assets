@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="da"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:I;src:url(../fonts/Inter-Regular.otf);font-weight:400}
+@font-face{font-family:I;src:url(../fonts/Inter-Medium.otf);font-weight:500}
+@font-face{font-family:I;src:url(../fonts/Inter-SemiBold.otf);font-weight:600}
+@font-face{font-family:I;src:url(../fonts/Inter-Bold.otf);font-weight:700}
+@font-face{font-family:ID;src:url(../fonts/InterDisplay-ExtraBold.otf);font-weight:800}
+@font-face{font-family:PF;src:url(../fonts/PlayfairDisplay-700.woff2);font-weight:700}
+:root{--bg:#FAFAF8;--dark:#064E3B;--ink:#1C1917;--red:#C8321E;--green:#047857;--orange:#D97706;--muted:#78716C;--line:#E7DFD5;--blue:#1D4ED8;--soft:#EEE8E1}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;background:var(--bg);overflow:hidden;font-family:I,sans-serif;color:var(--ink)}
+.abs{position:absolute}
+.hdr{position:absolute;left:0;width:1080px;top:285px;display:flex;justify-content:center;align-items:center;gap:18px;font:700 52px/1.1 PF;letter-spacing:-.3px;white-space:nowrap}
+.brand{position:absolute;left:60px;top:128px;font:700 42px/1 PF;color:var(--ink)}
+.handle{position:absolute;left:60px;top:1790px;font:600 30px/1 I;color:var(--muted)}
+#prog{position:absolute;left:0;bottom:0;height:14px;background:var(--green);z-index:9}
+#end{position:absolute;left:0;top:0;width:1080px;height:1920px;background:var(--dark);color:#fff;opacity:0;z-index:10}
+#end .e{position:absolute;left:80px;width:920px}
+#end .w{top:150px;font:700 46px/1 PF}
+#end .h{top:640px;font:700 104px/1.04 PF;letter-spacing:-1.5px}
+#end .h em{font-style:normal;color:#6EE7B7}
+#end .s{top:1010px;font:500 42px/1.35 I;color:#D1FAE5}
+#end .p{top:1200px;width:auto;display:inline-flex;align-items:center;gap:16px;background:#fff;color:var(--dark);font:700 44px/1 I;padding:30px 40px;border-radius:22px}
+#end .u{top:1790px;font:600 32px/1 I;color:#A7F3D0}
+.hdr.green{color:var(--green)}
+.badge{width:62px;height:62px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font:800 36px/1 ID;flex:none}
+.badge.red{background:var(--red)}.badge.green{background:var(--green)}
+#panel{left:60px;top:395px;width:960px;height:960px;background:#fff;border-radius:36px;border:3px solid var(--line);box-shadow:0 30px 60px -30px rgba(60,40,20,.25);overflow:hidden}
+.scene{position:absolute;left:0;top:0;width:960px;height:960px;opacity:0}
+/* search */
+.search{position:absolute;left:50px;top:48px;width:854px;height:100px;border:3px solid #DDD5CB;border-radius:50px;display:flex;align-items:center;padding-left:34px;gap:22px;font:500 42px/1 I}
+.caret{display:inline-block;width:3px;height:46px;background:var(--ink);margin-left:3px}
+.sk{position:absolute;left:50px;width:860px}
+.sk i{display:block;border-radius:10px;background:var(--soft);margin-bottom:16px}
+.sk i.t{background:#D6DEF3;height:32px;width:560px}.sk i.u{height:16px;width:220px}.sk i.d{height:18px;width:780px}.sk i.d2{height:18px;width:620px}
+.pg3{position:absolute;left:0;width:960px;text-align:center;font:600 28px/1 I;color:#A8A29E;letter-spacing:2px}
+.res{position:absolute;left:50px;width:860px;transform-origin:0 0}
+.res .u{font:500 34px/1.2 I;color:var(--muted);display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.res .u b{width:42px;height:42px;border-radius:50%;background:var(--soft);display:inline-block}
+.res .t{display:inline-block;font:650 60px/1.2 I;color:var(--blue);white-space:nowrap;min-height:72px;letter-spacing:-.5px}
+.res .d{font:400 36px/1.4 I;color:#57534E;margin-top:12px;width:840px}
+/* labels */
+.lbl{position:absolute;display:flex;align-items:center;gap:10px;background:#fff;border:3px solid currentColor;border-radius:16px;padding:10px 18px 10px 12px;font:700 32px/1 I;white-space:nowrap;box-shadow:0 6px 16px -8px rgba(0,0,0,.25);opacity:0;z-index:5}
+.lbl .ic{width:36px;height:36px;border-radius:50%;background:currentColor;display:flex;align-items:center;justify-content:center;flex:none}
+.lbl .tx{color:var(--ink)}
+.lbl.red{color:var(--red)}.lbl.green{color:var(--green)}
+.tag{position:absolute;background:var(--green);color:#fff;font:700 30px/1 I;padding:9px 16px;border-radius:12px;white-space:nowrap;z-index:4}
+.hl{position:absolute;height:6px;border-radius:3px;background:var(--green);transform-origin:0 50%;z-index:4}
+svg#wires{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-events:none;overflow:visible;z-index:4}
+/* speed */
+.pill{position:absolute;left:50%;transform:translateX(-50%);top:56px;border:3px solid #DDD5CB;border-radius:40px;padding:16px 32px;font:600 36px/1 I;color:var(--muted);white-space:nowrap}
+.gnum{position:absolute;left:0;width:960px;top:330px;text-align:center;font:800 170px/1 ID;letter-spacing:-4px}
+.gsub{position:absolute;left:0;width:960px;top:520px;text-align:center;font:600 38px/1 I;color:var(--muted)}
+.legend{position:absolute;left:0;width:960px;top:720px;display:flex;justify-content:center;gap:22px}
+.legend span{display:flex;align-items:center;gap:10px;font:600 30px/1 I;color:#57534E;padding:12px 18px;border-radius:14px;background:#F7F3EE}
+.legend i{width:22px;height:22px;border-radius:50%}
+.chip{position:absolute;left:50%;top:820px;transform:translateX(-50%);display:flex;align-items:center;gap:18px;padding:14px 26px 14px 14px;border-radius:20px;border:3px solid var(--line);background:#fff;font:600 36px/1 I;white-space:nowrap}
+.thumb{width:64px;height:64px;border-radius:12px;background:linear-gradient(160deg,#BFD7EA 0 55%,#9DBF8A 55%);position:relative;overflow:hidden}
+/* profile */
+.pc{position:absolute;left:50px;top:50px;width:860px}
+.photos{display:flex;gap:14px;height:220px}
+.photos div{flex:1;border-radius:20px;background:var(--soft);position:relative;overflow:hidden}
+.pname{font:800 64px/1 ID;margin-top:36px;letter-spacing:-1px}
+.psub{font:500 36px/1 I;color:var(--muted);margin-top:16px}
+.row{display:flex;align-items:center;gap:22px;margin-top:56px;height:84px;font:600 42px/1 I}
+.row .ri{width:70px;height:70px;border-radius:50%;background:#F3EEE8;display:flex;align-items:center;justify-content:center;flex:none}
+.row .rv{position:relative;height:70px;display:flex;align-items:center}
+.row .bar{width:360px;height:26px;border-radius:13px;background:var(--soft)}
+.ok{width:44px;height:44px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center;margin-left:auto}
+/* pages */
+.page{position:absolute;background:#fff;border:3px solid var(--line);border-radius:24px;overflow:hidden}
+.page .pu{font:500 26px/1 I;color:var(--muted);padding:20px 24px 0}
+.page .pt{font:700 34px/1.15 I;color:var(--ink);padding:14px 24px 0}
+.page .pl{margin:16px 24px 0;height:14px;border-radius:7px;background:var(--soft)}
+.sect{position:absolute;left:24px;right:24px;height:118px;border-radius:18px;background:#F7F3EE;display:flex;align-items:center;gap:20px;padding:0 22px;font:700 38px/1 I}
+.sect i{width:72px;height:72px;border-radius:14px;flex:none}
+/* index */
+.empty{position:absolute;left:0;width:960px;top:300px;text-align:center}
+.empty .ei{width:150px;height:150px;border-radius:50%;margin:0 auto;border:6px solid var(--red);display:flex;align-items:center;justify-content:center}
+.empty p{font:700 44px/1 I;color:var(--red);margin-top:30px}
+.gsc{position:absolute;left:50px;top:600px;width:860px;border:3px solid var(--line);border-radius:26px;padding:28px 30px;background:#FCFAF7}
+.gsc h4{font:700 34px/1 I}
+.gsc .f{margin-top:20px;height:70px;border:3px solid #DDD5CB;border-radius:14px;display:flex;align-items:center;padding:0 20px;font:500 32px/1 I;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:12px;margin-top:22px;background:var(--blue);color:#fff;font:700 32px/1 I;padding:20px 28px;border-radius:16px}
+/* cta */
+.site{position:absolute;left:50px;top:44px;width:860px;height:640px;border:3px solid var(--line);border-radius:26px;overflow:hidden;background:#fff}
+.site .bar{height:58px;background:#F3EEE8;display:flex;align-items:center;gap:10px;padding:0 22px}
+.site .bar i{width:16px;height:16px;border-radius:50%;background:#D6CEC4}
+.site .bar span{margin-left:18px;font:500 24px/1 I;color:var(--muted)}
+.comment{position:absolute;left:50px;top:740px;width:860px;height:120px;border:3px solid #DDD5CB;border-radius:60px;display:flex;align-items:center;padding:0 16px 0 36px;font:700 48px/1 I;gap:4px;background:#fff}
+.send{margin-left:auto;width:84px;height:84px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.frow{position:absolute;left:30px;width:800px;height:150px;border-radius:20px;background:#F7F5F1;display:flex;align-items:center;gap:24px;padding:0 26px}
+.frow .n{width:64px;height:64px;border-radius:50%;background:var(--dark);color:#fff;font:800 32px/1 ID;display:flex;align-items:center;justify-content:center;flex:none}
+.frow b{display:block;font:700 40px/1.1 I}.frow small{display:block;font:500 28px/1.3 I;color:var(--muted);margin-top:8px}
+.frow .ok{width:56px;height:56px}
+
+#world{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden}
+#world *{font-variant-numeric:lining-nums}
+#grid{position:absolute;left:150px;top:432px;width:780px;height:780px}
+.pc{position:absolute;width:78px;height:78px;display:flex;align-items:center;justify-content:center;color:#D6D3D1;opacity:0}
+.pc svg{display:block}
+#src{position:absolute;left:0;width:1080px;top:384px;text-align:center;font:600 25px/1 I;color:var(--muted);opacity:0}
+#src b{color:var(--ink)}
+.chip{position:absolute;width:450px;height:96px;border-radius:22px;background:#fff;box-shadow:0 16px 30px -22px rgba(0,0,0,.4);display:flex;align-items:center;gap:18px;padding:0 22px;opacity:0}
+.chip .sw{width:40px;height:40px;border-radius:10px;flex:none}
+.chip b{font:800 52px/1 ID;letter-spacing:-1px;min-width:118px;white-space:nowrap}
+.chip span{font:700 27px/1.15 I;color:var(--ink)}
+.chip span small{display:block;font:600 21px/1.2 I;color:var(--muted);margin-top:3px}
+#post{position:absolute;left:140px;top:450px;width:800px;height:790px;border-radius:34px;background:#fff;box-shadow:0 30px 60px -34px rgba(0,0,0,.4);opacity:0;overflow:hidden}
+#post .av{position:absolute;left:30px;top:30px;width:84px;height:84px;border-radius:50%;background:#064E3B;color:#fff;font:800 34px/84px ID;text-align:center}
+#post .nm{position:absolute;left:134px;top:36px;font:700 38px/1 I}
+#post .tm{position:absolute;left:134px;top:84px;font:500 25px/1 I;color:var(--muted)}
+#post .tg{position:absolute;right:28px;top:34px;font:600 22px/1 I;color:#A8A29E;border:2px solid #EEE8E1;border-radius:8px;padding:6px 10px}
+#post .tx{position:absolute;left:30px;top:146px;width:740px;font:500 32px/1.3 I}
+#post .img{position:absolute;left:0;top:250px;width:800px;height:420px}
+#post .rx{position:absolute;left:30px;top:696px;display:flex;gap:40px;font:700 32px/1 I;color:#57534E;align-items:center}
+#post .rx i{font-style:normal;display:inline-flex;align-items:center;gap:10px}
+.ovc{position:absolute;left:90px;width:900px;border-radius:30px;background:#fff;box-shadow:0 26px 50px -30px rgba(0,0,0,.45);opacity:0;z-index:6}
+.ovc .big{position:absolute;left:40px;top:34px;font:800 96px/1 ID;letter-spacing:-2px;color:var(--ink)}
+.ovc .t{position:absolute;left:300px;top:44px;width:560px;font:700 36px/1.2 PF}
+.ovc .row{position:absolute;left:40px;display:flex;gap:26px}
+.mp{width:70px;height:82px;position:relative;color:#7C3AED}
+#gbox{position:absolute;left:640px;top:-64px;width:220px;height:160px;border-radius:22px;border:4px dashed #047857;background:#ECFDF5;font:800 36px/60px ID;color:#047857;text-align:center}
+.arrs{position:absolute;left:-6px;top:-34px;font:800 24px/1 ID;color:#047857;opacity:0;white-space:nowrap}
+.mv{position:absolute;top:0;z-index:2;width:70px;height:82px;color:#57534E}
+#prof{position:absolute;left:90px;top:440px;width:900px;height:900px;border-radius:34px;background:#fff;box-shadow:0 30px 60px -34px rgba(0,0,0,.4);opacity:0;overflow:hidden;z-index:6}
+#prof .mapb{position:absolute;left:0;top:0;width:900px;height:220px;background:#E7F0EA}
+#prof .av{position:absolute;left:36px;top:170px;width:100px;height:100px;border-radius:26px;background:#064E3B;color:#fff;font:800 40px/100px ID;text-align:center;border:6px solid #fff}
+#prof .nm{position:absolute;left:160px;top:236px;font:700 44px/1 PF}
+#prof .tg{position:absolute;right:30px;top:240px;font:600 22px/1 I;color:#A8A29E;border:2px solid #EEE8E1;border-radius:8px;padding:6px 10px}
+.prow{position:absolute;left:36px;width:828px;height:132px;border-radius:22px;background:#F7F5F1;display:flex;align-items:center;gap:24px;padding:0 26px}
+.prow .ic{width:64px;height:64px;border-radius:18px;background:#E7E5E4;display:flex;align-items:center;justify-content:center;flex:none}
+.prow b{display:block;font:700 38px/1.1 I}.prow small{display:block;font:500 26px/1.3 I;color:var(--muted);margin-top:6px}
+.prow .ok{margin-left:auto;width:58px;height:58px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center;opacity:0;flex:none}
+.prow .no{margin-left:auto;width:58px;height:58px;border-radius:50%;border:4px dashed #D6D3D1;flex:none}
+#phone{position:absolute;left:130px;top:430px;width:480px;height:930px;border-radius:60px;background:#1C1917;padding:18px;opacity:0;z-index:6;box-shadow:0 34px 60px -30px rgba(0,0,0,.6)}
+#phone .scr{position:absolute;left:18px;top:18px;width:444px;height:894px;border-radius:44px;background:#fff;overflow:hidden}
+#phone .url{position:absolute;left:24px;top:26px;width:396px;height:50px;border-radius:25px;background:#F1EDE7;font:600 22px/50px I;color:#78716C;text-align:center}
+#phone .logo{position:absolute;left:28px;top:104px;font:700 34px/1 PF}
+#ring{position:absolute;left:24px;top:160px;width:396px;height:96px;border-radius:24px;background:#047857;color:#fff;font:800 36px/96px I;text-align:center;transform-origin:50% 50%}
+#phone .hero{position:absolute;left:24px;top:282px;width:396px;font:700 34px/1.2 PF}
+.svc{position:absolute;left:24px;width:396px;height:92px;border-radius:20px;background:#F7F5F1;display:flex;align-items:center;padding:0 22px;font:700 30px/1 I;gap:14px}
+.svc i{margin-left:auto;font-style:normal;color:#047857;font:800 30px/1 ID}
+.pg{position:absolute;width:250px;height:170px;border-radius:20px;background:#fff;border:4px solid #047857;box-shadow:0 18px 30px -20px rgba(0,0,0,.4);opacity:0;z-index:7;padding:16px 18px}
+.pg u{display:block;text-decoration:none;font:600 16px/1.15 I;word-break:break-all;color:#78716C}
+.pg b{display:block;margin-top:14px;font:700 30px/1.1 PF}
+.pg i{display:block;margin-top:16px;height:12px;width:170px;border-radius:6px;background:#EEE8E1}
+#sign{position:absolute;left:0;top:0;width:1080px;height:1920px;opacity:0;z-index:6}
+.arw{position:absolute;left:70px;width:400px;height:120px;border-radius:20px;color:#fff;font:800 38px/120px I;padding-left:30px;opacity:0}
+.arw:after{content:'';position:absolute;right:-50px;top:0;border-left:50px solid currentColor;border-top:60px solid transparent;border-bottom:60px solid transparent}
+#site{position:absolute;left:600px;top:700px;width:420px;height:360px;border-radius:30px;background:#fff;box-shadow:0 30px 60px -30px rgba(0,0,0,.45);opacity:0;overflow:hidden}
+#site .bar{height:56px;background:#F1EDE7;display:flex;align-items:center;gap:8px;padding:0 18px}
+#site .bar i{width:14px;height:14px;border-radius:50%;background:#D6D3D1}
+#site .bar span{margin-left:10px;font:600 22px/1 I;color:#78716C}
+#site .h{position:absolute;left:28px;top:84px;font:700 40px/1.1 PF}
+#site .r{position:absolute;left:28px;top:170px;width:364px;height:76px;border-radius:18px;background:#047857;color:#fff;font:800 30px/76px I;text-align:center}
+#site .f{position:absolute;left:28px;top:276px;font:600 21px/1 I;color:#A8A29E}
+#lines{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#heart{position:absolute;left:0;top:0;width:60px;height:60px;opacity:0;z-index:7}
+#sumc{position:absolute;left:150px;top:1222px;width:780px;height:200px;border-radius:28px;background:#064E3B;color:#fff;opacity:0;z-index:7;display:flex;align-items:center;gap:26px;padding:0 36px}
+#sumc .ck{width:84px;height:84px;border-radius:50%;background:#34D399;display:flex;align-items:center;justify-content:center;flex:none}
+#sumc b{font:700 42px/1.15 PF}#sumc small{display:block;margin-top:10px;font:600 24px/1.2 I;color:#A7F3D0}
+#ctaCard{position:absolute;left:90px;top:430px;width:900px;height:700px;border-radius:34px;background:#fff;box-shadow:0 30px 60px -34px rgba(0,0,0,.35);opacity:0;z-index:8}
+#ctaCard .hd{height:110px;display:flex;align-items:center;gap:16px;padding:0 36px;font:700 40px/1 PF;border-bottom:3px solid #F1ECE5}
+.crow{position:absolute;left:36px;width:828px;height:150px;border-radius:22px;background:#F7F5F1;display:flex;align-items:center;gap:24px;padding:0 26px;opacity:0}
+.crow .n{width:64px;height:64px;border-radius:50%;background:var(--dark);color:#fff;font:800 32px/1 ID;display:flex;align-items:center;justify-content:center;flex:none}
+.crow b{display:block;font:700 40px/1.1 I}.crow small{display:block;font:500 28px/1.3 I;color:var(--muted);margin-top:8px}
+.crow .ok{margin-left:auto;width:60px;height:60px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center;opacity:0;flex:none}
+.comment8{position:absolute;left:90px;top:1200px;width:900px;height:120px;border-radius:60px;background:#fff;border:3px solid #DDD5CB;display:flex;align-items:center;padding:0 16px 0 36px;font:700 48px/1 I;gap:4px;opacity:0;box-shadow:0 20px 40px -26px rgba(0,0,0,.3);z-index:8}
+/* caption */
+#cap{position:absolute;left:30px;width:1020px;top:1500px;text-align:center;font:800 80px/1.12 ID;letter-spacing:-1px}
+#cap em{font-style:normal;color:var(--red)}
+#cap.g em{color:var(--green)}
+</style></head>
+<body>
+<div id="world">
+<div id="src">Kilde: <b>BrightLocal 2026</b> · 1.227 forbrugere i <b>USA</b> · hver figur = 1 %</div>
+<div id="grid"><div class="pc" id="c0" style="left:0px;top:0px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c1" style="left:78px;top:0px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c2" style="left:156px;top:0px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c3" style="left:234px;top:0px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c4" style="left:312px;top:0px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c5" style="left:390px;top:0px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c6" style="left:468px;top:0px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c7" style="left:546px;top:0px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c8" style="left:624px;top:0px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c9" style="left:702px;top:0px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c10" style="left:0px;top:78px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c11" style="left:78px;top:78px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c12" style="left:156px;top:78px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c13" style="left:234px;top:78px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c14" style="left:312px;top:78px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c15" style="left:390px;top:78px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c16" style="left:468px;top:78px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c17" style="left:546px;top:78px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c18" style="left:624px;top:78px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c19" style="left:702px;top:78px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c20" style="left:0px;top:156px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c21" style="left:78px;top:156px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c22" style="left:156px;top:156px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c23" style="left:234px;top:156px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c24" style="left:312px;top:156px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c25" style="left:390px;top:156px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c26" style="left:468px;top:156px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c27" style="left:546px;top:156px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c28" style="left:624px;top:156px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c29" style="left:702px;top:156px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c30" style="left:0px;top:234px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c31" style="left:78px;top:234px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c32" style="left:156px;top:234px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c33" style="left:234px;top:234px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c34" style="left:312px;top:234px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c35" style="left:390px;top:234px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c36" style="left:468px;top:234px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c37" style="left:546px;top:234px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c38" style="left:624px;top:234px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c39" style="left:702px;top:234px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c40" style="left:0px;top:312px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c41" style="left:78px;top:312px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c42" style="left:156px;top:312px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c43" style="left:234px;top:312px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c44" style="left:312px;top:312px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c45" style="left:390px;top:312px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c46" style="left:468px;top:312px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c47" style="left:546px;top:312px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c48" style="left:624px;top:312px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c49" style="left:702px;top:312px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c50" style="left:0px;top:390px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c51" style="left:78px;top:390px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c52" style="left:156px;top:390px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c53" style="left:234px;top:390px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c54" style="left:312px;top:390px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c55" style="left:390px;top:390px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c56" style="left:468px;top:390px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c57" style="left:546px;top:390px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c58" style="left:624px;top:390px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c59" style="left:702px;top:390px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c60" style="left:0px;top:468px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c61" style="left:78px;top:468px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c62" style="left:156px;top:468px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c63" style="left:234px;top:468px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c64" style="left:312px;top:468px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c65" style="left:390px;top:468px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c66" style="left:468px;top:468px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c67" style="left:546px;top:468px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c68" style="left:624px;top:468px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c69" style="left:702px;top:468px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c70" style="left:0px;top:546px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c71" style="left:78px;top:546px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c72" style="left:156px;top:546px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c73" style="left:234px;top:546px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c74" style="left:312px;top:546px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c75" style="left:390px;top:546px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c76" style="left:468px;top:546px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c77" style="left:546px;top:546px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c78" style="left:624px;top:546px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c79" style="left:702px;top:546px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c80" style="left:0px;top:624px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c81" style="left:78px;top:624px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c82" style="left:156px;top:624px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c83" style="left:234px;top:624px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c84" style="left:312px;top:624px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c85" style="left:390px;top:624px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c86" style="left:468px;top:624px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c87" style="left:546px;top:624px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c88" style="left:624px;top:624px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c89" style="left:702px;top:624px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c90" style="left:0px;top:702px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c91" style="left:78px;top:702px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c92" style="left:156px;top:702px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c93" style="left:234px;top:702px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c94" style="left:312px;top:702px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c95" style="left:390px;top:702px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c96" style="left:468px;top:702px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c97" style="left:546px;top:702px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c98" style="left:624px;top:702px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="pc" id="c99" style="left:702px;top:702px"><svg width="54" height="66" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div></div>
+<div class="chip" id="ch0" style="left:80px;top:1232px"><div class="sw" style="background:#047857"></div><b id="chN0" style="color:#047857">0</b><span>Google-søgning</span></div><div class="chip" id="ch1" style="left:550px;top:1232px"><div class="sw" style="background:#34D399"></div><b id="chN1" style="color:#34D399">0</b><span>Google Maps</span></div><div class="chip" id="ch2" style="left:80px;top:1342px"><div class="sw" style="background:#7C3AED"></div><b id="chN2" style="color:#7C3AED">0</b><span>Sociale medier</span></div><div class="chip" id="ch3" style="left:550px;top:1342px"><div class="sw" style="background:#57534E"></div><b id="chN3" style="color:#57534E">0</b><span>Andre steder<small>fx AI, andre kort</small></span></div>
+<div id="post"><div class="av">HB</div><div class="nm">Hansen Byg</div><div class="tm">I går · Roskilde</div><div class="tg">Fiktivt eksempel</div>
+<div class="tx">Nyt badeværelse færdigt i dag. Tak for et godt samarbejde!</div><svg class="img" width="800" height="420" viewBox="0 0 800 420"><rect width="800" height="420" fill="#E0F2F1"/><rect x="2" y="2" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="2" y="72" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="2" y="142" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="2" y="212" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="2" y="282" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="2" y="352" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="82" y="2" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="82" y="72" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="82" y="142" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="82" y="212" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="82" y="282" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="82" y="352" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="162" y="2" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="162" y="72" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="162" y="142" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="162" y="212" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="162" y="282" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="162" y="352" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="242" y="2" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="242" y="72" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="242" y="142" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="242" y="212" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="242" y="282" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="242" y="352" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="322" y="2" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="322" y="72" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="322" y="142" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="322" y="212" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="322" y="282" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="322" y="352" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="402" y="2" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="402" y="72" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="402" y="142" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="402" y="212" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="402" y="282" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="402" y="352" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="482" y="2" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="482" y="72" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="482" y="142" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="482" y="212" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="482" y="282" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="482" y="352" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="562" y="2" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="562" y="72" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="562" y="142" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="562" y="212" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="562" y="282" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="562" y="352" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="642" y="2" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="642" y="72" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="642" y="142" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="642" y="212" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="642" y="282" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="642" y="352" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="722" y="2" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="722" y="72" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="722" y="142" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="722" y="212" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="722" y="282" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="722" y="352" width="76" height="66" fill="#F0FDFA" stroke="#CCE7E4" stroke-width="2"/><rect x="90" y="250" width="380" height="120" rx="40" fill="#fff" stroke="#94A3B8" stroke-width="6"/><rect x="560" y="120" width="140" height="190" rx="14" fill="#fff" stroke="#94A3B8" stroke-width="6"/><path d="M600 160h60" stroke="#CBD5E1" stroke-width="8" stroke-linecap="round"/><rect x="0" y="370" width="800" height="50" fill="#A8A29E"/><path d="M170 250v-90a40 40 0 0180 0" fill="none" stroke="#64748B" stroke-width="10" stroke-linecap="round"/></svg>
+<div class="rx"><i><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#57534E" stroke-width="2.4" stroke-linejoin="round"><path d="M7 10v11H3V10zM7 10l4-7c1.7 0 2.6 1.2 2.3 2.8L12.6 9H19a2 2 0 012 2.3l-1.3 7.5A2 2 0 0117.7 21H7"/></svg><span id="likes">0</span></i><i><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#57534E" stroke-width="2.4" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg><span>3</span></i></div></div>
+<div id="heart"><svg width="60" height="60" viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 018-2.8A4.5 4.5 0 0120 10c0 5.8-8 11-8 11z" fill="#C8321E"/></svg></div>
+<div class="ovc" id="m1" style="top:450px;height:330px"><div class="big">3 af 4</div><div class="t">brugte mere end ét sted, før de valgte</div>
+<div class="row" style="top:190px"><div class="mp" id="m1p0" style="color:#047857"><svg width="70" height="82" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg><div class="arrs" id="m1a0">+1 sted</div></div><div class="mp" id="m1p1" style="color:#047857"><svg width="70" height="82" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg><div class="arrs" id="m1a1">+1 sted</div></div><div class="mp" id="m1p2" style="color:#047857"><svg width="70" height="82" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg><div class="arrs" id="m1a2">+1 sted</div></div><div class="mp" id="m1p3" style="color:#A8A29E"><svg width="70" height="82" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg><div class="arrs" id="m1a3">+1 sted</div></div></div></div>
+<div class="ovc" id="m2" style="top:820px;height:360px"><div class="big">2 af 5</div><div class="t">af dem, der startede et andet sted, gik videre til Google</div>
+<div class="row" style="top:200px;width:820px;height:100px"><div class="mv" id="m2p0" style="left:0px;color:#7C3AED"><svg width="70" height="82" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="mv" id="m2p1" style="left:96px;color:#57534E"><svg width="70" height="82" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="mv" id="m2p2" style="left:192px;color:#7C3AED"><svg width="70" height="82" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="mv" id="m2p3" style="left:288px;color:#57534E"><svg width="70" height="82" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div class="mv" id="m2p4" style="left:384px;color:#7C3AED"><svg width="70" height="82" viewBox="0 0 32 40"><circle cx="16" cy="9" r="7.5" fill="currentColor"/><path d="M2 39c0-10 6-17 14-17s14 7 14 17z" fill="currentColor"/></svg></div><div id="gbox">Google</div></div><div style="position:absolute;left:300px;top:150px;font:600 22px/1 I;color:var(--muted)">ca. to ud af fem · BrightLocal 2026, USA</div></div>
+<div id="prof"><div class="mapb"><svg width="900" height="220"><path d="M0 150C200 120 300 190 480 140S760 60 900 90" stroke="#fff" stroke-width="16" fill="none"/><path d="M300 0v220M650 0v220" stroke="#fff" stroke-width="10"/></svg></div>
+<div class="av">HB</div><div class="nm">Hansen Byg</div><div class="tg">Fiktivt eksempel</div>
+<div class="prow" id="pr0" style="top:320px"><div class="ic"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#57534E" stroke-width="2.4" stroke-linejoin="round"><path d="M3 12l9-9h8v8l-9 9z"/><circle cx="16" cy="8" r="1.6" fill="#57534E"/></svg></div><div><b>Kategori</b><small>Tømrer</small></div><div class="no" id="pn0"></div><div class="ok" id="pk0" style="position:absolute;right:26px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div></div><div class="prow" id="pr1" style="top:466px"><div class="ic"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#57534E" stroke-width="2.4" stroke-linecap="round"><path d="M8 6h12M8 12h12M8 18h12"/><circle cx="4" cy="6" r="1" fill="#57534E"/><circle cx="4" cy="12" r="1" fill="#57534E"/><circle cx="4" cy="18" r="1" fill="#57534E"/></svg></div><div><b>Ydelser</b><small>Køkken, badeværelse, gulve …</small></div><div class="no" id="pn1"></div><div class="ok" id="pk1" style="position:absolute;right:26px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div></div><div class="prow" id="pr2" style="top:612px"><div class="ic"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#57534E" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><b>Åbningstider</b><small>Man–fre 7–16</small></div><div class="no" id="pn2"></div><div class="ok" id="pk2" style="position:absolute;right:26px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div></div><div class="prow" id="pr3" style="top:758px"><div class="ic"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#57534E" stroke-width="2.4" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 16l5-5 4 4 3-3 6 6"/><circle cx="16" cy="9" r="1.6" fill="#57534E"/></svg></div><div><b>Billeder</b><small>Rigtige billeder af jeres arbejde</small></div><div class="no" id="pn3"></div><div class="ok" id="pk3" style="position:absolute;right:26px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div></div></div>
+<div id="phone"><div class="scr"><div class="url">hansenbyg.dk</div><div class="logo">Hansen Byg</div><div id="ring">Ring til os</div>
+<div class="hero">Tømrer i Roskilde og omegn</div><div class="svc" id="sv0" style="top:400px">Køkken<i>→</i></div><div class="svc" id="sv1" style="top:508px">Badeværelse<i>→</i></div><div class="svc" id="sv2" style="top:616px">Gulve<i>→</i></div><div class="svc" id="sv3" style="top:724px">Tag og vinduer<i>→</i></div>
+<div style="position:absolute;left:24px;top:850px;font:600 20px/1 I;color:#A8A29E">Fiktivt eksempel</div></div></div>
+<div class="pg" id="pg0" style="left:650px;top:470px"><u>hansenbyg.dk/koekken</u><b>Køkken</b><i></i><i style="width:120px"></i></div><div class="pg" id="pg1" style="left:650px;top:660px"><u>hansenbyg.dk/badevaerelse</u><b>Badeværelse</b><i></i><i style="width:120px"></i></div><div class="pg" id="pg2" style="left:650px;top:850px"><u>hansenbyg.dk/gulve</u><b>Gulve</b><i></i><i style="width:120px"></i></div><div class="pg" id="pg3" style="left:650px;top:1040px"><u>hansenbyg.dk/tag-vinduer</u><b>Tag og vinduer</b><i></i><i style="width:120px"></i></div>
+<div id="sign"><svg id="lines" width="1080" height="1920"></svg>
+<div class="arw" id="ar0" style="top:560px;background:#047857;color:#047857"><span style="color:#fff">Google-søgning</span></div><div class="arw" id="ar1" style="top:760px;background:#059669;color:#059669"><span style="color:#fff">Google Maps</span></div><div class="arw" id="ar2" style="top:960px;background:#7C3AED;color:#7C3AED"><span style="color:#fff">Facebook</span></div>
+<div id="site"><div class="bar"><i></i><i></i><i></i><span>hansenbyg.dk</span></div><div class="h">Hansen Byg</div><div class="r">Ring til os</div><div class="f">Fiktivt eksempel</div></div></div>
+<div id="sumc"><div class="ck"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><div><b>Vær der, hvor kunden starter</b><small>Google-profil · hjemmeside · Facebook, der linker</small></div></div>
+<div id="ctaCard"><div class="hd"><div style="width:54px;height:54px;border-radius:50%;border:3px solid #E7E2DA;display:flex;align-items:center;justify-content:center;font:800 30px/1 ID;color:#1D4ED8">G</div>Gratis tjek</div>
+<div class="crow" id="cr0" style="top:140px"><div class="n">1</div><div><b>Google-profil</b><small>Kategori, åbningstider, billeder</small></div><div class="ok" id="ck0"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div></div>
+<div class="crow" id="cr1" style="top:320px"><div class="n">2</div><div><b>Hjemmeside</b><small>Telefon øverst, mobil</small></div><div class="ok" id="ck1"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div></div>
+<div class="crow" id="cr2" style="top:500px"><div class="n">3</div><div><b>Facebook</b><small>Linker den til din side?</small></div><div class="ok" id="ck2"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div></div></div>
+<div class="comment8" id="fComment"><span id="fTxt"></span><span class="caret" id="fCaret" style="height:52px"></span><div class="send" id="fSend"></div></div>
+</div>
+<div class="brand">Copenhagen Web Studio</div><div class="handle">@copenhagenwebstudio</div><div id="prog"></div>
+<div id="end"><div class="e w">Copenhagen Web Studio</div><div class="e h">Vær der, hvor kunden <em>starter.</em></div><div class="e s">Vi kigger gratis på din hjemmeside og Google-profil og sender dig 3 konkrete forbedringer.</div><div class="e p">Skriv »TJEK« i en kommentar →</div><div class="e u">copenhagenwebstudio.dk</div></div>
+<div id="hdrA" class="hdr"></div><div id="hdrB" class="hdr"></div>
+<svg id="wires"></svg>
+<div id="labels"></div><div id="tags"></div>
+<div id="cap"></div>
+
+<script>
+/* ================= engine ================= */
+const T = window.TIMING;
+const $ = id => document.getElementById(id);
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const seg=(t,a,b)=>clamp((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3);
+const eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const back=x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const lerp=(a,b,p)=>a+(b-a)*p;
+const norm=s=>s.toLowerCase().replace(/[.,?!:…»«"]/g,'').trim();
+const SEG={}; T.segments.forEach(s=>SEG[s.key]=s);
+const S=k=>SEG[k].s, E=k=>SEG[k].e;
+/* time of a spoken word: W('f1_fix','by') exact match, W('f2_bad','~page') substring; .e for word end */
+function Wd(k,w,nth=0){const sub=w.startsWith('~'),q=sub?w.slice(1):w;const m=T.words.filter(x=>x.seg===k&&(sub?norm(x.d).includes(q):norm(x.d)===q));if(!m[nth])throw new Error(`word ${w} not in ${k}`);return m[nth]}
+const W=(k,w,n)=>Wd(k,w,n).s, WE=(k,w,n)=>Wd(k,w,n).e;
+const typed=(s,p)=>s.slice(0,Math.round(s.length*clamp(p)));
+const ICON={x:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+ v:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+ V:'<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+ V26:'<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+ bubble:'<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>',
+ arrow:'<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>'};
+
+/* header: one per segment, plus extra timed headers */
+const HEADS=T.segments.map(s=>({t:s.s,h:s.header}));
+function addHeader(t,h){HEADS.push({t,h});HEADS.sort((a,b)=>a.t-b.t)}
+let hk=null;
+function header(t){
+  let i=0; for(let j=0;j<HEADS.length;j++) if(t>=HEADS[j].t-0.35) i=j;
+  const cur=HEADS[i], prev=HEADS[i-1];
+  const html=h=>`<span class="badge ${h[0]}">${h[1]==='✓'?ICON.V:(ICON[h[1]]||h[1])}</span><span>${h[2]}</span>`;
+  const A=$('hdrA'),B=$('hdrB');
+  if(hk!==i){A.innerHTML=html(cur.h);A.className='hdr '+cur.h[0];B.innerHTML=prev?html(prev.h):'';B.className='hdr '+(prev?prev.h[0]:'');hk=i}
+  const t0=i===0?0:cur.t-0.35, p=eo(seg(t,t0,t0+.4));
+  const same=prev&&prev.h.join()===cur.h.join();
+  A.style.opacity=same?1:p; A.style.transform=`translateY(${same?0:(1-p)*24}px)`;
+  B.style.opacity=prev&&!same?1-seg(t,t0,t0+.25):0; B.style.transform=`translateY(${-p*24}px)`;
+}
+/* captions: chunk words */
+const CH=[];(()=>{let cur=null;T.words.forEach((w,i)=>{const prev=T.words[i-1];
+  const brk=!cur||cur.w.length>=3||(prev&&/[.,?!:…]$/.test(prev.d))||prev.seg!==w.seg||(cur.w.map(x=>x.d).join(' ').length+w.d.length>16);
+  if(brk){cur={s:w.s,seg:w.seg,w:[]};CH.push(cur)} cur.w.push(w)});
+  CH.forEach((c,i)=>{const last=c.w[c.w.length-1];const nx=CH[i+1];c.e=nx?Math.min(nx.s,last.e+1.1):last.e+1.4;
+   c.html=c.w.map(w=>{let d=w.d.replace(/[.,…]+$/,'').replace(/ …$/,'').replace(/[.,]$/,'');const x=w.emph?`<em>${d}</em>`:d;return `<span class="kw" data-s="${w.s}">${x}</span>`}).join(' ');
+   c.g=SEG[c.seg].header[0]==='green'})})();
+function caption(t){
+  const c=CH.find(c=>t>=c.s-0.04&&t<c.e), el=$('cap');
+  if(!c){el.style.opacity=0;return}
+  if(el.dataset.k!=c.s){el.innerHTML=c.html;el.dataset.k=c.s;el.className=c.g?'g':''}
+  const p=seg(t,c.s-0.04,c.s+.1); el.style.opacity=1; el.style.transform=`scale(${lerp(.9,1,back(p))})`;
+  el.querySelectorAll('.kw').forEach(k=>{const ks=+k.dataset.s;k.style.opacity=t>=ks-0.06?1:0.32});
+}
+/* scenes */
+function scene(id,a,b){const el=$(id),pin=eo(seg(t_,a-.55,a-.05)),pout=eio(seg(t_,b-.6,b-.15));
+  el.style.opacity=pin*(1-pout); el.style.transform=`translateY(${(1-pin)*30-pout*20}px) scale(${lerp(.97,1,pin)})`; return pin>0&&pout<1}
+function pop(el,a,b=1e9,dy=0){const pin=seg(t_,a,a+.3),pout=seg(t_,b,b+.2);el.style.opacity=clamp(pin*2)*(1-pout);
+  el.style.transform=`translateY(${(1-eo(pin))*dy}px) scale(${lerp(.75,1,back(pin))})`;return pin}
+/* labels with wires */
+const LBL={};
+function label(id,kind,text){const d=document.createElement('div');d.className='lbl '+kind;d.innerHTML=`<span class="ic">${kind==='red'?ICON.x:ICON.v}</span><span class="tx">${text}</span>`;$('labels').appendChild(d);LBL[id]=d}
+let WIRES='';
+function showLabel(id,x,y,a,b,target){const d=LBL[id];d.style.left=x+'px';d.style.top=y+'px';pop(d,a,b,-10);const op=+d.style.opacity;
+  if(target&&op>0.01){const r=d.getBoundingClientRect(),p=target();const c=d.classList.contains('red')?'#C8321E':'#047857';
+   const fx=p.x<r.left?r.left:(p.x>r.right?r.right:r.left+r.width/2),fy=p.y<r.top?r.top:(p.y>r.bottom?r.bottom:r.top+r.height/2);
+   WIRES+=`<g opacity="${op}"><line x1="${fx}" y1="${fy}" x2="${p.x}" y2="${p.y}" stroke="${c}" stroke-width="3"/><circle cx="${p.x}" cy="${p.y}" r="8" fill="#fff" stroke="${c}" stroke-width="3"/></g>`}}
+const rightOf=(el,dx=16)=>()=>{const r=$(el).getBoundingClientRect();return{x:r.right+dx,y:r.top+r.height/2}};
+const below=(el,fx=.3,dy=10)=>()=>{const r=$(el).getBoundingClientRect();return{x:r.left+r.width*fx,y:r.bottom+dy}};
+const above=(el,fx=.5,dy=10)=>()=>{const r=$(el).getBoundingClientRect();return{x:r.left+r.width*fx,y:r.top-dy}};
+const leftOf=(el,dx=16)=>()=>{const r=$(el).getBoundingClientRect();return{x:r.left-dx,y:r.top+r.height/2}};
+let TAGS='';
+let t_=0;
+
+/* ================= scene content ================= */
+label('notHere','red','De fleste starter ikke her'); label('gAll','green','Google i alt: 61 af 100');
+label('here','red','Her starter de fleste'); label('you','red','Her er du');
+label('ringL','green','Øverst, ét tryk'); label('own','green','Én side pr. ydelse');
+addHeader(W('cta','skriv')-0.1,['red','bubble','Skriv »TJEK« i en kommentar']);
+window.DURATION=T.duration+2.2; const END_AT=T.duration-0.5;
+const COL={"g": "#047857", "m": "#34D399", "s": "#7C3AED", "o": "#57534E", "idle": "#D6D3D1"};
+const ARY=[560, 760, 960];
+const ORD=i=>i<52?'g':i<61?'m':i<70?'s':'o';
+const fade=(t,a,b,o=.4)=>eo(seg(t,a,a+o))*(1-eio(seg(t,b-o,b)));
+const mix=(a,b,p)=>{const h=x=>[1,3,5].map(k=>parseInt(x.slice(k,k+2),16));const A=h(a),B=h(b);return 'rgb('+A.map((v,i)=>Math.round(lerp(v,B[i],clamp(p)))).join(',')+')'};
+window.render=function(t){
+  t_=t; WIRES=''; TAGS=''; Object.values(LBL).forEach(d=>d.style.opacity=0);
+  header(t); caption(t);
+  const h=S('hook'),st=S('study'),go=S('google'),so=S('social'),to=S('total'),mu=S('multi'),wr=S('wrong'),tu=S('turn'),f1=S('f1'),f2=S('f2'),f3=S('f3'),sm=S('sum'),c=S('cta');
+  /* hook: fictional social post */
+  const po=fade(t,0,st+.2,.45); $('post').style.opacity=po; $('post').style.transform=`translateY(${(1-po)*40}px) scale(${lerp(1,.9,seg(t,W('hook','helt')-.2,st+.2))}) rotate(${-3*seg(t,W('hook','helt')-.2,st+.2)}deg)`;
+  $('likes').textContent=Math.round(24*eo(seg(t,.3,W('hook','men'))));
+  const hp=seg(t,.4,1.4); $('heart').style.opacity=Math.sin(hp*Math.PI); $('heart').style.left='560px'; $('heart').style.top=(800-hp*220)+'px';
+  showLabel('notHere',250,1290,W('hook','andet')-.1,st,()=>{const r=$('post').getBoundingClientRect();return{x:r.left+r.width/2,y:r.bottom-20}});
+  /* grid: appears in study, fills by start channel */
+  const gIn=t<sm-.6?1:1, gHide=Math.max(fade(t,mu-.2,wr+.1,.4)*.82,fade(t,f1-.3,sm+.1,.45));
+  const FILL={g:[W('google','halvdelen')-.3,1.5],m:[W('google','maps')-.2,.6],s:[W('social','ni')-.2,.6],o:[W('social','resten')-.1,1.1]};
+  const IDX={g:0,m:52,s:61,o:70}, NUM={g:52,m:9,s:9,o:30};
+  for(let i=0;i<100;i++){const el=$('c'+i),k=ORD(i),[a,d]=FILL[k],n=NUM[k],j=i-IDX[k];
+    const ap=eo(seg(t,st-.2+i*.012,st+.2+i*.012));
+    const fp=seg(t,a+d*j/n,a+d*j/n+.25);
+    el.style.color=mix(COL.idle,COL[k],fp);
+    let op=ap*(1-gHide);
+    let sc=lerp(.4,1,back(clamp(ap)))*(1+.18*Math.sin(clamp(fp)*Math.PI));
+    if(i<61) sc*=1+.12*Math.sin(clamp(seg(t,W('total','seks')-.1+(i%10)*.02,W('total','seks')+.5+(i%10)*.02))*Math.PI);
+    /* wrong: only social lit */
+    const wd=fade(t,wr-.1,tu+.1,.4); if(k!=='s') op*=1-.7*wd; else sc*=1+.1*wd;
+    el.style.opacity=op; el.style.transform=`scale(${sc}) translateY(${Math.sin(t*2+i)*1.2}px)`}
+  $('src').style.opacity=fade(t,st,to,.4);
+  const NN=[52,9,9,30],KK=['g','m','s','o'];
+  for(let i=0;i<4;i++){const [a,d]=FILL[KK[i]],el=$('ch'+i),p=fade(t,a-.3,mu+.1,.4)+(i===2?fade(t,wr-.1,tu+.1,.4):0)*(t>mu?1:0);
+    el.style.opacity=clamp(p); el.style.transform=`translateY(${(1-eo(clamp(p)))*20}px)`;
+    $('chN'+i).textContent=Math.round(NN[i]*eo(seg(t,a,a+d)))+' %'}
+  showLabel('gAll',300,372,W('total','seks')-.1,mu-.1,()=>{const r=$('c45').getBoundingClientRect();return{x:r.left+r.width/2,y:r.top+10}});
+  /* multi cards */
+  const m1=fade(t,mu-.1,wr-.05,.4); $('m1').style.opacity=m1; $('m1').style.transform=`translateY(${(1-m1)*30}px)`;
+  for(let k=0;k<3;k++){const p=seg(t,W('multi','ét')-.2+k*.15,W('multi','ét')+.2+k*.15);$('m1a'+k).style.opacity=clamp(p*2)*m1;$('m1a'+k).style.transform=`translateY(${(1-eo(p))*10}px)`}
+  const m2=fade(t,W('multi','af')-.3,wr-.05,.4); $('m2').style.opacity=m2; $('m2').style.transform=`translateY(${(1-m2)*30}px)`;
+  [0,1].forEach(k=>{const p=eio(seg(t,W('multi','videre')-.2+k*.25,W('multi','videre')+.7+k*.25)),el=$('m2p'+k);
+    el.style.left=lerp(k*96,660+k*90,p)+'px'; el.style.top=(-Math.sin(p*Math.PI)*40)+'px'; el.style.color=p>.95?'#047857':(k%2===0?'#7C3AED':'#57534E')});
+  /* wrong labels */
+  showLabel('here',330,372,W('wrong','ikke')-.15,tu-.1,()=>{const r=$('c24').getBoundingClientRect();return{x:r.left+r.width/2,y:r.top+10}});
+  showLabel('you',600,1250,W('wrong','facebook-side')-.1,tu-.1,()=>{const r=$('c65').getBoundingClientRect();return{x:r.left+r.width/2,y:r.bottom-6}});
+  /* f1: profile */
+  const pf=fade(t,f1-.2,f2-.05,.45); $('prof').style.opacity=pf; $('prof').style.transform=`translateY(${(1-pf)*40}px)`;
+  const PW=[W('f1','kategori'),W('f1','ydelser'),W('f1','åbningstider'),W('f1','billeder')];
+  PW.forEach((w,i)=>{pop($('pk'+i),w-.1);$('pn'+i).style.opacity=t<w?1:0; $('pr'+i).style.background=t>w?'#ECFDF5':'#F7F5F1'});
+  /* turn: preview of the three tools */
+  /* f2: phone */
+  const ph=fade(t,f2-.2,f3-.05,.45); $('phone').style.opacity=ph; $('phone').style.transform=`translateY(${(1-ph)*40}px)`;
+  $('ring').style.transform=`scale(${1+.1*Math.sin(clamp(seg(t,W('f2','øverst')-.2,W('f2','øverst')+.5))*Math.PI)})`;
+  showLabel('ringL',640,620,W('f2','telefonnummeret')-.1,W('f2','ydelse')-.6,()=>{const r=$('ring').getBoundingClientRect();return{x:r.right-6,y:r.top+r.height/2}});
+  for(let k=0;k<4;k++){const p=fade(t,W('f2','egen')-.3+k*.15,f3-.05,.35),el=$('pg'+k),sv=$('sv'+k).getBoundingClientRect();
+    el.style.opacity=p*ph; el.style.transform=`translate(${(1-eo(p))*(sv.left-[[650, 470], [650, 660], [650, 850], [650, 1040]][k][0])}px,${(1-eo(p))*(sv.top-[[650, 470], [650, 660], [650, 850], [650, 1040]][k][1])}px) scale(${lerp(.5,1,eo(p))})`}
+  showLabel('own',650,1240,W('f2','side')+.1,f3-.1,null);
+  /* f3: signpost */
+  const sg=fade(t,f3-.2,sm-.05,.45); $('sign').style.opacity=sg;
+  const AW=[f3+.1,f3+.4,W('f3','facebook')];
+  let L='';
+  for(let k=0;k<3;k++){const p=eo(seg(t,AW[k]-.2,AW[k]+.2)),el=$('ar'+k);el.style.opacity=p;el.style.transform=`translateX(${(1-p)*-60}px)`;
+    const lp=eio(seg(t,W('f3','link')-.2+k*.15,W('f3','veje')+.2+k*.15)), y0=ARY[k]+60, x0=520, x1=600, y1=880;
+    if(lp>0) L+=`<path d="M${x0} ${y0} C ${x0+50} ${y0}, ${x1-60} ${y1}, ${lerp(x0,x1,lp)} ${lerp(y0,y1,lp)}" stroke="#047857" stroke-width="8" fill="none" stroke-linecap="round" stroke-dasharray="4 16"/>`}
+  $('lines').innerHTML=L;
+  const si=eo(seg(t,W('f3','link')-.3,W('f3','link')+.2)); $('site').style.opacity=si; $('site').style.transform=`scale(${lerp(.8,1,back(clamp(si)))*(1+.05*Math.sin(clamp(seg(t,W('f3','sted'),W('f3','sted')+.5))*Math.PI))})`;
+  /* sum */
+  const su=fade(t,W('sum','klart')-.2,c-.05,.4); $('sumc').style.opacity=su; $('sumc').style.transform=`translateY(${(1-su)*30}px)`;
+  if(t>f1){const back2=eo(seg(t,sm-.1,sm+.6))*(1-eio(seg(t,c-.45,c-.05)));for(let i=0;i<100;i++){const el=$('c'+i);el.style.opacity=back2*(t>W('sum','klart')-.2?1:.55);el.style.color=COL[ORD(i)]}
+    for(let i=0;i<4;i++){$('ch'+i).style.opacity=0}
+    $('src').style.opacity=back2*(1-su)}
+  /* cta */
+  const cc=eo(seg(t,c-.2,c+.3)); $('ctaCard').style.opacity=cc; $('ctaCard').style.transform=`translateY(${(1-cc)*40}px)`;
+  [0,1,2].forEach(i=>{const el=$('cr'+i),p=eo(seg(t,c+.3+i*.25,c+.65+i*.25));el.style.opacity=p;el.style.transform=`translateY(${(1-p)*24}px)`;pop($('ck'+i),W('cta','tre')+i*.25)});
+  const ks=W('cta','skriv'),tj=WE('cta','tjek');
+  const cm=$('fComment'),cp3=eo(seg(t,ks-.3,ks)); cm.style.opacity=cp3; cm.style.transform=`translateY(${(1-cp3)*30}px)`;
+  $('fTxt').textContent=typed('TJEK',seg(t,ks+.1,tj)); $('fCaret').style.opacity=t<tj+.3&&Math.floor(t*3)%2===0?1:0;
+  const sent2=t>tj+.35; $('fSend').style.background=sent2?'var(--green)':'var(--red)'; $('fSend').innerHTML=sent2?ICON.V:ICON.arrow;
+  $('wires').innerHTML=WIRES; $('tags').innerHTML=TAGS;
+  $('prog').style.width=(1080*clamp(t/END_AT))+'px';
+  const en=eo(seg(t,END_AT,END_AT+.5)); $('end').style.opacity=en;
+  [...document.querySelectorAll('#end .e')].forEach((el,i)=>{const p=eo(seg(t,END_AT+.2+i*.15,END_AT+.6+i*.15));el.style.opacity=p;el.style.transform=`translateY(${(1-p)*30}px)`});
+};
+render(0);
+</script>
+</body></html>

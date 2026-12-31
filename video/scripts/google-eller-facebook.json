@@ -1,0 +1,85 @@
+{
+  "title": "Du tror, kunderne finder dig på Facebook. De fleste starter på Google",
+  "scene": "google-eller-facebook",
+  "_syntax": "*ord* = fremhævet i underteksten. [VIST|udtalt] = vises som VIST, læses op som udtalt. pause_after = sekunders pause efter segmentet.",
+  "_pitch": "Hook: du lægger alt på Facebook, men når nogen skal bruge en lokal virksomhed, starter de fleste et andet sted. Bevis: BrightLocal, 'Where are your customers really searching?' (2026), 1.227 forbrugere i USA, der havde søgt efter en lokal virksomhed de sidste tre måneder: 52 % startede deres seneste søgning på Google-søgning, 9 % på Google Maps, 9 % på sociale medier; 75 % brugte mere end én kanal; omkring to ud af fem, der startede på sociale medier, AI, stemmesøgning, anmeldelsessider eller Apple Maps, gik videre til Google, før de besluttede sig. Siges tydeligt som amerikanske tal, og at vi ikke har danske tal. Fejl: kun en Facebook-side = du er der ikke, hvor de fleste starter. Rigtigt (råd, ikke tal): 1) udfyld Google-profilen helt, 2) hjemmeside med telefonnummer øverst og en side pr. ydelse, 3) brug Facebook til at blive husket og link til hjemmesiden. Univers: 100 små figurer i et 10x10-felt, der farves efter, hvor de startede (et levende 'vaffeldiagram'), kort med kilden, en vejviser hvor alle pile peger mod samme hjemmeside. Forskelligt fra de seneste tre (én side der deler sig, anmeldelse med svar, brætspil).",
+  "segments": [
+    {
+      "key": "hook",
+      "header": ["red", "!", "Hvor leder kunden?"],
+      "text": "Du lægger alt på Facebook. Men når nogen skal bruge en lokal håndværker, starter de fleste et *helt andet* sted.",
+      "pause_after": 0.6
+    },
+    {
+      "key": "study",
+      "header": ["red", "!", "En undersøgelse fra USA"],
+      "text": "En amerikansk undersøgelse fra [2026|totusind og seksogtyve] spurgte over tolv hundrede forbrugere: Hvor *startede* du, sidst du ledte efter en lokal virksomhed?",
+      "pause_after": 0.5
+    },
+    {
+      "key": "google",
+      "header": ["red", "!", "Hvor startede de?"],
+      "text": "Lidt over *halvdelen* startede på Google-søgning. Og ni procent på Google *Maps.*",
+      "pause_after": 0.4
+    },
+    {
+      "key": "social",
+      "header": ["red", "!", "Hvor startede de?"],
+      "text": "Og sociale medier? Også kun *ni* procent. Resten startede andre steder, for eksempel med AI eller på andre kort.",
+      "pause_after": 0.4
+    },
+    {
+      "key": "total",
+      "header": ["red", "!", "Seks ud af ti hos Google"],
+      "text": "Lagt sammen startede *seks* ud af ti hos Google.",
+      "pause_after": 0.6
+    },
+    {
+      "key": "multi",
+      "header": ["red", "!", "De tjekker flere steder"],
+      "text": "Og tre ud af fire brugte mere end ét sted. Af dem, der startede på sociale medier eller andre steder, gik omkring to ud af fem *videre* til Google, før de valgte.",
+      "pause_after": 0.6
+    },
+    {
+      "key": "wrong",
+      "header": ["red", "✕", "Kun en Facebook-side"],
+      "text": "Har du kun en Facebook-side, er du der *ikke,* hvor de fleste starter. Og starter de på Google, finder de en, der *står* der.",
+      "pause_after": 0.7
+    },
+    {
+      "key": "turn",
+      "header": ["green", "✓", "Behold Facebook. Gør tre ting"],
+      "text": "Du skal ikke droppe Facebook. Men gør de her *tre* ting.",
+      "pause_after": 0.4
+    },
+    {
+      "key": "f1",
+      "header": ["green", "1", "Udfyld Google-profilen"],
+      "text": "Et: Udfyld din Google-profil *helt.* Kategori, ydelser, åbningstider og billeder.",
+      "pause_after": 0.5
+    },
+    {
+      "key": "f2",
+      "header": ["green", "2", "En hjemmeside, der svarer"],
+      "text": "To: Hav en *hjemmeside,* hvor telefonnummeret står øverst, og hvor hver ydelse har sin egen side.",
+      "pause_after": 0.5
+    },
+    {
+      "key": "f3",
+      "header": ["green", "3", "Alle veje til samme sted"],
+      "text": "Tre: Brug Facebook til at blive *husket.* Og link til din hjemmeside, så alle veje fører samme sted hen.",
+      "pause_after": 0.6
+    },
+    {
+      "key": "sum",
+      "header": ["green", "✓", "Vær der, hvor de starter"],
+      "text": "Tallene er fra USA, og danske tal har vi ikke fundet. Men budskabet er klart: Vær synlig der, hvor kunden *starter.* Ikke kun der, hvor du selv er.",
+      "pause_after": 0.8
+    },
+    {
+      "key": "cta",
+      "header": ["green", "✓", "Gratis tjek af din side"],
+      "text": "Skriv [*TJEK*|tjek] i *kommentarfeltet,* så kigger vi *gratis* på din hjemmeside og Google-profil og sender dig *tre* konkrete forbedringer."
+    }
+  ]
+}
