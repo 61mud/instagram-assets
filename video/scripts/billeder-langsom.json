@@ -1,0 +1,73 @@
+{
+  "title": "Den største synder på langsomme sider: billederne",
+  "scene": "billeder-langsom",
+  "_syntax": "*ord* = fremhævet i underteksten. [VIST|udtalt] = vises som VIST, læses op som udtalt. pause_after = sekunders pause efter segmentet.",
+  "_pitch": "Hook: billedet du tog med mobilen kan være grunden til, at siden er langsom. Fakta: Google måler, hvornår det største element øverst er vist (LCP), målet er højst 2,5 sek. (web.dev/articles/lcp, 75. percentil). På 76 % af mobilsider er LCP-elementet et billede (HTTP Archive, Web Almanac 2025, Performance, sider i hele verden). Tre fejl med forkert/rigtigt: 1) billedet direkte fra kameraet er langt større end skærmen kan vise -> gør det mindre før upload (tommelfingerregel: højst dobbelt så bredt som det vises; eksempeltal mærket eksempel). 2) gamle formater (jpg/png) -> WebP: ifølge Google 25-34 % mindre end JPEG ved samme kvalitet og 26 % mindre end PNG (developers.google.com/speed/webp). 3) topbilledet sat til at vente (lazy loading) -> kun billeder længere nede må vente; billeder i første skærmbillede, især LCP, skal hentes med det samme (web.dev/articles/browser-level-image-lazy-loading og web.dev/articles/lcp-lazy-loading). Tjek: Googles gratis hastighedstest på mobil. På sigt: hvert nyt billede kan gøre siden tung igen, så gør det til en vane. Univers: et kæmpe foto med lineal og vægt-mærke, der ikke kan være i telefonen og krymper; filkort der skifter format; en lang mobilside, der rulles, med pladsholdere der venter. Forskelligt fra de seneste tre (anmeldelse med svar, brætspil, vaffeldiagram med figurer).",
+  "segments": [
+    {
+      "key": "hook",
+      "header": ["red", "!", "Hvorfor er siden langsom?"],
+      "text": "Det billede, du tog med mobilen i går, kan være *grunden* til, at din hjemmeside er langsom.",
+      "pause_after": 0.6
+    },
+    {
+      "key": "fact",
+      "header": ["red", "!", "Det største øverst"],
+      "text": "Google måler, hvor hurtigt det største øverst på siden bliver vist. Målet er højst to et halvt sekund. Og på omkring tre ud af fire mobilsider er det største et *billede.*",
+      "pause_after": 0.6
+    },
+    {
+      "key": "f1_bad",
+      "header": ["red", "1", "Direkte fra kameraet"],
+      "text": "Fejl et: Du lægger billedet op direkte fra kameraet. Det er *langt* større, end skærmen kan vise. Så henter kunden en masse, de aldrig *ser.*",
+      "pause_after": 0.5
+    },
+    {
+      "key": "f1_fix",
+      "header": ["green", "1", "Gør det mindre først"],
+      "text": "Gør det mindre, før du lægger det op. En god tommelfingerregel: højst dobbelt så bredt, som det bliver vist. Det ser lige så skarpt ud, men filen bliver meget *lettere.*",
+      "pause_after": 0.7
+    },
+    {
+      "key": "f2_bad",
+      "header": ["red", "2", "De gamle formater"],
+      "text": "Fejl to: Alle billederne er gemt i de gamle *formater.*",
+      "pause_after": 0.4
+    },
+    {
+      "key": "f2_fix",
+      "header": ["green", "2", "Brug det nyere format"],
+      "text": "Brug i stedet det nyere format, du ser her. Ifølge Google fylder det en *fjerdedel* til en tredjedel mindre end de gamle fotofiler, med samme kvalitet.",
+      "pause_after": 0.7
+    },
+    {
+      "key": "f3_bad",
+      "header": ["red", "3", "Topbilledet venter"],
+      "text": "Fejl tre: Siden venter med at hente billederne, til man ruller ned. Det er smart længere nede. Men gælder det også billedet *øverst,* bliver det vist *senere.*",
+      "pause_after": 0.5
+    },
+    {
+      "key": "f3_fix",
+      "header": ["green", "3", "Øverst først"],
+      "text": "Lad kun billederne længere nede vente. Billedet øverst skal hentes med det *samme.*",
+      "pause_after": 0.7
+    },
+    {
+      "key": "check",
+      "header": ["green", "✓", "Sådan tjekker du"],
+      "text": "Vil du vide, hvordan din egen side klarer sig? Kør den gennem Googles gratis hastighedstest, og vælg mobil. Nævner forslagene dine *billeder,* er det dér, du starter.",
+      "pause_after": 0.6
+    },
+    {
+      "key": "sum",
+      "header": ["green", "✓", "Gør det til en vane"],
+      "text": "Og husk: Hvert nyt billede, du lægger op, kan gøre siden tung igen. Så gør de tre ting til en *vane.* Hver gang.",
+      "pause_after": 0.8
+    },
+    {
+      "key": "cta",
+      "header": ["green", "✓", "Gratis tjek af din side"],
+      "text": "Skriv [*TJEK*|tjek] i *kommentarfeltet,* så kigger vi *gratis* på din hjemmeside og Google-profil og sender dig *tre* konkrete forbedringer."
+    }
+  ]
+}
