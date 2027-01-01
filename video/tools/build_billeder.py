@@ -257,7 +257,7 @@ window.render=function(t){
   showLabel('tooBig',560,1230,W('f1_bad','skærmen')-.1,x1,()=>{const r=FS.getBoundingClientRect();return{x:r.right-10,y:r.bottom-30}});
   showLabel('same',560,480,W('f1_fix','skarpt')-.2,b2-.1,()=>{const r=BP.getBoundingClientRect();return{x:r.right-40,y:r.top+6}});
   /* ---------- files: f2 ---------- */
-  const fl=fade(t,b2-.2,ch-.05,.45); $('files').style.opacity=fl;
+  const fl=fade(t,b2-.2,b3-.1,.45); $('files').style.opacity=fl;
   const flip=eio(seg(t,W('f2_fix','nyere')-.2,W('f2_fix','nyere')+.4)), shrink=eio(seg(t,W('f2_fix','fjerdedel')-.2,W('f2_fix','kvalitet')));
   for(let i=0;i<3;i++){const el=$('fl'+i),p=eo(seg(t,b2+i*.2,b2+.4+i*.2));el.style.opacity=p;el.style.transform=`translateX(${(1-p)*-60}px)`;
     const e=$('fe'+i); e.textContent=flip>.5?'.webp':FW[i]&&['.jpg','.jpg','.png'][i]; e.style.background=flip>.5?'#ECFDF5':'#FEF2F2'; e.style.color=flip>.5?'#047857':'#C8321E';
@@ -265,7 +265,6 @@ window.render=function(t){
     const w=lerp(FW[i][0],FW[i][1],shrink); const bi=$('fb'+i); bi.style.width=(w/100*560)+'px'; bi.style.background=shrink>0?'#047857':'#C8321E';
     $('fp'+i).textContent=shrink>.02?'−'+Math.round((1-FW[i][1]/FW[i][0])*100*shrink)+' %':''; $('fp'+i).style.color='#047857'}
   const fm=fade(t,W('f2_fix','google')-.3,b3-.05,.45); $('fmt').style.opacity=fm; $('fmt').style.transform=`translateY(${(1-fm)*30}px)`;
-  $('files').style.opacity=t<b3?fl:0;
   /* ---------- test card: check ---------- */
   const tc=fade(t,ch-.2,sm-.05,.45); $('test').style.opacity=tc; $('test').style.transform=`translateY(${(1-tc)*40}px)`;
   $('tUrl').textContent=typed('hansenbyg.dk',seg(t,W('check','kør')-.1,W('check','hastighedstest')));
