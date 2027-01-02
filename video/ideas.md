@@ -18,7 +18,7 @@ Univers må aldrig ligne de seneste tre videoer. (tjek) = fakta skal findes i en
 | 11 | Adresse eller serviceområde? Hvis du kører ud til kunderne | Sammenligning | Brætspil med by-felter og varevogn | Lokal SEO | lavet |
 | 12 | Du tror, kunderne kommer fra Facebook. De søger på Google (amerikansk undersøgelse, mærk det) (tjek) | Regnestykke | Delt skærm med to tællere | SEO | lavet |
 | 13 | Den største synder på langsomme sider: billederne | Fejl | Billede, der krymper | Hjemmeside | lavet |
-| 14 | Hvor lang tid tager SEO? Det ærlige svar (tjek) | Myte | Kalender, hvor månederne bladres | SEO | ny |
+| 14 | Hvor lang tid tager SEO? Det ærlige svar (tjek) | Myte | Kalender, hvor månederne bladres | SEO | lavet |
 | 15 | Det gør en AI-receptionist – og det gør den ikke | Sammenligning | Telefon med to kolonner | AI-receptionist | ny |
 | 16 | Har du åbent, når kunden søger? Åbningstider og helligdage | Fejl | Kalender og ur | Lokal SEO | ny |
 | 17 | 5 ting, der skal stå på din forside | Sådan gør du | Tom forside, der bygges op | Hjemmeside | ny |
@@ -44,7 +44,7 @@ Univers må aldrig ligne de seneste tre videoer. (tjek) = fakta skal findes i en
 | 37 | Fra første opkald til live på 14 hverdage | Historie | Kalender | Hjemmeside | ny |
 
 ## Allerede lavet (planlagt eller udgivet)
-google-5-fejl, google-maps-placering, google-anmeldelser, ubesvarede-opkald, soegeord, google-maps-trin, ads-eller-seo, myte-firmanavn, 5-tjek, seo-doed-ai, ingen-ringer, stjerner-4-7, kategori, side-pr-ydelse, daarlig-anmeldelse, adresse-serviceomraade, google-eller-facebook, billeder-langsom.
+google-5-fejl, google-maps-placering, google-anmeldelser, ubesvarede-opkald, soegeord, google-maps-trin, ads-eller-seo, myte-firmanavn, 5-tjek, seo-doed-ai, ingen-ringer, stjerner-4-7, kategori, side-pr-ydelse, daarlig-anmeldelse, adresse-serviceomraade, google-eller-facebook, billeder-langsom, seo-tid.
 
 ## Afvist af ejeren
 - seo-vs-lokal-seo (første version): "bare kopiering af testen med et andet hook".
