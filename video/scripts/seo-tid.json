@@ -1,0 +1,55 @@
+{
+  "title": "Hvor lang tid tager SEO? Det ærlige svar",
+  "scene": "seo-tid",
+  "_syntax": "*ord* = fremhævet i underteksten. [VIST|udtalt] = vises som VIST, læses op som udtalt. pause_after = sekunders pause efter segmentet.",
+  "_pitch": "Hook: du fik lavet SEO for en måned siden, og telefonen ringer ikke mere end før. Er pengene spildt? Det ærlige svar: ingen kan give en fast dato. Google skriver selv i SEO Starter Guide: 'Some changes might take effect in a few hours, others could take several months.' Derefter en tidslinje i en bordkalender (ikke fejl/løsning-par som billeder-langsom): Dag 1 = mål før du ændrer noget (Search Console viser visninger og klik, support.google.com/webmasters/answer/7042828) og link den nye side fra forsiden ('the vast majority of the new pages Google finds every day are through links', Starter Guide). Uge 1-3 = ændr ikke det hele igen, skriv datoen ned; Google: 'wait a few weeks to assess whether your work had beneficial effects'. Efter et par uger = sammenlign med tallene fra dag 1, og giv de langsomme ændringer måneder. Bureau: spørg 'Hvilke resultater forventer I, og hvornår?' (Googles egen interviewliste, do-i-need-seo), og pas på løfter om førstepladsen: 'No one can guarantee a #1 ranking on Google.' Bemærk: sætningen 'four months to a year' står IKKE længere på Googles side og bruges ikke. Univers: bordkalender med spiral, der bladres fra dag til uge til måned, tidslinje fra timer til måneder, huskesedler, søjler før/efter (eksempeltal mærket), et løfte-papir med stempel. Forskelligt fra de seneste tre (filkort/foto der krymper, figur-felt, brætspil).",
+  "segments": [
+    {
+      "key": "hook",
+      "header": ["red", "?", "Hvor lang tid tager SEO?"],
+      "text": "Du fik lavet SEO på din hjemmeside for en måned siden. Men telefonen ringer ikke mere end før. Er pengene *spildt?*",
+      "pause_after": 0.6
+    },
+    {
+      "key": "svar",
+      "header": ["red", "!", "Det ærlige svar"],
+      "text": "Det ærlige svar er, at ingen kan give dig en fast *dato.* Google skriver selv: Nogle ændringer slår igennem på få *timer.* Andre kan tage flere *måneder.*",
+      "pause_after": 0.6
+    },
+    {
+      "key": "dag1",
+      "header": ["green", "1", "Dag 1: Mål, før du starter"],
+      "text": "Så gør det sådan her. Dag et: Mål, før du ændrer noget. Googles gratis værktøj til hjemmesider viser, hvor tit du bliver vist i søgningen, og hvor mange der *klikker.* Så har du noget at *sammenligne* med.",
+      "pause_after": 0.5
+    },
+    {
+      "key": "link",
+      "header": ["green", "2", "Dag 1: Link til den nye side"],
+      "text": "Laver du en ny side, så link til den fra din *forside.* Google finder de fleste nye sider gennem links fra sider, den allerede *kender.*",
+      "pause_after": 0.6
+    },
+    {
+      "key": "uger",
+      "header": ["green", "3", "De første uger: Vent"],
+      "text": "De første uger: Lad være med at ændre det hele igen, bare fordi der ikke sker noget. Skriv datoen ned for hver ændring. Google skriver, at du typisk bør vente et par *uger,* før du vurderer, om den virkede.",
+      "pause_after": 0.6
+    },
+    {
+      "key": "senere",
+      "header": ["green", "4", "Bagefter: Sammenlign"],
+      "text": "Bagefter: Sammenlign med dine tal fra dag et. Bliver du vist *oftere?* Klikker *flere?* Og husk: Nogle ændringer tager *måneder.* Så giv dem tid.",
+      "pause_after": 0.6
+    },
+    {
+      "key": "bureau",
+      "header": ["red", "!", "Lover de en førsteplads?"],
+      "text": "Bruger du et bureau, så spørg, før du skriver under: Hvilke resultater forventer I, og *hvornår?* Det spørgsmål anbefaler Google selv. Og lover de dig en *førsteplads,* så pas på. Google skriver: Ingen kan *garantere* det.",
+      "pause_after": 0.7
+    },
+    {
+      "key": "cta",
+      "header": ["green", "✓", "Gratis tjek af din side"],
+      "text": "Skriv [*TJEK*|tjek] i *kommentarfeltet,* så kigger vi *gratis* på din hjemmeside og Google-profil og sender dig *tre* konkrete forbedringer."
+    }
+  ]
+}
